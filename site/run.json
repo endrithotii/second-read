@@ -1,5 +1,5 @@
 {
-  "run_id": "egfr-osimertinib-resistance-2026-11-29-141826",
+  "run_id": "egfr-osimertinib-resistance-2026-11-30-165901",
   "topic": {
     "id": "egfr-osimertinib-resistance",
     "name": "EGFR-mutant lung cancer: resistance to osimertinib",
@@ -93,8 +93,8 @@
     }
   },
   "window": {
-    "start": "2026-11-23",
-    "end": "2026-11-29"
+    "start": "2026-11-24",
+    "end": "2026-11-30"
   },
   "searches": {
     "main": {
@@ -114,6 +114,7 @@
     "second": {
       "query": "(\"Drug Resistance, Neoplasm\"[mh] OR \"acquired resistance\"[tiab] OR \"disease progression\"[tiab] OR progressed[tiab]) AND (\"third-generation\"[tiab] OR \"third generation\"[tiab] OR T790M[tiab] OR C797S[tiab] OR \"EGFR-TKI\"[tiab] OR \"EGFR TKI\"[tiab]) AND (NSCLC[tiab] OR \"lung cancer\"[tiab] OR \"lung adenocarcinoma\"[tiab])",
       "pmids": [
+        "43110573",
         "43104303",
         "43099456",
         "43089395",
@@ -2258,6 +2259,269 @@
     },
     {
       "paper": {
+        "pmid": "43110573",
+        "title": "Changes in HER2 protein expression before and after EGFR TKI therapy in EGFR-mutant non-small cell lung cancer: a real world paired-biopsy study.",
+        "abstract": "Background: HER2 amplification and overexpression have been proposed as acquired resistance mechanisms after EGFR tyrosine kinase inhibitor (TKI) treatment in EGFR-mutant non-small cell lung cancer (NSCLC), but HER2 expression dynamics and prognostic relevance remain unclear. Methods: We retrospectively analyzed 145 patients with EGFR-mutant advanced NSCLC who underwent paired pre- and post-TKI tumor biopsies. HER2 expression was assessed by immunohistochemistry (IHC), HER2 silver in situ hybridization for IHC 2+/3 + tumors, and quantitative H-score. Associations with survival, histologic transformation, PD-L1 expression, and resistance mechanisms were evaluated. Results: HER2 IHC 2+/3+ was identified in 14.5% and 18.6% of tumors at pre- and post-TKI assessment, respectively. HER2 IHC increased in 25.5%, decreased in 31.0%, and remained unchanged in 43.4%. HER2 amplification was uncommon, with no actionable HER2 alteration in the NGS subset (n = 53). Pre-TKI HER2 H-score >5 was associated with shorter progression-free survival (PFS) (HR 1.51, 95% CI 1.02-2.24; p = 0.041). Post-TKI HER2 H-score > 5 was associated with longer PFS (HR 0.56, 95% CI 0.37-0.86; p = 0.008) and overall survival (HR 0.46, 95% CI 0.26-0.87; p = 0.006). T790M was more frequent in the post-TKI H-score > 5 group (62.5% vs. 39.0%; p = 0.026), and all T790M-positive patients received a third-generation EGFR TKI. The OS association was no longer significant after T790M stratification and time-dependent adjustment for third-generation EGFR TKI exposure (HR 0.54, 95% CI 0.28-1.04; p = 0.067). Low post-TKI HER2 H-score was enriched in transformed tumors. Conclusions: HER2 protein expression showed dynamic bidirectional changes after EGFR TKI treatment. Post-TKI HER2 H-score may reflect heterogeneous resistance states, but its independent prognostic value remains uncertain after consideration of the T790M-directed treatment.",
+        "sentences": [
+          "Background: HER2 amplification and overexpression have been proposed as acquired resistance mechanisms after EGFR tyrosine kinase inhibitor (TKI) treatment in EGFR-mutant non-small cell lung cancer (NSCLC), but HER2 expression dynamics and prognostic relevance remain unclear.",
+          "Methods: We retrospectively analyzed 145 patients with EGFR-mutant advanced NSCLC who underwent paired pre- and post-TKI tumor biopsies.",
+          "HER2 expression was assessed by immunohistochemistry (IHC), HER2 silver in situ hybridization for IHC 2+/3 + tumors, and quantitative H-score.",
+          "Associations with survival, histologic transformation, PD-L1 expression, and resistance mechanisms were evaluated.",
+          "Results: HER2 IHC 2+/3+ was identified in 14.5% and 18.6% of tumors at pre- and post-TKI assessment, respectively.",
+          "HER2 IHC increased in 25.5%, decreased in 31.0%, and remained unchanged in 43.4%.",
+          "HER2 amplification was uncommon, with no actionable HER2 alteration in the NGS subset (n = 53).",
+          "Pre-TKI HER2 H-score >5 was associated with shorter progression-free survival (PFS) (HR 1.51, 95% CI 1.02-2.24; p = 0.041).",
+          "Post-TKI HER2 H-score > 5 was associated with longer PFS (HR 0.56, 95% CI 0.37-0.86; p = 0.008) and overall survival (HR 0.46, 95% CI 0.26-0.87; p = 0.006).",
+          "T790M was more frequent in the post-TKI H-score > 5 group (62.5% vs. 39.0%; p = 0.026), and all T790M-positive patients received a third-generation EGFR TKI.",
+          "The OS association was no longer significant after T790M stratification and time-dependent adjustment for third-generation EGFR TKI exposure (HR 0.54, 95% CI 0.28-1.04; p = 0.067).",
+          "Low post-TKI HER2 H-score was enriched in transformed tumors.",
+          "Conclusions: HER2 protein expression showed dynamic bidirectional changes after EGFR TKI treatment.",
+          "Post-TKI HER2 H-score may reflect heterogeneous resistance states, but its independent prognostic value remains uncertain after consideration of the T790M-directed treatment."
+        ],
+        "journal": "Lung Cancer",
+        "year": "2026",
+        "authors": [
+          "Kim J",
+          "Lee Y",
+          "Park S",
+          "Jung HA",
+          "Sun JM",
+          "Lee SH",
+          "Ahn JS",
+          "Choi YL",
+          "Ahn MJ"
+        ],
+        "doi": "10.1016/j.lungcan.2026.109670",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "abstract_sha256": "5712e55704bd9bfe296c6c6cb8e24557b7be001bf21c71f71034a641333c3ab5",
+        "found_by": [
+          "second"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43110573/"
+      },
+      "screening": {
+        "decision": "include",
+        "reason": "Included because unclear on: drug. Unclear counts as include, so nothing relevant is dropped.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 2,
+            "evidence": "Methods: We retrospectively analyzed 145 patients with EGFR-mutant advanced NSCLC who underwent paired pre- and post-TKI tumor biopsies.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "unclear",
+            "sentence": null,
+            "evidence": null,
+            "grounded": false
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "yes",
+            "sentence": 1,
+            "evidence": "Background: HER2 amplification and overexpression have been proposed as acquired resistance mechanisms after EGFR tyrosine kinase inhibitor (TKI) treatment in EGFR-mutant non-small cell lung cancer (NSCLC), but HER2 expression dynamics and prognostic relevance remain unclear.",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 2,
+            "evidence": "Methods: We retrospectively analyzed 145 patients with EGFR-mutant advanced NSCLC who underwent paired pre- and post-TKI tumor biopsies.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "extraction": {
+        "fields": {
+          "mechanism": {
+            "value": "HER2 amplification and overexpression",
+            "sentence": 1,
+            "quote": "HER2 amplification and overexpression have been proposed as acquired resistance mechanisms"
+          },
+          "variant": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "context": {
+            "value": "after EGFR tyrosine kinase inhibitor (TKI) treatment in EGFR-mutant non-small cell lung cancer (NSCLC)",
+            "sentence": 1,
+            "quote": "after EGFR tyrosine kinase inhibitor (TKI) treatment in EGFR-mutant non-small cell lung cancer (NSCLC)"
+          },
+          "drug": {
+            "value": "EGFR TKI",
+            "sentence": 1,
+            "quote": "EGFR tyrosine kinase inhibitor (TKI)"
+          },
+          "setting": {
+            "value": "after EGFR TKI treatment",
+            "sentence": 1,
+            "quote": "after EGFR tyrosine kinase inhibitor (TKI) treatment"
+          },
+          "study_type": {
+            "value": "retrospective analysis",
+            "sentence": 2,
+            "quote": "We retrospectively analyzed"
+          },
+          "n_patients": {
+            "value": "145",
+            "sentence": 2,
+            "quote": "145 patients"
+          },
+          "finding_type": {
+            "value": "other",
+            "sentence": 13,
+            "quote": "HER2 protein expression showed dynamic bidirectional changes after EGFR TKI treatment."
+          },
+          "key_finding": {
+            "value": "HER2 protein expression showed dynamic bidirectional changes after EGFR TKI treatment.",
+            "sentence": 13,
+            "quote": "HER2 protein expression showed dynamic bidirectional changes after EGFR TKI treatment."
+          }
+        },
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "summary": {
+        "text": "A retrospective analysis of 145 patients with EGFR-mutant non-small cell lung cancer found that HER2 protein expression exhibited dynamic bidirectional changes following EGFR tyrosine kinase inhibitor treatment. This study highlights the role of HER2 amplification and overexpression as a mechanism in the context of post-EGFR TKI therapy.",
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "code_checks": {
+        "fields": {
+          "mechanism": {
+            "passed": true,
+            "problems": []
+          },
+          "context": {
+            "passed": true,
+            "problems": []
+          },
+          "drug": {
+            "passed": true,
+            "problems": []
+          },
+          "setting": {
+            "passed": true,
+            "problems": []
+          },
+          "study_type": {
+            "passed": true,
+            "problems": []
+          },
+          "n_patients": {
+            "passed": true,
+            "problems": []
+          },
+          "finding_type": {
+            "passed": true,
+            "problems": []
+          },
+          "key_finding": {
+            "passed": true,
+            "problems": []
+          }
+        },
+        "summary": {
+          "passed": true,
+          "problems": []
+        }
+      },
+      "model_check": {
+        "claims": [
+          {
+            "kind": "field",
+            "id": "mechanism",
+            "text": "mechanism: HER2 amplification and overexpression",
+            "verdict": "supported",
+            "evidence": "Background: HER2 amplification and overexpression have been proposed as acquired resistance mechanisms after EGFR tyrosine kinase inhibitor (TKI) treatment in EGFR-mutant non-small cell lung cancer (NSCLC), but HER2 expression dynamics and prognostic relevance remain unclear."
+          },
+          {
+            "kind": "field",
+            "id": "context",
+            "text": "context: after EGFR tyrosine kinase inhibitor (TKI) treatment in EGFR-mutant non-small cell lung cancer (NSCLC)",
+            "verdict": "supported",
+            "evidence": "Background: HER2 amplification and overexpression have been proposed as acquired resistance mechanisms after EGFR tyrosine kinase inhibitor (TKI) treatment in EGFR-mutant non-small cell lung cancer (NSCLC), but HER2 expression dynamics and prognostic relevance remain unclear."
+          },
+          {
+            "kind": "field",
+            "id": "drug",
+            "text": "drug: EGFR TKI",
+            "verdict": "supported",
+            "evidence": "Background: HER2 amplification and overexpression have been proposed as acquired resistance mechanisms after EGFR tyrosine kinase inhibitor (TKI) treatment in EGFR-mutant non-small cell lung cancer (NSCLC), but HER2 expression dynamics and prognostic relevance remain unclear."
+          },
+          {
+            "kind": "field",
+            "id": "setting",
+            "text": "setting: after EGFR TKI treatment",
+            "verdict": "supported",
+            "evidence": "Background: HER2 amplification and overexpression have been proposed as acquired resistance mechanisms after EGFR tyrosine kinase inhibitor (TKI) treatment in EGFR-mutant non-small cell lung cancer (NSCLC), but HER2 expression dynamics and prognostic relevance remain unclear."
+          },
+          {
+            "kind": "field",
+            "id": "study_type",
+            "text": "study_type: retrospective analysis (classification)",
+            "verdict": "supported",
+            "evidence": "Methods: We retrospectively analyzed 145 patients with EGFR-mutant advanced NSCLC who underwent paired pre- and post-TKI tumor biopsies."
+          },
+          {
+            "kind": "field",
+            "id": "n_patients",
+            "text": "n_patients: 145",
+            "verdict": "supported",
+            "evidence": "Methods: We retrospectively analyzed 145 patients with EGFR-mutant advanced NSCLC who underwent paired pre- and post-TKI tumor biopsies."
+          },
+          {
+            "kind": "field",
+            "id": "finding_type",
+            "text": "finding_type: other (classification)",
+            "verdict": "supported",
+            "evidence": "Conclusions: HER2 protein expression showed dynamic bidirectional changes after EGFR TKI treatment."
+          },
+          {
+            "kind": "field",
+            "id": "key_finding",
+            "text": "key_finding: HER2 protein expression showed dynamic bidirectional changes after EGFR TKI treatment.",
+            "verdict": "supported",
+            "evidence": "Conclusions: HER2 protein expression showed dynamic bidirectional changes after EGFR TKI treatment."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 1",
+            "text": "A retrospective analysis of 145 patients with EGFR-mutant non-small cell lung cancer found that HER2 protein expression exhibited dynamic bidirectional changes following EGFR tyrosine kinase inhibitor treatment.",
+            "verdict": "supported",
+            "evidence": "Conclusions: HER2 protein expression showed dynamic bidirectional changes after EGFR TKI treatment."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 2",
+            "text": "This study highlights the role of HER2 amplification and overexpression as a mechanism in the context of post-EGFR TKI therapy.",
+            "verdict": "supported",
+            "evidence": "Background: HER2 amplification and overexpression have been proposed as acquired resistance mechanisms after EGFR tyrosine kinase inhibitor (TKI) treatment in EGFR-mutant non-small cell lung cancer (NSCLC), but HER2 expression dynamics and prognostic relevance remain unclear."
+          }
+        ],
+        "omitted": [],
+        "model": "groq/openai/gpt-oss-120b"
+      },
+      "check_stamp": "groq/openai/gpt-oss-120b:dc5c5257c358",
+      "route": {
+        "outcome": "review",
+        "reasons": [
+          "Screening could not tell from the abstract whether it meets “Drug”."
+        ],
+        "problems": 0,
+        "notes": []
+      }
+    },
+    {
+      "paper": {
         "pmid": "43104303",
         "title": "Predicting acquired T790M mutations in non-small cell lung cancer after EGFR-TKI therapy: integration of delta-radiomics and clinical characteristics with SHAP interpretation.",
         "abstract": "Background: The aim of this study was to evaluate the value of combining delta-radiomics and clinical characteristics in predicting the risk of EGFR T790M resistance mutation in patients with non-small cell lung cancer (NSCLC) prior to first-line treatment with epidermal growth factor receptor (EGFR) tyrosine kinase inhibitors (EGFR-TKIs). Methods: This retrospective study included non-small cell lung cancer (NSCLC) patients whose disease progressed after first-line treatment with an EGFR tyrosine kinase inhibitor (TKI) between January 2013 and September 2019. The patients were randomly assigned to the training and test cohorts. Four predictive models for the acquisition of the T790M mutation were developed on the basis of clinical characteristics, non-contrast-enhanced computed tomography (NECT) radiomics features, delta-radiomics features, and a combination of clinical and delta-radiomics features. The optimal model was selected using the area under the receiver operating characteristic curve (AUC) and decision curve analysis (DCA). Additionally, the Shapley additive explanations (SHAP) interpretability framework was applied to visualize and interpret the model's decision-making process. Results: A total of 285 patients were included in this study (213 in the training set and 72 in the test set). In the test set, the AUCs for the clinical model, NECT radiomics model, delta-radiomics model, and combined model were 0.70, 0.63, 0.75, and 0.82, respectively. The corresponding accuracies were 66.7%, 57.0%, 72.2%, and 79.2%, respectively. The SHAP tool identified 10 significant features, including 2 clinical features and 8 radiomic features. Conclusions: A delta-radiomics-based model combined with clinical features showed potential for predicting acquired T790M mutation status and provided preliminary interpretability, further prospective multicentre validation is needed before clinical application.",
@@ -2863,11 +3127,12 @@
   "misses": {
     "capture_recapture": {
       "primary": 8,
-      "secondary": 5,
+      "secondary": 6,
       "both": 4,
-      "found": 9,
+      "found": 10,
       "only_secondary": [
-        "43077001"
+        "43077001",
+        "43110573"
       ],
       "only_primary": [
         "43073884",
@@ -2875,10 +3140,10 @@
         "43100408",
         "43100864"
       ],
-      "estimate": 9.8,
-      "low": 9,
-      "high": 12,
-      "missed": 1,
+      "estimate": 11.6,
+      "low": 10,
+      "high": 15,
+      "missed": 2,
       "note": "Assumes the two searches find papers independently. They are built from different terms for that reason, but some dependence remains, which makes the estimate a lower bound."
     },
     "audit_sample": [
@@ -2890,8 +3155,8 @@
     ]
   },
   "audit": {
-    "started": "2026-11-29T14:18:26+00:00",
-    "finished": "2026-11-29T14:18:27+00:00",
+    "started": "2026-11-30T16:59:01+00:00",
+    "finished": "2026-11-30T16:59:08+00:00",
     "litwatch_version": "0.1.0",
     "python": "3.12.16",
     "writer_model": "groq/qwen/qwen3.8-27b",
