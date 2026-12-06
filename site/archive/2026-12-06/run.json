@@ -1,0 +1,2991 @@
+{
+  "run_id": "egfr-osimertinib-resistance-2026-12-06-142741",
+  "topic": {
+    "id": "egfr-osimertinib-resistance",
+    "name": "EGFR-mutant lung cancer: resistance to osimertinib",
+    "question": "New evidence on how EGFR-mutant non-small cell lung cancer becomes resistant to osimertinib, how often each mechanism occurs, and what works after resistance.",
+    "primary_query": "(EGFR[tiab] OR \"ErbB Receptors\"[mh]) AND (osimertinib[tiab] OR AZD9291[tiab] OR Tagrisso[tiab]) AND resistan*[tiab]",
+    "secondary_query": "(\"Drug Resistance, Neoplasm\"[mh] OR \"acquired resistance\"[tiab] OR \"disease progression\"[tiab] OR progressed[tiab]) AND (\"third-generation\"[tiab] OR \"third generation\"[tiab] OR T790M[tiab] OR C797S[tiab] OR \"EGFR-TKI\"[tiab] OR \"EGFR TKI\"[tiab]) AND (NSCLC[tiab] OR \"lung cancer\"[tiab] OR \"lung adenocarcinoma\"[tiab])",
+    "criteria": [
+      {
+        "id": "population",
+        "required": true,
+        "text": "Concerns EGFR-mutant non-small cell lung cancer: patients, tumour samples, cell lines or animal models."
+      },
+      {
+        "id": "drug",
+        "required": true,
+        "text": "Involves osimertinib (also called AZD9291 or Tagrisso), alone or in combination."
+      },
+      {
+        "id": "resistance",
+        "required": true,
+        "text": "Reports on resistance to osimertinib: a mechanism, how often a mechanism occurs, or treatment after resistance."
+      },
+      {
+        "id": "primary_data",
+        "required": false,
+        "text": "Reports original data (trial, cohort, case report, laboratory study) rather than being only a review, editorial or guideline."
+      }
+    ],
+    "fields": [
+      {
+        "id": "mechanism",
+        "text": "The resistance mechanism the paper describes, genetic or not, in the paper's words, e.g. MET amplification, ERK/GATAD2A/SAA1 axis, histological transformation."
+      },
+      {
+        "id": "variant",
+        "text": "Specific genetic alteration(s) reported, as written in the paper, e.g. EGFR C797S, MET amplification. Null if the mechanism is not a genetic alteration."
+      },
+      {
+        "id": "context",
+        "text": "Context of the alteration, e.g. in cis or in trans with T790M, co-occurring alterations."
+      },
+      {
+        "id": "drug",
+        "text": "Drug or combination studied."
+      },
+      {
+        "id": "setting",
+        "text": "Treatment line or setting, e.g. first-line osimertinib, after progression."
+      },
+      {
+        "id": "study_type",
+        "kind": "judgement",
+        "text": "Study design, e.g. retrospective cohort, phase 2 trial, case report, cell-line study."
+      },
+      {
+        "id": "n_patients",
+        "text": "Number of patients, if stated. Digits only."
+      },
+      {
+        "id": "finding_type",
+        "kind": "category",
+        "values": [
+          "resistance mechanism",
+          "mechanism frequency",
+          "treatment after resistance",
+          "other"
+        ],
+        "text": "What kind of finding the paper reports. Exactly one of the allowed values."
+      },
+      {
+        "id": "key_finding",
+        "text": "The main result in one sentence, staying as close to the paper's wording as possible."
+      }
+    ],
+    "high_impact": {
+      "field": "finding_type",
+      "values": [
+        "treatment after resistance"
+      ],
+      "why": "A result on what to give after resistance can change treatment, so a person always reads it. Mechanism papers are checked like any other and reach a person when a check fails."
+    },
+    "synonyms": {
+      "osimertinib": [
+        "AZD9291",
+        "Tagrisso"
+      ],
+      "non-small cell lung cancer": [
+        "NSCLC",
+        "lung adenocarcinoma"
+      ]
+    }
+  },
+  "window": {
+    "start": "2026-11-30",
+    "end": "2026-12-06"
+  },
+  "searches": {
+    "main": {
+      "query": "(EGFR[tiab] OR \"ErbB Receptors\"[mh]) AND (osimertinib[tiab] OR AZD9291[tiab] OR Tagrisso[tiab]) AND resistan*[tiab]",
+      "pmids": [
+        "43141214",
+        "43139028",
+        "43139027",
+        "43126426",
+        "43122234",
+        "43117719",
+        "43112089"
+      ]
+    },
+    "second": {
+      "query": "(\"Drug Resistance, Neoplasm\"[mh] OR \"acquired resistance\"[tiab] OR \"disease progression\"[tiab] OR progressed[tiab]) AND (\"third-generation\"[tiab] OR \"third generation\"[tiab] OR T790M[tiab] OR C797S[tiab] OR \"EGFR-TKI\"[tiab] OR \"EGFR TKI\"[tiab]) AND (NSCLC[tiab] OR \"lung cancer\"[tiab] OR \"lung adenocarcinoma\"[tiab])",
+      "pmids": [
+        "43141239",
+        "43140889",
+        "43139048",
+        "43126165",
+        "43122182",
+        "43117719",
+        "43116126",
+        "43112089",
+        "43110573"
+      ]
+    }
+  },
+  "entries": [
+    {
+      "paper": {
+        "pmid": "43141214",
+        "title": "Upfront treatment strategies for advanced NSCLC with EGFR/TP53 co-mutations: evolving from EGFR-TKI monotherapy to combined intensification therapy.",
+        "abstract": "In the treatment of advanced EGFR-mutant non-small cell lung cancer (NSCLC), third-generation EGFR tyrosine kinase inhibitors (TKIs) are established as the standard first-line therapy. However, the presence of TP53 co-mutations is prevalent and consistently correlates with earlier resistance and poorer survival outcomes. TP53 mutations facilitate EGFR-TKI resistance through multiple interconnected mechanisms, including defective DNA damage repair, genomic and chromosomal instability, activation of the cGAS-STING pathway, epithelial-mesenchymal transition, reprogramming of downstream signaling pathways such as PI3K/AKT, NF-κB, and STAT3, broader clonal evolution toward EGFR-independent resistance, and lineage transformation, particularly in the presence of concurrent RB1 alterations. Retrospective cohort studies and meta-analyses indicate reduced progression-free and overall survival rates associated with EGFR-TKI monotherapy, particularly in certain TP53 subtypes such as gain-of-function and exon 8 mutations. Prospective investigations suggest that intensified treatment regimens may mitigate these adverse outcomes to some extent. In the TOP trial, the combination of osimertinib and chemotherapy demonstrated improved progression-free survival compared to osimertinib monotherapy in treatment-naive patients with concurrent TP53 mutations. Similarly, the ACROSS2 study reported benefits with the combination of aumolertinib and chemotherapy. Furthermore, anti-angiogenic combinations and amivantamab-based therapies have shown promising efficacy in TP53-mutant subgroups, albeit with increased toxicity. Current evidence positions TP53 co-mutation as a negative prognostic marker for monotherapy and as a potential biomarker for risk-adapted combination therapies, highlighting the necessity for prospective stratification based on TP53 subtype. Future research should focus on conducting prospective clinical trials that target specific TP53 mutation subtypes in EGFR-mutant NSCLC. Also, this should include the integration of dynamic ctDNA clearance monitoring through liquid biopsy and the development of novel combination therapeutic strategies. The ultimate goal is to achieve a paradigm shift from empirical treatment to individualized precision medicine, guided by the molecular characteristics of TP53.",
+        "sentences": [
+          "In the treatment of advanced EGFR-mutant non-small cell lung cancer (NSCLC), third-generation EGFR tyrosine kinase inhibitors (TKIs) are established as the standard first-line therapy.",
+          "However, the presence of TP53 co-mutations is prevalent and consistently correlates with earlier resistance and poorer survival outcomes.",
+          "TP53 mutations facilitate EGFR-TKI resistance through multiple interconnected mechanisms, including defective DNA damage repair, genomic and chromosomal instability, activation of the cGAS-STING pathway, epithelial-mesenchymal transition, reprogramming of downstream signaling pathways such as PI3K/AKT, NF-κB, and STAT3, broader clonal evolution toward EGFR-independent resistance, and lineage transformation, particularly in the presence of concurrent RB1 alterations.",
+          "Retrospective cohort studies and meta-analyses indicate reduced progression-free and overall survival rates associated with EGFR-TKI monotherapy, particularly in certain TP53 subtypes such as gain-of-function and exon 8 mutations.",
+          "Prospective investigations suggest that intensified treatment regimens may mitigate these adverse outcomes to some extent.",
+          "In the TOP trial, the combination of osimertinib and chemotherapy demonstrated improved progression-free survival compared to osimertinib monotherapy in treatment-naive patients with concurrent TP53 mutations.",
+          "Similarly, the ACROSS2 study reported benefits with the combination of aumolertinib and chemotherapy.",
+          "Furthermore, anti-angiogenic combinations and amivantamab-based therapies have shown promising efficacy in TP53-mutant subgroups, albeit with increased toxicity.",
+          "Current evidence positions TP53 co-mutation as a negative prognostic marker for monotherapy and as a potential biomarker for risk-adapted combination therapies, highlighting the necessity for prospective stratification based on TP53 subtype.",
+          "Future research should focus on conducting prospective clinical trials that target specific TP53 mutation subtypes in EGFR-mutant NSCLC.",
+          "Also, this should include the integration of dynamic ctDNA clearance monitoring through liquid biopsy and the development of novel combination therapeutic strategies.",
+          "The ultimate goal is to achieve a paradigm shift from empirical treatment to individualized precision medicine, guided by the molecular characteristics of TP53."
+        ],
+        "journal": "Front Pharmacol",
+        "year": "2026",
+        "authors": [
+          "Ding J",
+          "Yuan N",
+          "Li H"
+        ],
+        "doi": "10.3389/fphar.2026.1996869",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "abstract_sha256": "ad3e7720b908a74e2b327190b40277fde509d717a44f2c1dfe7144c6fdc57cc2",
+        "found_by": [
+          "main"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43141214/"
+      },
+      "screening": {
+        "decision": "include",
+        "reason": "Included because unclear on: resistance. Unclear counts as include, so nothing relevant is dropped.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 1,
+            "evidence": "In the treatment of advanced EGFR-mutant non-small cell lung cancer (NSCLC), third-generation EGFR tyrosine kinase inhibitors (TKIs) are established as the standard first-line therapy.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "yes",
+            "sentence": 6,
+            "evidence": "In the TOP trial, the combination of osimertinib and chemotherapy demonstrated improved progression-free survival compared to osimertinib monotherapy in treatment-naive patients with concurrent TP53 mutations.",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "unclear",
+            "sentence": null,
+            "evidence": null,
+            "grounded": false
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "no",
+            "sentence": 4,
+            "evidence": "Retrospective cohort studies and meta-analyses indicate reduced progression-free and overall survival rates associated with EGFR-TKI monotherapy, particularly in certain TP53 subtypes such as gain-of-function and exon 8 mutations.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "extraction": {
+        "fields": {
+          "mechanism": {
+            "value": "TP53 mutations facilitate EGFR-TKI resistance through multiple interconnected mechanisms, including defective DNA damage repair, genomic and chromosomal instability, activation of the cGAS-STING pathway, epithelial-mesenchymal transition, reprogramming of downstream signaling pathways such as PI3K/AKT, NF-κB, and STAT3, broader clonal evolution toward EGFR-independent resistance, and lineage transformation, particularly in the presence of concurrent RB1 alterations",
+            "sentence": 3,
+            "quote": "TP53 mutations facilitate EGFR-TKI resistance through multiple interconnected mechanisms, including defective DNA damage repair, genomic and chromosomal instability, activation of the cGAS-STING pathway, epithelial-mesenchymal transition, reprogramming of downstream signaling pathways such as PI3K/AKT, NF-κB, and STAT3, broader clonal evolution toward EGFR-independent resistance, and lineage transformation, particularly in the presence of concurrent RB1 alterations"
+          },
+          "variant": {
+            "value": "TP53 mutations",
+            "sentence": 3,
+            "quote": "TP53 mutations"
+          },
+          "context": {
+            "value": "concurrent RB1 alterations",
+            "sentence": 3,
+            "quote": "particularly in the presence of concurrent RB1 alterations"
+          },
+          "drug": {
+            "value": "osimertinib and chemotherapy",
+            "sentence": 6,
+            "quote": "the combination of osimertinib and chemotherapy"
+          },
+          "setting": {
+            "value": "treatment-naive",
+            "sentence": 6,
+            "quote": "treatment-naive patients"
+          },
+          "study_type": {
+            "value": "TOP trial",
+            "sentence": 6,
+            "quote": "In the TOP trial"
+          },
+          "n_patients": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "finding_type": {
+            "value": "resistance mechanism",
+            "sentence": 3,
+            "quote": "TP53 mutations facilitate EGFR-TKI resistance through multiple interconnected mechanisms"
+          },
+          "key_finding": {
+            "value": "TP53 mutations facilitate EGFR-TKI resistance through multiple interconnected mechanisms, including defective DNA damage repair, genomic and chromosomal instability, activation of the cGAS-STING pathway, epithelial-mesenchymal transition, reprogramming of downstream signaling pathways such as PI3K/AKT, NF-κB, and STAT3, broader clonal evolution toward EGFR-independent resistance, and lineage transformation, particularly in the presence of concurrent RB1 alterations.",
+            "sentence": 3,
+            "quote": "TP53 mutations facilitate EGFR-TKI resistance through multiple interconnected mechanisms, including defective DNA damage repair, genomic and chromosomal instability, activation of the cGAS-STING pathway, epithelial-mesenchymal transition, reprogramming of downstream signaling pathways such as PI3K/AKT, NF-κB, and STAT3, broader clonal evolution toward EGFR-independent resistance, and lineage transformation, particularly in the presence of concurrent RB1 alterations."
+          }
+        },
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "summary": {
+        "text": "In the TOP trial, TP53 mutations in treatment-naive patients receiving osimertinib and chemotherapy facilitate EGFR-TKI resistance through mechanisms such as defective DNA damage repair, genomic instability, and activation of the cGAS-STING pathway. These mutations also drive epithelial-mesenchymal transition, reprogramming of PI3K/AKT, NF-κB, and STAT3 signaling, and lineage transformation, particularly when concurrent RB1 alterations are present.",
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "code_checks": {
+        "fields": {
+          "mechanism": {
+            "passed": true,
+            "problems": []
+          },
+          "variant": {
+            "passed": true,
+            "problems": []
+          },
+          "context": {
+            "passed": true,
+            "problems": []
+          },
+          "drug": {
+            "passed": true,
+            "problems": []
+          },
+          "setting": {
+            "passed": true,
+            "problems": []
+          },
+          "study_type": {
+            "passed": true,
+            "problems": []
+          },
+          "finding_type": {
+            "passed": true,
+            "problems": []
+          },
+          "key_finding": {
+            "passed": true,
+            "problems": []
+          }
+        },
+        "summary": {
+          "passed": true,
+          "problems": []
+        }
+      },
+      "model_check": {
+        "claims": [
+          {
+            "kind": "field",
+            "id": "mechanism",
+            "text": "mechanism: TP53 mutations facilitate EGFR-TKI resistance through multiple interconnected mechanisms, including defective DNA damage repair, genomic and chromosomal instability, activation of the cGAS-STING pathway, epithelial-mesenchymal transition, reprogramming of downstream signaling pathways such as PI3K/AKT, NF-κB, and STAT3, broader clonal evolution toward EGFR-independent resistance, and lineage transformation, particularly in the presence of concurrent RB1 alterations",
+            "verdict": "supported",
+            "evidence": "TP53 mutations facilitate EGFR-TKI resistance through multiple interconnected mechanisms, including defective DNA damage repair, genomic and chromosomal instability, activation of the cGAS-STING pathway, epithelial-mesenchymal transition, reprogramming of downstream signaling pathways such as PI3K/AKT, NF-κB, and STAT3, broader clonal evolution toward EGFR-independent resistance, and lineage transformation, particularly in the presence of concurrent RB1 alterations."
+          },
+          {
+            "kind": "field",
+            "id": "variant",
+            "text": "variant: TP53 mutations",
+            "verdict": "supported",
+            "evidence": "However, the presence of TP53 co-mutations is prevalent and consistently correlates with earlier resistance and poorer survival outcomes."
+          },
+          {
+            "kind": "field",
+            "id": "context",
+            "text": "context: concurrent RB1 alterations",
+            "verdict": "supported",
+            "evidence": "TP53 mutations facilitate EGFR-TKI resistance through multiple interconnected mechanisms, including defective DNA damage repair, genomic and chromosomal instability, activation of the cGAS-STING pathway, epithelial-mesenchymal transition, reprogramming of downstream signaling pathways such as PI3K/AKT, NF-κB, and STAT3, broader clonal evolution toward EGFR-independent resistance, and lineage transformation, particularly in the presence of concurrent RB1 alterations."
+          },
+          {
+            "kind": "field",
+            "id": "drug",
+            "text": "drug: osimertinib and chemotherapy",
+            "verdict": "supported",
+            "evidence": "In the TOP trial, the combination of osimertinib and chemotherapy demonstrated improved progression-free survival compared to osimertinib monotherapy in treatment-naive patients with concurrent TP53 mutations."
+          },
+          {
+            "kind": "field",
+            "id": "setting",
+            "text": "setting: treatment-naive",
+            "verdict": "supported",
+            "evidence": "In the TOP trial, the combination of osimertinib and chemotherapy demonstrated improved progression-free survival compared to osimertinib monotherapy in treatment-naive patients with concurrent TP53 mutations."
+          },
+          {
+            "kind": "field",
+            "id": "study_type",
+            "text": "study_type: TOP trial (classification)",
+            "verdict": "supported",
+            "evidence": "In the TOP trial, the combination of osimertinib and chemotherapy demonstrated improved progression-free survival compared to osimertinib monotherapy in treatment-naive patients with concurrent TP53 mutations."
+          },
+          {
+            "kind": "field",
+            "id": "finding_type",
+            "text": "finding_type: resistance mechanism (classification)",
+            "verdict": "supported",
+            "evidence": "TP53 mutations facilitate EGFR-TKI resistance through multiple interconnected mechanisms, including defective DNA damage repair, genomic and chromosomal instability, activation of the cGAS-STING pathway, epithelial-mesenchymal transition, reprogramming of downstream signaling pathways such as PI3K/AKT, NF-κB, and STAT3, broader clonal evolution toward EGFR-independent resistance, and lineage transformation, particularly in the presence of concurrent RB1 alterations."
+          },
+          {
+            "kind": "field",
+            "id": "key_finding",
+            "text": "key_finding: TP53 mutations facilitate EGFR-TKI resistance through multiple interconnected mechanisms, including defective DNA damage repair, genomic and chromosomal instability, activation of the cGAS-STING pathway, epithelial-mesenchymal transition, reprogramming of downstream signaling pathways such as PI3K/AKT, NF-κB, and STAT3, broader clonal evolution toward EGFR-independent resistance, and lineage transformation, particularly in the presence of concurrent RB1 alterations.",
+            "verdict": "supported",
+            "evidence": "TP53 mutations facilitate EGFR-TKI resistance through multiple interconnected mechanisms, including defective DNA damage repair, genomic and chromosomal instability, activation of the cGAS-STING pathway, epithelial-mesenchymal transition, reprogramming of downstream signaling pathways such as PI3K/AKT, NF-κB, and STAT3, broader clonal evolution toward EGFR-independent resistance, and lineage transformation, particularly in the presence of concurrent RB1 alterations."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 1",
+            "text": "In the TOP trial, TP53 mutations in treatment-naive patients receiving osimertinib and chemotherapy facilitate EGFR-TKI resistance through mechanisms such as defective DNA damage repair, genomic instability, and activation of the cGAS-STING pathway.",
+            "verdict": "beyond",
+            "evidence": null
+          },
+          {
+            "kind": "summary",
+            "id": "summary 2",
+            "text": "These mutations also drive epithelial-mesenchymal transition, reprogramming of PI3K/AKT, NF-κB, and STAT3 signaling, and lineage transformation, particularly when concurrent RB1 alterations are present.",
+            "verdict": "supported",
+            "evidence": "TP53 mutations facilitate EGFR-TKI resistance through multiple interconnected mechanisms, including defective DNA damage repair, genomic and chromosomal instability, activation of the cGAS-STING pathway, epithelial-mesenchymal transition, reprogramming of downstream signaling pathways such as PI3K/AKT, NF-κB, and STAT3, broader clonal evolution toward EGFR-independent resistance, and lineage transformation, particularly in the presence of concurrent RB1 alterations."
+          }
+        ],
+        "omitted": [
+          "third-generation EGFR tyrosine kinase inhibitors are established as the standard first-line therapy.",
+          "the combination of osimertinib and chemotherapy demonstrated improved progression-free survival compared to osimertinib monotherapy in treatment-naive patients with concurrent TP53 mutations"
+        ],
+        "model": "groq/openai/gpt-oss-120b"
+      },
+      "check_stamp": "groq/openai/gpt-oss-120b:dc5c5257c358",
+      "route": {
+        "outcome": "review",
+        "reasons": [
+          "Screening could not tell from the abstract whether it meets “Resistance”.",
+          "Summary sentence 1: the second model could not find this in the abstract.",
+          "The second model found 2 relevant findings the record leaves out."
+        ],
+        "problems": 2,
+        "notes": []
+      }
+    },
+    {
+      "paper": {
+        "pmid": "43139028",
+        "title": "Multi-lineage evolution of drug resistance via a keratin 17+ aberrant basaloid drug-tolerant persister population in EGFR-mutant NSCLC.",
+        "abstract": "Drug-tolerant persister cells (DTPCs) represent the earliest progeny of resistant disease and play key roles in targeted therapy resistance. Using single-cell RNA sequencing of in vitro and in vivo models of EGFR-mutant lung adenocarcinoma residual disease, we demonstrate that EGFR-mutant DTPCs contain a KRT17+KRT5- aberrant basaloid (KAB) population. KAB DTPCs exhibit decreased alveolar features and label non-overlapping populations that upregulate diverse resistance mechanisms. Genetic perturbation of KRT17 was sufficient to shift DTPC sensitivity to osimertinib, highlighting a causal role for KRT17. Using clinical samples, we demonstrate that KAB DTPCs are significantly enriched in residual disease following initial osimertinib treatment. Additionally, we find KAB DTPCs appear following targeted therapy administration across driver contexts, with extension to ALK-fusion, RET-fusion, and KRAS-mutant lung adenocarcinoma. We propose a model wherein EGFR-mutant cells converge onto a plastic KAB state, which serves as a multipotent progenitor capable of leveraging diverse mechanisms to resist targeted therapy.",
+        "sentences": [
+          "Drug-tolerant persister cells (DTPCs) represent the earliest progeny of resistant disease and play key roles in targeted therapy resistance.",
+          "Using single-cell RNA sequencing of in vitro and in vivo models of EGFR-mutant lung adenocarcinoma residual disease, we demonstrate that EGFR-mutant DTPCs contain a KRT17+KRT5- aberrant basaloid (KAB) population.",
+          "KAB DTPCs exhibit decreased alveolar features and label non-overlapping populations that upregulate diverse resistance mechanisms.",
+          "Genetic perturbation of KRT17 was sufficient to shift DTPC sensitivity to osimertinib, highlighting a causal role for KRT17.",
+          "Using clinical samples, we demonstrate that KAB DTPCs are significantly enriched in residual disease following initial osimertinib treatment.",
+          "Additionally, we find KAB DTPCs appear following targeted therapy administration across driver contexts, with extension to ALK-fusion, RET-fusion, and KRAS-mutant lung adenocarcinoma.",
+          "We propose a model wherein EGFR-mutant cells converge onto a plastic KAB state, which serves as a multipotent progenitor capable of leveraging diverse mechanisms to resist targeted therapy."
+        ],
+        "journal": "Cancer Cell",
+        "year": "2026",
+        "authors": [
+          "Morris BB",
+          "Nilsson MB",
+          "Earlie EM",
+          "Gardner EE",
+          "Liu X",
+          "Molkentine D",
+          "Yu X",
+          "Treviño S",
+          "Chen H",
+          "Halliday A",
+          "Xi Y",
+          "Wang J",
+          "Gibbons DL",
+          "Zhang J",
+          "Laughney AM",
+          "Elamin Y",
+          "Vokes NI",
+          "Le X",
+          "Heymach JV"
+        ],
+        "doi": "10.1016/j.ccell.2026.11.008",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "abstract_sha256": "b08a139d9bdbf9f374bd9077ef9897aba48d5a1135371b2e3472befe758ebd0f",
+        "found_by": [
+          "main"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43139028/"
+      },
+      "screening": {
+        "decision": "include",
+        "reason": "Meets all required criteria.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 2,
+            "evidence": "Using single-cell RNA sequencing of in vitro and in vivo models of EGFR-mutant lung adenocarcinoma residual disease, we demonstrate that EGFR-mutant DTPCs contain a KRT17+KRT5- aberrant basaloid (KAB) population.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "yes",
+            "sentence": 4,
+            "evidence": "Genetic perturbation of KRT17 was sufficient to shift DTPC sensitivity to osimertinib, highlighting a causal role for KRT17.",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "yes",
+            "sentence": 5,
+            "evidence": "Using clinical samples, we demonstrate that KAB DTPCs are significantly enriched in residual disease following initial osimertinib treatment.",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 2,
+            "evidence": "Using single-cell RNA sequencing of in vitro and in vivo models of EGFR-mutant lung adenocarcinoma residual disease, we demonstrate that EGFR-mutant DTPCs contain a KRT17+KRT5- aberrant basaloid (KAB) population.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "extraction": {
+        "fields": {
+          "mechanism": {
+            "value": "keratin 17+ aberrant basaloid drug-tolerant persister population",
+            "sentence": 0,
+            "quote": "keratin 17+ aberrant basaloid drug-tolerant persister population"
+          },
+          "variant": {
+            "value": "EGFR-mutant",
+            "sentence": 0,
+            "quote": "EGFR-mutant"
+          },
+          "context": {
+            "value": "residual disease following initial osimertinib treatment",
+            "sentence": 5,
+            "quote": "residual disease following initial osimertinib treatment"
+          },
+          "drug": {
+            "value": "osimertinib",
+            "sentence": 4,
+            "quote": "osimertinib"
+          },
+          "setting": {
+            "value": "residual disease following initial osimertinib treatment",
+            "sentence": 5,
+            "quote": "residual disease following initial osimertinib treatment"
+          },
+          "study_type": {
+            "value": "single-cell RNA sequencing of in vitro and in vivo models... Using clinical samples",
+            "sentence": 2,
+            "quote": "Using single-cell RNA sequencing of in vitro and in vivo models of EGFR-mutant lung adenocarcinoma residual disease"
+          },
+          "n_patients": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "finding_type": {
+            "value": "resistance mechanism",
+            "sentence": 7,
+            "quote": "We propose a model wherein EGFR-mutant cells converge onto a plastic KAB state, which serves as a multipotent progenitor capable of leveraging diverse mechanisms to resist targeted therapy."
+          },
+          "key_finding": {
+            "value": "EGFR-mutant DTPCs contain a KRT17+KRT5- aberrant basaloid (KAB) population which serves as a multipotent progenitor capable of leveraging diverse mechanisms to resist targeted therapy.",
+            "sentence": 7,
+            "quote": "We propose a model wherein EGFR-mutant cells converge onto a plastic KAB state, which serves as a multipotent progenitor capable of leveraging diverse mechanisms to resist targeted therapy."
+          }
+        },
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "summary": {
+        "text": "Single-cell RNA sequencing of EGFR-mutant residual disease following initial osimertinib treatment identified a keratin 17+ aberrant basaloid drug-tolerant persister population. This population functions as a multipotent progenitor capable of leveraging diverse mechanisms to resist targeted therapy.",
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "code_checks": {
+        "fields": {
+          "mechanism": {
+            "passed": true,
+            "problems": []
+          },
+          "variant": {
+            "passed": true,
+            "problems": []
+          },
+          "context": {
+            "passed": true,
+            "problems": []
+          },
+          "drug": {
+            "passed": true,
+            "problems": []
+          },
+          "setting": {
+            "passed": true,
+            "problems": []
+          },
+          "study_type": {
+            "passed": true,
+            "problems": []
+          },
+          "finding_type": {
+            "passed": true,
+            "problems": []
+          },
+          "key_finding": {
+            "passed": false,
+            "problems": [
+              "Not in the quote: DTPCs, KRT17, KRT5."
+            ]
+          }
+        },
+        "summary": {
+          "passed": true,
+          "problems": []
+        }
+      },
+      "model_check": {
+        "claims": [
+          {
+            "kind": "field",
+            "id": "mechanism",
+            "text": "mechanism: keratin 17+ aberrant basaloid drug-tolerant persister population",
+            "verdict": "supported",
+            "evidence": "Using single-cell RNA sequencing of in vitro and in vivo models of EGFR-mutant lung adenocarcinoma residual disease, we demonstrate that EGFR-mutant DTPCs contain a KRT17+KRT5- aberrant basaloid (KAB) population."
+          },
+          {
+            "kind": "field",
+            "id": "variant",
+            "text": "variant: EGFR-mutant",
+            "verdict": "supported",
+            "evidence": "Multi-lineage evolution of drug resistance via a keratin 17+ aberrant basaloid drug-tolerant persister population in EGFR-mutant NSCLC."
+          },
+          {
+            "kind": "field",
+            "id": "context",
+            "text": "context: residual disease following initial osimertinib treatment",
+            "verdict": "supported",
+            "evidence": "Using clinical samples, we demonstrate that KAB DTPCs are significantly enriched in residual disease following initial osimertinib treatment."
+          },
+          {
+            "kind": "field",
+            "id": "drug",
+            "text": "drug: osimertinib",
+            "verdict": "supported",
+            "evidence": "Genetic perturbation of KRT17 was sufficient to shift DTPC sensitivity to osimertinib, highlighting a causal role for KRT17."
+          },
+          {
+            "kind": "field",
+            "id": "setting",
+            "text": "setting: residual disease following initial osimertinib treatment",
+            "verdict": "supported",
+            "evidence": "Using clinical samples, we demonstrate that KAB DTPCs are significantly enriched in residual disease following initial osimertinib treatment."
+          },
+          {
+            "kind": "field",
+            "id": "study_type",
+            "text": "study_type: single-cell RNA sequencing of in vitro and in vivo models... Using clinical samples (classification)",
+            "verdict": "supported",
+            "evidence": "Using single-cell RNA sequencing of in vitro and in vivo models of EGFR-mutant lung adenocarcinoma residual disease, we demonstrate that EGFR-mutant DTPCs contain a KRT17+KRT5- aberrant basaloid (KAB) population."
+          },
+          {
+            "kind": "field",
+            "id": "finding_type",
+            "text": "finding_type: resistance mechanism (classification)",
+            "verdict": "supported",
+            "evidence": "Drug-tolerant persister cells (DTPCs) represent the earliest progeny of resistant disease and play key roles in targeted therapy resistance."
+          },
+          {
+            "kind": "field",
+            "id": "key_finding",
+            "text": "key_finding: EGFR-mutant DTPCs contain a KRT17+KRT5- aberrant basaloid (KAB) population which serves as a multipotent progenitor capable of leveraging diverse mechanisms to resist targeted therapy.",
+            "verdict": "supported",
+            "evidence": "We propose a model wherein EGFR-mutant cells converge onto a plastic KAB state, which serves as a multipotent progenitor capable of leveraging diverse mechanisms to resist targeted therapy."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 1",
+            "text": "Single-cell RNA sequencing of EGFR-mutant residual disease following initial osimertinib treatment identified a keratin 17+ aberrant basaloid drug-tolerant persister population.",
+            "verdict": "beyond",
+            "evidence": null
+          },
+          {
+            "kind": "summary",
+            "id": "summary 2",
+            "text": "This population functions as a multipotent progenitor capable of leveraging diverse mechanisms to resist targeted therapy.",
+            "verdict": "supported",
+            "evidence": "We propose a model wherein EGFR-mutant cells converge onto a plastic KAB state, which serves as a multipotent progenitor capable of leveraging diverse mechanisms to resist targeted therapy."
+          }
+        ],
+        "omitted": [],
+        "model": "groq/openai/gpt-oss-120b"
+      },
+      "check_stamp": "groq/openai/gpt-oss-120b:dc5c5257c358",
+      "route": {
+        "outcome": "review",
+        "reasons": [
+          "Key finding: Not in the quote: DTPCs, KRT17, KRT5.",
+          "Summary sentence 1: the second model could not find this in the abstract."
+        ],
+        "problems": 2,
+        "notes": []
+      }
+    },
+    {
+      "paper": {
+        "pmid": "43139027",
+        "title": "Coupled MAPK output and lineage identity define modes of osimertinib resistance in EGFR-mutant lung adenocarcinoma.",
+        "abstract": "Epidermal growth factor receptor (EGFR)-mutant lung adenocarcinoma comprises ∼20% of non-small cell lung cancers, and nearly all patients relapse on EGFR tyrosine kinase inhibitors. To study how tumor evolution and cell-state plasticity shape therapeutic resistance, we mapped transcriptional state differentiation from single-nucleus RNA sequencing alongside secondary mitogen-activated protein kinase (MAPK) alterations from clinical genomic sequencing across 83 patient samples. Contrasting treatment-naive, minimal residual disease (MRD) and progressive disease reveals a coupling of MAPK signaling and lineage identity, leading to archetypal modes of resistance: MAPK reactivation with retained adenocarcinoma identity and lineage plasticity coincident with MAPK-low transcriptional states. Poorly differentiated states are rare but detectable pre-treatment, enriched at progression with or without overt histologic transformation, and confirmed in matched longitudinal samples. Lastly, we report a convergent phenotypic bottleneck at MRD, motivating a proactive therapeutic strategy guided by signaling output, lineage identity, and genomic context.",
+        "sentences": [
+          "Epidermal growth factor receptor (EGFR)-mutant lung adenocarcinoma comprises ∼20% of non-small cell lung cancers, and nearly all patients relapse on EGFR tyrosine kinase inhibitors.",
+          "To study how tumor evolution and cell-state plasticity shape therapeutic resistance, we mapped transcriptional state differentiation from single-nucleus RNA sequencing alongside secondary mitogen-activated protein kinase (MAPK) alterations from clinical genomic sequencing across 83 patient samples.",
+          "Contrasting treatment-naive, minimal residual disease (MRD) and progressive disease reveals a coupling of MAPK signaling and lineage identity, leading to archetypal modes of resistance: MAPK reactivation with retained adenocarcinoma identity and lineage plasticity coincident with MAPK-low transcriptional states.",
+          "Poorly differentiated states are rare but detectable pre-treatment, enriched at progression with or without overt histologic transformation, and confirmed in matched longitudinal samples.",
+          "Lastly, we report a convergent phenotypic bottleneck at MRD, motivating a proactive therapeutic strategy guided by signaling output, lineage identity, and genomic context."
+        ],
+        "journal": "Cancer Cell",
+        "year": "2026",
+        "authors": [
+          "Zatzman M",
+          "Quintanal-Villalonga A",
+          "Salehi S",
+          "Ceglia N",
+          "Lee JJ",
+          "Pupo AN",
+          "Falcon CJ",
+          "Lankford C",
+          "Snopkowski C",
+          "Bhanot UK",
+          "Ray-Kirton J",
+          "Yang SR",
+          "Aly RG",
+          "Rusk N",
+          "Masilionis I",
+          "Chaudhary O",
+          "Manoj P",
+          "Chaligne R",
+          "McPherson A",
+          "Rudin CM",
+          "Shah SP",
+          "Yu HA"
+        ],
+        "doi": "10.1016/j.ccell.2026.11.005",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "abstract_sha256": "9f8bb180e81e73f280bd2d2a94b137c92869672f1f211d67e1109915bf6b8261",
+        "found_by": [
+          "main"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43139027/"
+      },
+      "screening": {
+        "decision": "include",
+        "reason": "Meets all required criteria.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 2,
+            "evidence": "To study how tumor evolution and cell-state plasticity shape therapeutic resistance, we mapped transcriptional state differentiation from single-nucleus RNA sequencing alongside secondary mitogen-activated protein kinase (MAPK) alterations from clinical genomic sequencing across 83 patient samples.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "yes",
+            "sentence": 0,
+            "evidence": "Coupled MAPK output and lineage identity define modes of osimertinib resistance in EGFR-mutant lung adenocarcinoma.",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "Contrasting treatment-naive, minimal residual disease (MRD) and progressive disease reveals a coupling of MAPK signaling and lineage identity, leading to archetypal modes of resistance: MAPK reactivation with retained adenocarcinoma identity and lineage plasticity coincident with MAPK-low transcriptional states.",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 2,
+            "evidence": "To study how tumor evolution and cell-state plasticity shape therapeutic resistance, we mapped transcriptional state differentiation from single-nucleus RNA sequencing alongside secondary mitogen-activated protein kinase (MAPK) alterations from clinical genomic sequencing across 83 patient samples.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "extraction": {
+        "fields": {
+          "mechanism": {
+            "value": "coupling of MAPK signaling and lineage identity, leading to archetypal modes of resistance: MAPK reactivation with retained adenocarcinoma identity and lineage plasticity coincident with MAPK-low transcriptional states",
+            "sentence": 3,
+            "quote": "coupling of MAPK signaling and lineage identity, leading to archetypal modes of resistance: MAPK reactivation with retained adenocarcinoma identity and lineage plasticity coincident with MAPK-low transcriptional states"
+          },
+          "variant": {
+            "value": "secondary mitogen-activated protein kinase (MAPK) alterations",
+            "sentence": 2,
+            "quote": "secondary mitogen-activated protein kinase (MAPK) alterations"
+          },
+          "context": {
+            "value": "EGFR-mutant lung adenocarcinoma",
+            "sentence": 0,
+            "quote": "EGFR-mutant lung adenocarcinoma"
+          },
+          "drug": {
+            "value": "osimertinib",
+            "sentence": 0,
+            "quote": "osimertinib"
+          },
+          "setting": {
+            "value": "relapse on EGFR tyrosine kinase inhibitors",
+            "sentence": 1,
+            "quote": "relapse on EGFR tyrosine kinase inhibitors"
+          },
+          "study_type": {
+            "value": "single-nucleus RNA sequencing alongside clinical genomic sequencing",
+            "sentence": 2,
+            "quote": "mapped transcriptional state differentiation from single-nucleus RNA sequencing alongside secondary mitogen-activated protein kinase (MAPK) alterations from clinical genomic sequencing"
+          },
+          "n_patients": {
+            "value": "83",
+            "sentence": 2,
+            "quote": "83 patient samples"
+          },
+          "finding_type": {
+            "value": "resistance mechanism",
+            "sentence": 3,
+            "quote": "reveals a coupling of MAPK signaling and lineage identity, leading to archetypal modes of resistance"
+          },
+          "key_finding": {
+            "value": "Contrasting treatment-naive, minimal residual disease (MRD) and progressive disease reveals a coupling of MAPK signaling and lineage identity, leading to archetypal modes of resistance: MAPK reactivation with retained adenocarcinoma identity and lineage plasticity coincident with MAPK-low transcriptional states.",
+            "sentence": 3,
+            "quote": "Contrasting treatment-naive, minimal residual disease (MRD) and progressive disease reveals a coupling of MAPK signaling and lineage identity, leading to archetypal modes of resistance: MAPK reactivation with retained adenocarcinoma identity and lineage plasticity coincident with MAPK-low transcriptional states."
+          }
+        },
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "summary": {
+        "text": "Single-nucleus RNA sequencing of 83 patients with EGFR-mutant lung adenocarcinoma relapsing on osimertinib identified secondary MAPK alterations as a key resistance mechanism. The study revealed that resistance arises through a coupling of MAPK signaling and lineage identity, manifesting as either MAPK reactivation with retained adenocarcinoma identity or lineage plasticity associated with MAPK-low transcriptional states.",
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "code_checks": {
+        "fields": {
+          "mechanism": {
+            "passed": true,
+            "problems": []
+          },
+          "variant": {
+            "passed": true,
+            "problems": []
+          },
+          "context": {
+            "passed": true,
+            "problems": []
+          },
+          "drug": {
+            "passed": true,
+            "problems": []
+          },
+          "setting": {
+            "passed": true,
+            "problems": []
+          },
+          "study_type": {
+            "passed": true,
+            "problems": []
+          },
+          "n_patients": {
+            "passed": true,
+            "problems": []
+          },
+          "finding_type": {
+            "passed": true,
+            "problems": []
+          },
+          "key_finding": {
+            "passed": true,
+            "problems": []
+          }
+        },
+        "summary": {
+          "passed": true,
+          "problems": []
+        }
+      },
+      "model_check": {
+        "claims": [
+          {
+            "kind": "field",
+            "id": "mechanism",
+            "text": "mechanism: coupling of MAPK signaling and lineage identity, leading to archetypal modes of resistance: MAPK reactivation with retained adenocarcinoma identity and lineage plasticity coincident with MAPK-low transcriptional states",
+            "verdict": "supported",
+            "evidence": "Contrasting treatment-naive, minimal residual disease (MRD) and progressive disease reveals a coupling of MAPK signaling and lineage identity, leading to archetypal modes of resistance: MAPK reactivation with retained adenocarcinoma identity and lineage plasticity coincident with MAPK-low transcriptional states."
+          },
+          {
+            "kind": "field",
+            "id": "variant",
+            "text": "variant: secondary mitogen-activated protein kinase (MAPK) alterations",
+            "verdict": "supported",
+            "evidence": "To study how tumor evolution and cell-state plasticity shape therapeutic resistance, we mapped transcriptional state differentiation from single-nucleus RNA sequencing alongside secondary mitogen-activated protein kinase (MAPK) alterations from clinical genomic sequencing across 83 patient samples."
+          },
+          {
+            "kind": "field",
+            "id": "context",
+            "text": "context: EGFR-mutant lung adenocarcinoma",
+            "verdict": "supported",
+            "evidence": "Epidermal growth factor receptor (EGFR)-mutant lung adenocarcinoma comprises ∼20% of non-small cell lung cancers, and nearly all patients relapse on EGFR tyrosine kinase inhibitors."
+          },
+          {
+            "kind": "field",
+            "id": "drug",
+            "text": "drug: osimertinib",
+            "verdict": "supported",
+            "evidence": "Coupled MAPK output and lineage identity define modes of osimertinib resistance in EGFR-mutant lung adenocarcinoma."
+          },
+          {
+            "kind": "field",
+            "id": "setting",
+            "text": "setting: relapse on EGFR tyrosine kinase inhibitors",
+            "verdict": "supported",
+            "evidence": "Epidermal growth factor receptor (EGFR)-mutant lung adenocarcinoma comprises ∼20% of non-small cell lung cancers, and nearly all patients relapse on EGFR tyrosine kinase inhibitors."
+          },
+          {
+            "kind": "field",
+            "id": "study_type",
+            "text": "study_type: single-nucleus RNA sequencing alongside clinical genomic sequencing (classification)",
+            "verdict": "supported",
+            "evidence": "To study how tumor evolution and cell-state plasticity shape therapeutic resistance, we mapped transcriptional state differentiation from single-nucleus RNA sequencing alongside secondary mitogen-activated protein kinase (MAPK) alterations from clinical genomic sequencing across 83 patient samples."
+          },
+          {
+            "kind": "field",
+            "id": "n_patients",
+            "text": "n_patients: 83",
+            "verdict": "supported",
+            "evidence": "To study how tumor evolution and cell-state plasticity shape therapeutic resistance, we mapped transcriptional state differentiation from single-nucleus RNA sequencing alongside secondary mitogen-activated protein kinase (MAPK) alterations from clinical genomic sequencing across 83 patient samples."
+          },
+          {
+            "kind": "field",
+            "id": "finding_type",
+            "text": "finding_type: resistance mechanism (classification)",
+            "verdict": "supported",
+            "evidence": "Contrasting treatment-naive, minimal residual disease (MRD) and progressive disease reveals a coupling of MAPK signaling and lineage identity, leading to archetypal modes of resistance: MAPK reactivation with retained adenocarcinoma identity and lineage plasticity coincident with MAPK-low transcriptional states."
+          },
+          {
+            "kind": "field",
+            "id": "key_finding",
+            "text": "key_finding: Contrasting treatment-naive, minimal residual disease (MRD) and progressive disease reveals a coupling of MAPK signaling and lineage identity, leading to archetypal modes of resistance: MAPK reactivation with retained adenocarcinoma identity and lineage plasticity coincident with MAPK-low transcriptional states.",
+            "verdict": "supported",
+            "evidence": "Contrasting treatment-naive, minimal residual disease (MRD) and progressive disease reveals a coupling of MAPK signaling and lineage identity, leading to archetypal modes of resistance: MAPK reactivation with retained adenocarcinoma identity and lineage plasticity coincident with MAPK-low transcriptional states."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 1",
+            "text": "Single-nucleus RNA sequencing of 83 patients with EGFR-mutant lung adenocarcinoma relapsing on osimertinib identified secondary MAPK alterations as a key resistance mechanism.",
+            "verdict": "beyond",
+            "evidence": null
+          },
+          {
+            "kind": "summary",
+            "id": "summary 2",
+            "text": "The study revealed that resistance arises through a coupling of MAPK signaling and lineage identity, manifesting as either MAPK reactivation with retained adenocarcinoma identity or lineage plasticity associated with MAPK-low transcriptional states.",
+            "verdict": "supported",
+            "evidence": "Contrasting treatment-naive, minimal residual disease (MRD) and progressive disease reveals a coupling of MAPK signaling and lineage identity, leading to archetypal modes of resistance: MAPK reactivation with retained adenocarcinoma identity and lineage plasticity coincident with MAPK-low transcriptional states."
+          }
+        ],
+        "omitted": [],
+        "model": "groq/openai/gpt-oss-120b"
+      },
+      "check_stamp": "groq/openai/gpt-oss-120b:dc5c5257c358",
+      "route": {
+        "outcome": "review",
+        "reasons": [
+          "Summary sentence 1: the second model could not find this in the abstract."
+        ],
+        "problems": 1,
+        "notes": []
+      }
+    },
+    {
+      "paper": {
+        "pmid": "43126426",
+        "title": "Antigen Presentation in EGFR-Mutant Non-Small Cell Lung Cancer: Immune Escape and Restoration Strategies.",
+        "abstract": "After progression on epidermal growth factor receptor (EGFR) tyrosine kinase inhibitors (TKIs), adding immune checkpoint blockade to chemotherapy has not met prespecified primary efficacy criteria in major trials of EGFR-mutant non-small-cell lung cancer (NSCLC). Whether impaired tumor-cell antigen presentation contributes to these outcomes remains unresolved. This critical narrative review separates evidence by treatment state and readout, distinguishing antigen-processing and presentation machinery (APM) expression, recovered human leukocyte antigen class I (HLA-I)-associated peptides, defined surface peptide-HLA ligands, and cognate CD8+ T-cell function. EGFR-MEK-ERK and EGFR-SHP2-STAT1 studies support modifiable major histocompatibility complex class I (MHC-I) expression or interferon-γ responses in defined models, including antigen-specific effects in engineered systems. Osimertinib-resistant lung adenocarcinoma cell lines show altered recovered HLA-I-associated peptide repertoires, whereas a patient case documents loss of an EGFR-driver neoantigen source without isolating the responsible selection pressure. These observations do not establish a shared patient-level trajectory or loss of endogenous-epitope-specific recognition. By distinguishing potentially reversible APM regulation from antigen-source loss, structural HLA defects, and non-APM immune dysfunction, we clarify what evidence is needed to evaluate restoration or recognition-bypass strategies. No longitudinal patient study reviewed links a defined treatment state, an endogenous tumor-surface ligand, and matched cognate T-cell function; biomarker-guided treatment selection remains unvalidated.",
+        "sentences": [
+          "After progression on epidermal growth factor receptor (EGFR) tyrosine kinase inhibitors (TKIs), adding immune checkpoint blockade to chemotherapy has not met prespecified primary efficacy criteria in major trials of EGFR-mutant non-small-cell lung cancer (NSCLC).",
+          "Whether impaired tumor-cell antigen presentation contributes to these outcomes remains unresolved.",
+          "This critical narrative review separates evidence by treatment state and readout, distinguishing antigen-processing and presentation machinery (APM) expression, recovered human leukocyte antigen class I (HLA-I)-associated peptides, defined surface peptide-HLA ligands, and cognate CD8+ T-cell function.",
+          "EGFR-MEK-ERK and EGFR-SHP2-STAT1 studies support modifiable major histocompatibility complex class I (MHC-I) expression or interferon-γ responses in defined models, including antigen-specific effects in engineered systems.",
+          "Osimertinib-resistant lung adenocarcinoma cell lines show altered recovered HLA-I-associated peptide repertoires, whereas a patient case documents loss of an EGFR-driver neoantigen source without isolating the responsible selection pressure.",
+          "These observations do not establish a shared patient-level trajectory or loss of endogenous-epitope-specific recognition.",
+          "By distinguishing potentially reversible APM regulation from antigen-source loss, structural HLA defects, and non-APM immune dysfunction, we clarify what evidence is needed to evaluate restoration or recognition-bypass strategies.",
+          "No longitudinal patient study reviewed links a defined treatment state, an endogenous tumor-surface ligand, and matched cognate T-cell function; biomarker-guided treatment selection remains unvalidated."
+        ],
+        "journal": "Crit Rev Oncol Hematol",
+        "year": "2026",
+        "authors": [
+          "Zhang W",
+          "Li K",
+          "Ma M",
+          "Zhou J",
+          "Xing S"
+        ],
+        "doi": "10.1016/j.critrevonc.2026.105740",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "abstract_sha256": "68b7709c1acd116874b9d5af0fae2918fcbdfc4189505d04e01edbc5748c3569",
+        "found_by": [
+          "main"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43126426/"
+      },
+      "screening": {
+        "decision": "include",
+        "reason": "Meets all required criteria.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 5,
+            "evidence": "Osimertinib-resistant lung adenocarcinoma cell lines show altered recovered HLA-I-associated peptide repertoires, whereas a patient case documents loss of an EGFR-driver neoantigen source without isolating the responsible selection pressure.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "yes",
+            "sentence": 5,
+            "evidence": "Osimertinib-resistant lung adenocarcinoma cell lines show altered recovered HLA-I-associated peptide repertoires, whereas a patient case documents loss of an EGFR-driver neoantigen source without isolating the responsible selection pressure.",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "yes",
+            "sentence": 5,
+            "evidence": "Osimertinib-resistant lung adenocarcinoma cell lines show altered recovered HLA-I-associated peptide repertoires, whereas a patient case documents loss of an EGFR-driver neoantigen source without isolating the responsible selection pressure.",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "no",
+            "sentence": 3,
+            "evidence": "This critical narrative review separates evidence by treatment state and readout, distinguishing antigen-processing and presentation machinery (APM) expression, recovered human leukocyte antigen class I (HLA-I)-associated peptides, defined surface peptide-HLA ligands, and cognate CD8+ T-cell function.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "extraction": {
+        "fields": {
+          "mechanism": {
+            "value": "impaired tumor-cell antigen presentation",
+            "sentence": 2,
+            "quote": "impaired tumor-cell antigen presentation"
+          },
+          "variant": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "context": {
+            "value": "After progression on epidermal growth factor receptor (EGFR) tyrosine kinase inhibitors (TKIs)",
+            "sentence": 1,
+            "quote": "After progression on epidermal growth factor receptor (EGFR) tyrosine kinase inhibitors (TKIs)"
+          },
+          "drug": {
+            "value": "immune checkpoint blockade to chemotherapy",
+            "sentence": 1,
+            "quote": "adding immune checkpoint blockade to chemotherapy"
+          },
+          "setting": {
+            "value": "After progression on epidermal growth factor receptor (EGFR) tyrosine kinase inhibitors (TKIs)",
+            "sentence": 1,
+            "quote": "After progression on epidermal growth factor receptor (EGFR) tyrosine kinase inhibitors (TKIs)"
+          },
+          "study_type": {
+            "value": "critical narrative review",
+            "sentence": 3,
+            "quote": "This critical narrative review"
+          },
+          "n_patients": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "finding_type": {
+            "value": "resistance mechanism",
+            "sentence": 2,
+            "quote": "Whether impaired tumor-cell antigen presentation contributes to these outcomes remains unresolved."
+          },
+          "key_finding": {
+            "value": "No longitudinal patient study reviewed links a defined treatment state, an endogenous tumor-surface ligand, and matched cognate T-cell function; biomarker-guided treatment selection remains unvalidated.",
+            "sentence": 8,
+            "quote": "No longitudinal patient study reviewed links a defined treatment state, an endogenous tumor-surface ligand, and matched cognate T-cell function; biomarker-guided treatment selection remains unvalidated."
+          }
+        },
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "summary": {
+        "text": "This critical narrative review identifies impaired tumor-cell antigen presentation as a resistance mechanism following progression on EGFR tyrosine kinase inhibitors. It concludes that no longitudinal patient study has yet linked a defined treatment state, an endogenous tumor-surface ligand, and matched cognate T-cell function, leaving biomarker-guided treatment selection unvalidated.",
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "code_checks": {
+        "fields": {
+          "mechanism": {
+            "passed": true,
+            "problems": []
+          },
+          "context": {
+            "passed": true,
+            "problems": []
+          },
+          "drug": {
+            "passed": true,
+            "problems": []
+          },
+          "setting": {
+            "passed": true,
+            "problems": []
+          },
+          "study_type": {
+            "passed": true,
+            "problems": []
+          },
+          "finding_type": {
+            "passed": true,
+            "problems": []
+          },
+          "key_finding": {
+            "passed": true,
+            "problems": []
+          }
+        },
+        "summary": {
+          "passed": true,
+          "problems": []
+        }
+      },
+      "model_check": {
+        "claims": [
+          {
+            "kind": "field",
+            "id": "mechanism",
+            "text": "mechanism: impaired tumor-cell antigen presentation",
+            "verdict": "beyond",
+            "evidence": null
+          },
+          {
+            "kind": "field",
+            "id": "context",
+            "text": "context: After progression on epidermal growth factor receptor (EGFR) tyrosine kinase inhibitors (TKIs)",
+            "verdict": "supported",
+            "evidence": "After progression on epidermal growth factor receptor (EGFR) tyrosine kinase inhibitors (TKIs), adding immune checkpoint blockade to chemotherapy has not met prespecified primary efficacy criteria in major trials of EGFR-mutant non-small-cell lung cancer (NSCLC)."
+          },
+          {
+            "kind": "field",
+            "id": "drug",
+            "text": "drug: immune checkpoint blockade to chemotherapy",
+            "verdict": "supported",
+            "evidence": "After progression on epidermal growth factor receptor (EGFR) tyrosine kinase inhibitors (TKIs), adding immune checkpoint blockade to chemotherapy has not met prespecified primary efficacy criteria in major trials of EGFR-mutant non-small-cell lung cancer (NSCLC)."
+          },
+          {
+            "kind": "field",
+            "id": "setting",
+            "text": "setting: After progression on epidermal growth factor receptor (EGFR) tyrosine kinase inhibitors (TKIs)",
+            "verdict": "supported",
+            "evidence": "After progression on epidermal growth factor receptor (EGFR) tyrosine kinase inhibitors (TKIs), adding immune checkpoint blockade to chemotherapy has not met prespecified primary efficacy criteria in major trials of EGFR-mutant non-small-cell lung cancer (NSCLC)."
+          },
+          {
+            "kind": "field",
+            "id": "study_type",
+            "text": "study_type: critical narrative review (classification)",
+            "verdict": "supported",
+            "evidence": "This critical narrative review separates evidence by treatment state and readout, distinguishing antigen-processing and presentation machinery (APM) expression, recovered human leukocyte antigen class I (HLA-I)-associated peptides, defined surface peptide-HLA ligands, and cognate CD8+ T-cell function."
+          },
+          {
+            "kind": "field",
+            "id": "finding_type",
+            "text": "finding_type: resistance mechanism (classification)",
+            "verdict": "supported",
+            "evidence": "Osimertinib-resistant lung adenocarcinoma cell lines show altered recovered HLA-I-associated peptide repertoires, whereas a patient case documents loss of an EGFR-driver neoantigen source without isolating the responsible selection pressure."
+          },
+          {
+            "kind": "field",
+            "id": "key_finding",
+            "text": "key_finding: No longitudinal patient study reviewed links a defined treatment state, an endogenous tumor-surface ligand, and matched cognate T-cell function; biomarker-guided treatment selection remains unvalidated.",
+            "verdict": "supported",
+            "evidence": "No longitudinal patient study reviewed links a defined treatment state, an endogenous tumor-surface ligand, and matched cognate T-cell function; biomarker-guided treatment selection remains unvalidated."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 1",
+            "text": "This critical narrative review identifies impaired tumor-cell antigen presentation as a resistance mechanism following progression on EGFR tyrosine kinase inhibitors.",
+            "verdict": "contradicted",
+            "evidence": "Whether impaired tumor-cell antigen presentation contributes to these outcomes remains unresolved."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 2",
+            "text": "It concludes that no longitudinal patient study has yet linked a defined treatment state, an endogenous tumor-surface ligand, and matched cognate T-cell function, leaving biomarker-guided treatment selection unvalidated.",
+            "verdict": "supported",
+            "evidence": "No longitudinal patient study reviewed links a defined treatment state, an endogenous tumor-surface ligand, and matched cognate T-cell function; biomarker-guided treatment selection remains unvalidated."
+          }
+        ],
+        "omitted": [],
+        "model": "groq/openai/gpt-oss-120b"
+      },
+      "check_stamp": "groq/openai/gpt-oss-120b:dc5c5257c358",
+      "route": {
+        "outcome": "review",
+        "reasons": [
+          "Mechanism: the second model could not find this in the abstract.",
+          "Summary sentence 1: the second model says the abstract states something different."
+        ],
+        "problems": 2,
+        "notes": []
+      }
+    },
+    {
+      "paper": {
+        "pmid": "43122234",
+        "title": "Dual Targeting of the FOXM1-ELF3 Reciprocal Transcriptional Circuit as a Promising Therapeutic Strategy for Refractory NSCLC.",
+        "abstract": "Refractory malignancies frequently rewire transcriptional networks to sustain survival and evade therapy, underscoring the need for strategies that dismantle core oncogenic circuits. Here, we demonstrate that FOXM1 and ELF3 bind each other's promoter regions, establishing a self-reinforcing reciprocal transcriptional circuit that drives feedforward amplification of the Hippo pathway effector YAP1. Using non-small cell lung cancer (NSCLC) as a primary model, we employed thiostrepton (TST) and auranofin (ANF) to pharmacologically target FOXM1 and ELF3, respectively. Dual inhibition synergistically suppressed FOXM1-ELF3-YAP1 oncogenic signaling, achieving marked tumor regression in an A549 NSCLC subcutaneous xenograft mouse model without overt systemic toxicity at the doses and duration tested, as confirmed by histopathological and serum biochemical analyses. Restoration of YAP1 by exogenous expression significantly rescued cell viability under dual inhibition, identifying YAP1 as a principal downstream mediator of this circuit; YAP1 depletion only partially phenocopied dual inhibition, and combined FOXM1/ELF3 loss reduced viability more than YAP1 loss alone, indicating that the circuit also engages YAP1-independent outputs. Importantly, the synergistic activity of dual blockade was conserved in independently established resistance models against both 2nd-generation (afatinib; HCC827AR) and 3rd-generation (osimertinib; HCC827OR) EGFR-TKIs, yielding ZIP synergy scores exceeding 30 in both models. Collectively, these findings identify the FOXM1-ELF3 reciprocal transcriptional circuit as a therapeutically actionable vulnerability and support dual targeting of this axis as a promising strategy for refractory NSCLC, including EGFR-TKI-resistant disease.",
+        "sentences": [
+          "Refractory malignancies frequently rewire transcriptional networks to sustain survival and evade therapy, underscoring the need for strategies that dismantle core oncogenic circuits.",
+          "Here, we demonstrate that FOXM1 and ELF3 bind each other's promoter regions, establishing a self-reinforcing reciprocal transcriptional circuit that drives feedforward amplification of the Hippo pathway effector YAP1.",
+          "Using non-small cell lung cancer (NSCLC) as a primary model, we employed thiostrepton (TST) and auranofin (ANF) to pharmacologically target FOXM1 and ELF3, respectively.",
+          "Dual inhibition synergistically suppressed FOXM1-ELF3-YAP1 oncogenic signaling, achieving marked tumor regression in an A549 NSCLC subcutaneous xenograft mouse model without overt systemic toxicity at the doses and duration tested, as confirmed by histopathological and serum biochemical analyses.",
+          "Restoration of YAP1 by exogenous expression significantly rescued cell viability under dual inhibition, identifying YAP1 as a principal downstream mediator of this circuit; YAP1 depletion only partially phenocopied dual inhibition, and combined FOXM1/ELF3 loss reduced viability more than YAP1 loss alone, indicating that the circuit also engages YAP1-independent outputs.",
+          "Importantly, the synergistic activity of dual blockade was conserved in independently established resistance models against both 2nd-generation (afatinib; HCC827AR) and 3rd-generation (osimertinib; HCC827OR) EGFR-TKIs, yielding ZIP synergy scores exceeding 30 in both models.",
+          "Collectively, these findings identify the FOXM1-ELF3 reciprocal transcriptional circuit as a therapeutically actionable vulnerability and support dual targeting of this axis as a promising strategy for refractory NSCLC, including EGFR-TKI-resistant disease."
+        ],
+        "journal": "Int J Biol Sci",
+        "year": "2027",
+        "authors": [
+          "Lee JS",
+          "Choi YE",
+          "Kim J",
+          "Choi Y",
+          "Goh SH"
+        ],
+        "doi": "10.7150/ijbs.138349",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "abstract_sha256": "198ed2db6b08ab5015b5851128c8a345c2b377a83464f11e6fceffd8c254da8e",
+        "found_by": [
+          "main"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43122234/"
+      },
+      "screening": {
+        "decision": "include",
+        "reason": "Meets all required criteria.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 6,
+            "evidence": "Importantly, the synergistic activity of dual blockade was conserved in independently established resistance models against both 2nd-generation (afatinib; HCC827AR) and 3rd-generation (osimertinib; HCC827OR) EGFR-TKIs, yielding ZIP synergy scores exceeding 30 in both models.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "yes",
+            "sentence": 6,
+            "evidence": "Importantly, the synergistic activity of dual blockade was conserved in independently established resistance models against both 2nd-generation (afatinib; HCC827AR) and 3rd-generation (osimertinib; HCC827OR) EGFR-TKIs, yielding ZIP synergy scores exceeding 30 in both models.",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "yes",
+            "sentence": 6,
+            "evidence": "Importantly, the synergistic activity of dual blockade was conserved in independently established resistance models against both 2nd-generation (afatinib; HCC827AR) and 3rd-generation (osimertinib; HCC827OR) EGFR-TKIs, yielding ZIP synergy scores exceeding 30 in both models.",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 4,
+            "evidence": "Dual inhibition synergistically suppressed FOXM1-ELF3-YAP1 oncogenic signaling, achieving marked tumor regression in an A549 NSCLC subcutaneous xenograft mouse model without overt systemic toxicity at the doses and duration tested, as confirmed by histopathological and serum biochemical analyses.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "extraction": {
+        "fields": {
+          "mechanism": {
+            "value": "FOXM1-ELF3 reciprocal transcriptional circuit",
+            "sentence": 2,
+            "quote": "FOXM1 and ELF3 bind each other's promoter regions, establishing a self-reinforcing reciprocal transcriptional circuit"
+          },
+          "variant": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "context": {
+            "value": "resistance models against both 2nd-generation (afatinib; HCC827AR) and 3rd-generation (osimertinib; HCC827OR) EGFR-TKIs",
+            "sentence": 6,
+            "quote": "independently established resistance models against both 2nd-generation (afatinib; HCC827AR) and 3rd-generation (osimertinib; HCC827OR) EGFR-TKIs"
+          },
+          "drug": {
+            "value": "thiostrepton (TST) and auranofin (ANF)",
+            "sentence": 3,
+            "quote": "thiostrepton (TST) and auranofin (ANF)"
+          },
+          "setting": {
+            "value": "refractory NSCLC, including EGFR-TKI-resistant disease",
+            "sentence": 7,
+            "quote": "refractory NSCLC, including EGFR-TKI-resistant disease"
+          },
+          "study_type": {
+            "value": "cell-line study and mouse xenograft model",
+            "sentence": 4,
+            "quote": "A549 NSCLC subcutaneous xenograft mouse model"
+          },
+          "n_patients": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "finding_type": {
+            "value": "resistance mechanism",
+            "sentence": 7,
+            "quote": "these findings identify the FOXM1-ELF3 reciprocal transcriptional circuit as a therapeutically actionable vulnerability"
+          },
+          "key_finding": {
+            "value": "Dual inhibition synergistically suppressed FOXM1-ELF3-YAP1 oncogenic signaling, achieving marked tumor regression in an A549 NSCLC subcutaneous xenograft mouse model without overt systemic toxicity at the doses and duration tested.",
+            "sentence": 4,
+            "quote": "Dual inhibition synergistically suppressed FOXM1-ELF3-YAP1 oncogenic signaling, achieving marked tumor regression in an A549 NSCLC subcutaneous xenograft mouse model without overt systemic toxicity at the doses and duration tested"
+          }
+        },
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "summary": {
+        "text": "In models of EGFR-TKI-resistant NSCLC, the FOXM1-ELF3 reciprocal transcriptional circuit drives resistance to both afatinib and osimertinib. Dual inhibition with thiostrepton and auranofin synergistically suppresses this oncogenic signaling, resulting in marked tumor regression in xenograft models without overt systemic toxicity.",
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "code_checks": {
+        "fields": {
+          "mechanism": {
+            "passed": true,
+            "problems": []
+          },
+          "context": {
+            "passed": true,
+            "problems": []
+          },
+          "drug": {
+            "passed": true,
+            "problems": []
+          },
+          "setting": {
+            "passed": true,
+            "problems": []
+          },
+          "study_type": {
+            "passed": true,
+            "problems": []
+          },
+          "finding_type": {
+            "passed": true,
+            "problems": []
+          },
+          "key_finding": {
+            "passed": true,
+            "problems": []
+          }
+        },
+        "summary": {
+          "passed": true,
+          "problems": []
+        }
+      },
+      "model_check": {
+        "claims": [
+          {
+            "kind": "field",
+            "id": "mechanism",
+            "text": "mechanism: FOXM1-ELF3 reciprocal transcriptional circuit",
+            "verdict": "supported",
+            "evidence": "Here, we demonstrate that FOXM1 and ELF3 bind each other's promoter regions, establishing a self-reinforcing reciprocal transcriptional circuit that drives feedforward amplification of the Hippo pathway effector YAP1."
+          },
+          {
+            "kind": "field",
+            "id": "context",
+            "text": "context: resistance models against both 2nd-generation (afatinib; HCC827AR) and 3rd-generation (osimertinib; HCC827OR) EGFR-TKIs",
+            "verdict": "supported",
+            "evidence": "Importantly, the synergistic activity of dual blockade was conserved in independently established resistance models against both 2nd-generation (afatinib; HCC827AR) and 3rd-generation (osimertinib; HCC827OR) EGFR-TKIs, yielding ZIP synergy scores exceeding 30 in both models."
+          },
+          {
+            "kind": "field",
+            "id": "drug",
+            "text": "drug: thiostrepton (TST) and auranofin (ANF)",
+            "verdict": "supported",
+            "evidence": "Using non-small cell lung cancer (NSCLC) as a primary model, we employed thiostrepton (TST) and auranofin (ANF) to pharmacologically target FOXM1 and ELF3, respectively."
+          },
+          {
+            "kind": "field",
+            "id": "setting",
+            "text": "setting: refractory NSCLC, including EGFR-TKI-resistant disease",
+            "verdict": "supported",
+            "evidence": "Collectively, these findings identify the FOXM1-ELF3 reciprocal transcriptional circuit as a therapeutically actionable vulnerability and support dual targeting of this axis as a promising strategy for refractory NSCLC, including EGFR-TKI-resistant disease."
+          },
+          {
+            "kind": "field",
+            "id": "study_type",
+            "text": "study_type: cell-line study and mouse xenograft model (classification)",
+            "verdict": "supported",
+            "evidence": "Dual inhibition synergistically suppressed FOXM1-ELF3-YAP1 oncogenic signaling, achieving marked tumor regression in an A549 NSCLC subcutaneous xenograft mouse model without overt systemic toxicity at the doses and duration tested, as confirmed by histopathological and serum biochemical analyses."
+          },
+          {
+            "kind": "field",
+            "id": "finding_type",
+            "text": "finding_type: resistance mechanism (classification)",
+            "verdict": "beyond",
+            "evidence": null
+          },
+          {
+            "kind": "field",
+            "id": "key_finding",
+            "text": "key_finding: Dual inhibition synergistically suppressed FOXM1-ELF3-YAP1 oncogenic signaling, achieving marked tumor regression in an A549 NSCLC subcutaneous xenograft mouse model without overt systemic toxicity at the doses and duration tested.",
+            "verdict": "supported",
+            "evidence": "Dual inhibition synergistically suppressed FOXM1-ELF3-YAP1 oncogenic signaling, achieving marked tumor regression in an A549 NSCLC subcutaneous xenograft mouse model without overt systemic toxicity at the doses and duration tested, as confirmed by histopathological and serum biochemical analyses."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 1",
+            "text": "In models of EGFR-TKI-resistant NSCLC, the FOXM1-ELF3 reciprocal transcriptional circuit drives resistance to both afatinib and osimertinib.",
+            "verdict": "beyond",
+            "evidence": null
+          },
+          {
+            "kind": "summary",
+            "id": "summary 2",
+            "text": "Dual inhibition with thiostrepton and auranofin synergistically suppresses this oncogenic signaling, resulting in marked tumor regression in xenograft models without overt systemic toxicity.",
+            "verdict": "supported",
+            "evidence": "Dual inhibition synergistically suppressed FOXM1-ELF3-YAP1 oncogenic signaling, achieving marked tumor regression in an A549 NSCLC subcutaneous xenograft mouse model without overt systemic toxicity at the doses and duration tested, as confirmed by histopathological and serum biochemical analyses."
+          }
+        ],
+        "omitted": [],
+        "model": "groq/openai/gpt-oss-120b"
+      },
+      "check_stamp": "groq/openai/gpt-oss-120b:dc5c5257c358",
+      "route": {
+        "outcome": "review",
+        "reasons": [
+          "Summary sentence 1: the second model could not find this in the abstract."
+        ],
+        "problems": 1,
+        "notes": [
+          "Finding type: a judgement the second model could not confirm from the abstract."
+        ]
+      }
+    },
+    {
+      "paper": {
+        "pmid": "43117719",
+        "title": "Curcumin induces ferroptosis via targeting HMOX1 and USP51-mediated GPX4 downregulation to overcome Osimertinib resistance in NSCLC.",
+        "abstract": "Acquired resistance to Osimertinib, a third-generation epidermal growth factor receptor tyrosine kinase inhibitor (EGFR-TKI), remains a major challenge in the treatment of EGFR-mutant non-small cell lung cancer (NSCLC). This study aims to investigate the role and underlying mechanism of curcumin in overcoming Osimertinib resistance. Curcumin significantly enhances Osimertinib efficacy in resistant NSCLC cell lines (HCC827OR and PC9OR), reducing IC 5 0 values and achieving strong synergy (ZIP scores: 15.623 and 20.911). RNA-seq and KEGG pathway analysis reveal ferroptosis activation as a key mechanism. Furthermore, combination therapy upregulates heme oxygenase 1 (HMOX1), downregulates glutathione peroxidase 4 (GPX4), and triggers hallmark ferroptotic changes, including iron accumulation, lipid peroxidation, reactive oxygen species (ROS) elevation, and mitochondrial shrinkage with cristae loss. Ferrostatin-1, a ferroptosis inhibitor, reverses these effects, restoring GPX4 expression, reducing ROS and lipid peroxidation, and rescuing cell viability, confirming ferroptosis as essential for synergy. In vivo, combination therapy markedly suppresses tumor growth in PC9OR xenografts compared with monotherapy, reducing tumor volume and weight, decreasing Ki67-positive cells, and modulating HMOX1/GPX4 expression in tumor tissues. Mechanistically, target-engagement experiments and molecular docking analysis show that curcumin could directly target HMOX1, and silencing HMOX1 attenuates the synergistic effect and the ferroptosis induction. Additionally, combination therapy could downregulate GPX4 by reducing USP51, a GPX4 stability regulator, and overexpression of GPX4 or USP51 markedly rescues the combination effect. In conclusion, curcumin synergizes with Osimertinib to overcome acquired resistance in NSCLC by triggering ferroptosis through direct targeting of HMOX1 and promoting GPX4 ubiquitination and degradation by inhibiting USP51. These findings provide a promising therapeutic strategy and rationale for clinical translation of ferroptosis-targeted interventions in EGFR-TKI-resistant NSCLC.",
+        "sentences": [
+          "Acquired resistance to Osimertinib, a third-generation epidermal growth factor receptor tyrosine kinase inhibitor (EGFR-TKI), remains a major challenge in the treatment of EGFR-mutant non-small cell lung cancer (NSCLC).",
+          "This study aims to investigate the role and underlying mechanism of curcumin in overcoming Osimertinib resistance.",
+          "Curcumin significantly enhances Osimertinib efficacy in resistant NSCLC cell lines (HCC827OR and PC9OR), reducing IC 5 0 values and achieving strong synergy (ZIP scores: 15.623 and 20.911).",
+          "RNA-seq and KEGG pathway analysis reveal ferroptosis activation as a key mechanism.",
+          "Furthermore, combination therapy upregulates heme oxygenase 1 (HMOX1), downregulates glutathione peroxidase 4 (GPX4), and triggers hallmark ferroptotic changes, including iron accumulation, lipid peroxidation, reactive oxygen species (ROS) elevation, and mitochondrial shrinkage with cristae loss.",
+          "Ferrostatin-1, a ferroptosis inhibitor, reverses these effects, restoring GPX4 expression, reducing ROS and lipid peroxidation, and rescuing cell viability, confirming ferroptosis as essential for synergy.",
+          "In vivo, combination therapy markedly suppresses tumor growth in PC9OR xenografts compared with monotherapy, reducing tumor volume and weight, decreasing Ki67-positive cells, and modulating HMOX1/GPX4 expression in tumor tissues.",
+          "Mechanistically, target-engagement experiments and molecular docking analysis show that curcumin could directly target HMOX1, and silencing HMOX1 attenuates the synergistic effect and the ferroptosis induction.",
+          "Additionally, combination therapy could downregulate GPX4 by reducing USP51, a GPX4 stability regulator, and overexpression of GPX4 or USP51 markedly rescues the combination effect.",
+          "In conclusion, curcumin synergizes with Osimertinib to overcome acquired resistance in NSCLC by triggering ferroptosis through direct targeting of HMOX1 and promoting GPX4 ubiquitination and degradation by inhibiting USP51.",
+          "These findings provide a promising therapeutic strategy and rationale for clinical translation of ferroptosis-targeted interventions in EGFR-TKI-resistant NSCLC."
+        ],
+        "journal": "Acta Biochim Biophys Sin (Shanghai)",
+        "year": "2026",
+        "authors": [
+          "Zhang P",
+          "Wu Z",
+          "Huang S",
+          "Hu Z",
+          "Liu X",
+          "Peng T",
+          "Li J",
+          "Zhang Q",
+          "Liu F",
+          "Diao Y",
+          "Zhang W",
+          "Ying Y"
+        ],
+        "doi": "10.3724/abbs.2026210",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "abstract_sha256": "b413ab8d7cfe43fea30fc66c1adbb99db9558fc396c617d0d6099aa0c860da44",
+        "found_by": [
+          "main",
+          "second"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43117719/"
+      },
+      "screening": {
+        "decision": "include",
+        "reason": "Meets all required criteria.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 1,
+            "evidence": "Acquired resistance to Osimertinib, a third-generation epidermal growth factor receptor tyrosine kinase inhibitor (EGFR-TKI), remains a major challenge in the treatment of EGFR-mutant non-small cell lung cancer (NSCLC).",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "yes",
+            "sentence": 1,
+            "evidence": "Acquired resistance to Osimertinib, a third-generation epidermal growth factor receptor tyrosine kinase inhibitor (EGFR-TKI), remains a major challenge in the treatment of EGFR-mutant non-small cell lung cancer (NSCLC).",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "yes",
+            "sentence": 1,
+            "evidence": "Acquired resistance to Osimertinib, a third-generation epidermal growth factor receptor tyrosine kinase inhibitor (EGFR-TKI), remains a major challenge in the treatment of EGFR-mutant non-small cell lung cancer (NSCLC).",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "Curcumin significantly enhances Osimertinib efficacy in resistant NSCLC cell lines (HCC827OR and PC9OR), reducing IC 5 0 values and achieving strong synergy (ZIP scores: 15.623 and 20.911).",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "extraction": {
+        "fields": {
+          "mechanism": {
+            "value": "ferroptosis via targeting HMOX1 and USP51-mediated GPX4 downregulation",
+            "sentence": 0,
+            "quote": "Curcumin induces ferroptosis via targeting HMOX1 and USP51-mediated GPX4 downregulation to overcome Osimertinib resistance in NSCLC."
+          },
+          "variant": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "context": {
+            "value": "acquired resistance to Osimertinib",
+            "sentence": 1,
+            "quote": "Acquired resistance to Osimertinib"
+          },
+          "drug": {
+            "value": "curcumin and Osimertinib",
+            "sentence": 10,
+            "quote": "curcumin synergizes with Osimertinib"
+          },
+          "setting": {
+            "value": "acquired resistance",
+            "sentence": 1,
+            "quote": "Acquired resistance to Osimertinib"
+          },
+          "study_type": {
+            "value": "cell-line study and in vivo xenograft study",
+            "sentence": 3,
+            "quote": "Curcumin significantly enhances Osimertinib efficacy in resistant NSCLC cell lines (HCC827OR and PC9OR)"
+          },
+          "n_patients": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "finding_type": {
+            "value": "resistance mechanism",
+            "sentence": 10,
+            "quote": "In conclusion, curcumin synergizes with Osimertinib to overcome acquired resistance in NSCLC by triggering ferroptosis through direct targeting of HMOX1 and promoting GPX4 ubiquitination and degradation by inhibiting USP51."
+          },
+          "key_finding": {
+            "value": "curcumin synergizes with Osimertinib to overcome acquired resistance in NSCLC by triggering ferroptosis through direct targeting of HMOX1 and promoting GPX4 ubiquitination and degradation by inhibiting USP51",
+            "sentence": 10,
+            "quote": "curcumin synergizes with Osimertinib to overcome acquired resistance in NSCLC by triggering ferroptosis through direct targeting of HMOX1 and promoting GPX4 ubiquitination and degradation by inhibiting USP51"
+          }
+        },
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "summary": {
+        "text": "In NSCLC models with acquired resistance to Osimertinib, curcumin synergizes with Osimertinib to overcome resistance by triggering ferroptosis. This mechanism involves the direct targeting of HMOX1 and the inhibition of USP51, which promotes the ubiquitination and degradation of GPX4.",
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "code_checks": {
+        "fields": {
+          "mechanism": {
+            "passed": true,
+            "problems": []
+          },
+          "context": {
+            "passed": true,
+            "problems": []
+          },
+          "drug": {
+            "passed": true,
+            "problems": []
+          },
+          "setting": {
+            "passed": true,
+            "problems": []
+          },
+          "study_type": {
+            "passed": true,
+            "problems": []
+          },
+          "finding_type": {
+            "passed": true,
+            "problems": []
+          },
+          "key_finding": {
+            "passed": true,
+            "problems": []
+          }
+        },
+        "summary": {
+          "passed": true,
+          "problems": []
+        }
+      },
+      "model_check": {
+        "claims": [
+          {
+            "kind": "field",
+            "id": "mechanism",
+            "text": "mechanism: ferroptosis via targeting HMOX1 and USP51-mediated GPX4 downregulation",
+            "verdict": "supported",
+            "evidence": "Additionally, combination therapy could downregulate GPX4 by reducing USP51, a GPX4 stability regulator, and overexpression of GPX4 or USP51 markedly rescues the combination effect."
+          },
+          {
+            "kind": "field",
+            "id": "context",
+            "text": "context: acquired resistance to Osimertinib",
+            "verdict": "supported",
+            "evidence": "Acquired resistance to Osimertinib, a third-generation epidermal growth factor receptor tyrosine kinase inhibitor (EGFR-TKI), remains a major challenge in the treatment of EGFR-mutant non-small cell lung cancer (NSCLC)."
+          },
+          {
+            "kind": "field",
+            "id": "drug",
+            "text": "drug: curcumin and Osimertinib",
+            "verdict": "supported",
+            "evidence": "Curcumin significantly enhances Osimertinib efficacy in resistant NSCLC cell lines (HCC827OR and PC9OR), reducing IC 5 0 values and achieving strong synergy (ZIP scores: 15.623 and 20.911)."
+          },
+          {
+            "kind": "field",
+            "id": "setting",
+            "text": "setting: acquired resistance",
+            "verdict": "supported",
+            "evidence": "Acquired resistance to Osimertinib, a third-generation epidermal growth factor receptor tyrosine kinase inhibitor (EGFR-TKI), remains a major challenge in the treatment of EGFR-mutant non-small cell lung cancer (NSCLC)."
+          },
+          {
+            "kind": "field",
+            "id": "study_type",
+            "text": "study_type: cell-line study and in vivo xenograft study (classification)",
+            "verdict": "supported",
+            "evidence": "In vivo, combination therapy markedly suppresses tumor growth in PC9OR xenografts compared with monotherapy, reducing tumor volume and weight, decreasing Ki67-positive cells, and modulating HMOX1/GPX4 expression in tumor tissues."
+          },
+          {
+            "kind": "field",
+            "id": "finding_type",
+            "text": "finding_type: resistance mechanism (classification)",
+            "verdict": "beyond",
+            "evidence": null
+          },
+          {
+            "kind": "field",
+            "id": "key_finding",
+            "text": "key_finding: curcumin synergizes with Osimertinib to overcome acquired resistance in NSCLC by triggering ferroptosis through direct targeting of HMOX1 and promoting GPX4 ubiquitination and degradation by inhibiting USP51",
+            "verdict": "supported",
+            "evidence": "In conclusion, curcumin synergizes with Osimertinib to overcome acquired resistance in NSCLC by triggering ferroptosis through direct targeting of HMOX1 and promoting GPX4 ubiquitination and degradation by inhibiting USP51."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 1",
+            "text": "In NSCLC models with acquired resistance to Osimertinib, curcumin synergizes with Osimertinib to overcome resistance by triggering ferroptosis.",
+            "verdict": "supported",
+            "evidence": "In conclusion, curcumin synergizes with Osimertinib to overcome acquired resistance in NSCLC by triggering ferroptosis through direct targeting of HMOX1 and promoting GPX4 ubiquitination and degradation by inhibiting USP51."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 2",
+            "text": "This mechanism involves the direct targeting of HMOX1 and the inhibition of USP51, which promotes the ubiquitination and degradation of GPX4.",
+            "verdict": "supported",
+            "evidence": "In conclusion, curcumin synergizes with Osimertinib to overcome acquired resistance in NSCLC by triggering ferroptosis through direct targeting of HMOX1 and promoting GPX4 ubiquitination and degradation by inhibiting USP51."
+          }
+        ],
+        "omitted": [],
+        "model": "groq/openai/gpt-oss-120b"
+      },
+      "check_stamp": "groq/openai/gpt-oss-120b:dc5c5257c358",
+      "route": {
+        "outcome": "accepted",
+        "reasons": [],
+        "problems": 0,
+        "notes": [
+          "Finding type: a judgement the second model could not confirm from the abstract."
+        ]
+      }
+    },
+    {
+      "paper": {
+        "pmid": "43112089",
+        "title": "A study on the predictive value of a nomogram model based on pretreatment inflammatory-nutritional indicators (PNI, NLR) for the efficacy and resistance of osimertinib in patients with advanced non-small cell lung cancer.",
+        "abstract": "This study aimed to investigate the predictive value of pretreatment inflammatory-nutritional indicators (PNI, NLR) for the efficacy and resistance of osimertinib in patients with advanced EGFR-mutant non-small cell lung cancer and to construct a predictive nomogram model. A total of 135 patients with advanced EGFR-mutant NSCLC treated with osimertinib were retrospectively enrolled and divided into a resistance group and a nonresistance group based on the presence of disease progression during follow-up. Baseline characteristics were compared between the 2 groups. Logistic regression was used to identify independent predictors of resistance, ROC curves were used to evaluate predictive efficacy, a nomogram was constructed based on independent predictors for risk stratification, and the Kaplan-Meier method was used to analyze progression-free survival. There were 78 patients (57.8%) in the resistance group and 57 patients (42.2%) in the nonresistance group. The BMI, albumin, and PNI levels were significantly lower in the resistance group than in the nonresistance group, while the proportions of ECOG ≥ 2, T790M mutation, second-line treatment, brain metastasis, and levels of NLR and PLR were significantly higher (all P < .05). Multivariate analysis showed that brain metastasis, T790M mutation, and second-line treatment were independent predictors of resistance; PNI was a protective factor, and NLR was a risk factor. The AUC for predicting resistance using the combined model reached 0.91. The nomogram stratified patients into low, intermediate, and high-risk groups, with resistance rates showing a gradient increase across the 3 groups (16.7 vs 61.5 vs 85.7%) and median PFS showing a gradient decrease (32.8 vs 11.4 vs 6.8 months, P < .001). Pretreatment PNI and NLR are independent predictors of osimertinib resistance. The nomogram model constructed based on inflammatory-nutritional indicators combined with clinical characteristics can effectively predict the risk of resistance and prognosis in patients with advanced EGFR-mutant NSCLC, demonstrating good clinical application value.",
+        "sentences": [
+          "This study aimed to investigate the predictive value of pretreatment inflammatory-nutritional indicators (PNI, NLR) for the efficacy and resistance of osimertinib in patients with advanced EGFR-mutant non-small cell lung cancer and to construct a predictive nomogram model.",
+          "A total of 135 patients with advanced EGFR-mutant NSCLC treated with osimertinib were retrospectively enrolled and divided into a resistance group and a nonresistance group based on the presence of disease progression during follow-up.",
+          "Baseline characteristics were compared between the 2 groups.",
+          "Logistic regression was used to identify independent predictors of resistance, ROC curves were used to evaluate predictive efficacy, a nomogram was constructed based on independent predictors for risk stratification, and the Kaplan-Meier method was used to analyze progression-free survival.",
+          "There were 78 patients (57.8%) in the resistance group and 57 patients (42.2%) in the nonresistance group.",
+          "The BMI, albumin, and PNI levels were significantly lower in the resistance group than in the nonresistance group, while the proportions of ECOG ≥ 2, T790M mutation, second-line treatment, brain metastasis, and levels of NLR and PLR were significantly higher (all P < .05).",
+          "Multivariate analysis showed that brain metastasis, T790M mutation, and second-line treatment were independent predictors of resistance; PNI was a protective factor, and NLR was a risk factor.",
+          "The AUC for predicting resistance using the combined model reached 0.91.",
+          "The nomogram stratified patients into low, intermediate, and high-risk groups, with resistance rates showing a gradient increase across the 3 groups (16.7 vs 61.5 vs 85.7%) and median PFS showing a gradient decrease (32.8 vs 11.4 vs 6.8 months, P < .001).",
+          "Pretreatment PNI and NLR are independent predictors of osimertinib resistance.",
+          "The nomogram model constructed based on inflammatory-nutritional indicators combined with clinical characteristics can effectively predict the risk of resistance and prognosis in patients with advanced EGFR-mutant NSCLC, demonstrating good clinical application value."
+        ],
+        "journal": "Medicine (Baltimore)",
+        "year": "2026",
+        "authors": [
+          "Mei Y",
+          "Liu M",
+          "He S",
+          "Shi L"
+        ],
+        "doi": "10.1097/MD.0000000000051618",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "abstract_sha256": "b21c8e28568564f40018ee8736ecd2580cd55335f993388097c37860dd0a4e6a",
+        "found_by": [
+          "main",
+          "second"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43112089/"
+      },
+      "screening": {
+        "decision": "include",
+        "reason": "Meets all required criteria.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 1,
+            "evidence": "This study aimed to investigate the predictive value of pretreatment inflammatory-nutritional indicators (PNI, NLR) for the efficacy and resistance of osimertinib in patients with advanced EGFR-mutant non-small cell lung cancer and to construct a predictive nomogram model.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "yes",
+            "sentence": 1,
+            "evidence": "This study aimed to investigate the predictive value of pretreatment inflammatory-nutritional indicators (PNI, NLR) for the efficacy and resistance of osimertinib in patients with advanced EGFR-mutant non-small cell lung cancer and to construct a predictive nomogram model.",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "yes",
+            "sentence": 2,
+            "evidence": "A total of 135 patients with advanced EGFR-mutant NSCLC treated with osimertinib were retrospectively enrolled and divided into a resistance group and a nonresistance group based on the presence of disease progression during follow-up.",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 2,
+            "evidence": "A total of 135 patients with advanced EGFR-mutant NSCLC treated with osimertinib were retrospectively enrolled and divided into a resistance group and a nonresistance group based on the presence of disease progression during follow-up.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "extraction": {
+        "fields": {
+          "mechanism": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "variant": {
+            "value": "T790M mutation",
+            "sentence": 6,
+            "quote": "T790M mutation"
+          },
+          "context": {
+            "value": "independent predictors of resistance",
+            "sentence": 7,
+            "quote": "T790M mutation, and second-line treatment were independent predictors of resistance"
+          },
+          "drug": {
+            "value": "osimertinib",
+            "sentence": 1,
+            "quote": "osimertinib"
+          },
+          "setting": {
+            "value": "advanced EGFR-mutant non-small cell lung cancer",
+            "sentence": 1,
+            "quote": "patients with advanced EGFR-mutant non-small cell lung cancer"
+          },
+          "study_type": {
+            "value": "retrospective",
+            "sentence": 2,
+            "quote": "retrospectively enrolled"
+          },
+          "n_patients": {
+            "value": "135",
+            "sentence": 2,
+            "quote": "A total of 135 patients"
+          },
+          "finding_type": {
+            "value": "other",
+            "sentence": 10,
+            "quote": "Pretreatment PNI and NLR are independent predictors of osimertinib resistance."
+          },
+          "key_finding": {
+            "value": "Pretreatment PNI and NLR are independent predictors of osimertinib resistance.",
+            "sentence": 10,
+            "quote": "Pretreatment PNI and NLR are independent predictors of osimertinib resistance."
+          }
+        },
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "summary": {
+        "text": "In a retrospective study of 135 patients with advanced EGFR-mutant non-small cell lung cancer, pretreatment PNI and NLR were identified as independent predictors of resistance to osimertinib. These findings highlight the prognostic value of these inflammatory markers in the context of the T790M mutation.",
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "code_checks": {
+        "fields": {
+          "variant": {
+            "passed": true,
+            "problems": []
+          },
+          "context": {
+            "passed": true,
+            "problems": []
+          },
+          "drug": {
+            "passed": true,
+            "problems": []
+          },
+          "setting": {
+            "passed": true,
+            "problems": []
+          },
+          "study_type": {
+            "passed": true,
+            "problems": []
+          },
+          "n_patients": {
+            "passed": true,
+            "problems": []
+          },
+          "finding_type": {
+            "passed": true,
+            "problems": []
+          },
+          "key_finding": {
+            "passed": true,
+            "problems": []
+          }
+        },
+        "summary": {
+          "passed": true,
+          "problems": []
+        }
+      },
+      "model_check": {
+        "claims": [
+          {
+            "kind": "field",
+            "id": "variant",
+            "text": "variant: T790M mutation",
+            "verdict": "supported",
+            "evidence": "The BMI, albumin, and PNI levels were significantly lower in the resistance group than in the nonresistance group, while the proportions of ECOG ≥ 2, T790M mutation, second-line treatment, brain metastasis, and levels of NLR and PLR were significantly higher (all P < .05)."
+          },
+          {
+            "kind": "field",
+            "id": "context",
+            "text": "context: independent predictors of resistance",
+            "verdict": "supported",
+            "evidence": "Multivariate analysis showed that brain metastasis, T790M mutation, and second-line treatment were independent predictors of resistance; PNI was a protective factor, and NLR was a risk factor."
+          },
+          {
+            "kind": "field",
+            "id": "drug",
+            "text": "drug: osimertinib",
+            "verdict": "supported",
+            "evidence": "This study aimed to investigate the predictive value of pretreatment inflammatory-nutritional indicators (PNI, NLR) for the efficacy and resistance of osimertinib in patients with advanced EGFR-mutant non-small cell lung cancer and to construct a predictive nomogram model."
+          },
+          {
+            "kind": "field",
+            "id": "setting",
+            "text": "setting: advanced EGFR-mutant non-small cell lung cancer",
+            "verdict": "supported",
+            "evidence": "This study aimed to investigate the predictive value of pretreatment inflammatory-nutritional indicators (PNI, NLR) for the efficacy and resistance of osimertinib in patients with advanced EGFR-mutant non-small cell lung cancer and to construct a predictive nomogram model."
+          },
+          {
+            "kind": "field",
+            "id": "study_type",
+            "text": "study_type: retrospective (classification)",
+            "verdict": "supported",
+            "evidence": "A total of 135 patients with advanced EGFR-mutant NSCLC treated with osimertinib were retrospectively enrolled and divided into a resistance group and a nonresistance group based on the presence of disease progression during follow-up."
+          },
+          {
+            "kind": "field",
+            "id": "n_patients",
+            "text": "n_patients: 135",
+            "verdict": "supported",
+            "evidence": "A total of 135 patients with advanced EGFR-mutant NSCLC treated with osimertinib were retrospectively enrolled and divided into a resistance group and a nonresistance group based on the presence of disease progression during follow-up."
+          },
+          {
+            "kind": "field",
+            "id": "finding_type",
+            "text": "finding_type: other (classification)",
+            "verdict": "beyond",
+            "evidence": null
+          },
+          {
+            "kind": "field",
+            "id": "key_finding",
+            "text": "key_finding: Pretreatment PNI and NLR are independent predictors of osimertinib resistance.",
+            "verdict": "supported",
+            "evidence": "Pretreatment PNI and NLR are independent predictors of osimertinib resistance."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 1",
+            "text": "In a retrospective study of 135 patients with advanced EGFR-mutant non-small cell lung cancer, pretreatment PNI and NLR were identified as independent predictors of resistance to osimertinib.",
+            "verdict": "supported",
+            "evidence": "Pretreatment PNI and NLR are independent predictors of osimertinib resistance."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 2",
+            "text": "These findings highlight the prognostic value of these inflammatory markers in the context of the T790M mutation.",
+            "verdict": "beyond",
+            "evidence": null
+          }
+        ],
+        "omitted": [],
+        "model": "groq/openai/gpt-oss-120b"
+      },
+      "check_stamp": "groq/openai/gpt-oss-120b:dc5c5257c358",
+      "route": {
+        "outcome": "review",
+        "reasons": [
+          "Summary sentence 2: the second model could not find this in the abstract."
+        ],
+        "problems": 1,
+        "notes": [
+          "Finding type: a judgement the second model could not confirm from the abstract."
+        ]
+      }
+    },
+    {
+      "paper": {
+        "pmid": "43141239",
+        "title": "Trastuzumab rezetecan plus adebrelimab in patients with HER2-altered non-small cell lung cancer after acquired resistance to EGFR-TKIs: a retrospective case series of four patients.",
+        "abstract": "Background: Acquired resistance to epidermal growth factor receptor tyrosine kinase inhibitors (EGFR-TKIs) is almost inevitable in advanced EGFR-mutant non-small cell lung cancer (NSCLC), and human epidermal growth factor receptor 2 (HER2) amplification or overexpression is a recognized bypass resistance mechanism for which no standard therapy has been established. Experience with HER2-targeted antibody-drug conjugates combined with immunotherapy in this setting is scarce, and this case series describes four consecutive patients treated with trastuzumab rezetecan plus adebrelimab after EGFR-TKI failure. Case description: Four consecutive patients with stage IV EGFR-mutant lung adenocarcinoma who developed HER2 amplification (copy number 5-39.5 by next-generation sequencing or fluorescence in situ hybridization) or overexpression (immunohistochemistry 3+) at the time of EGFR-TKI resistance were enrolled in a registered phase Ib/II trial and received trastuzumab rezetecan (SHR-A1811, 6 mg/kg) plus adebrelimab (SHR-1316, 20 mg/kg) every 3 weeks. The cohort comprised two women and two men (median age 62.5 years, range 44-68 years) with sensitizing EGFR mutations (L858R, n=2; L861Q, n=1; exon 19 deletion, n=1), all of whom had progressed after first- or third-generation EGFR-TKI therapy. According to Response Evaluation Criteria in Solid Tumors (RECIST) version 1.1, three patients achieved a partial response and one achieved stable disease, with target lesion shrinkage of 15.5-49.7%; progression-free survival exceeded 32 months in one patient and was 16.5 months in another, and the median was not reached. Toxicity was limited to grade 1-2 infusion-related reactions and fatigue, each in two patients; one patient discontinued treatment because of intolerable adverse events. No grade ≥3 cardiotoxicity, interstitial lung disease, or treatment-related death occurred. Conclusions: Trastuzumab rezetecan combined with adebrelimab showed antitumor activity and a manageable safety profile in four patients with HER2-altered NSCLC after acquired resistance to EGFR-TKIs. These hypothesis-generating findings highlight the potential of HER2 alterations as a secondary actionable target and warrant confirmation in larger prospective studies.",
+        "sentences": [
+          "Background: Acquired resistance to epidermal growth factor receptor tyrosine kinase inhibitors (EGFR-TKIs) is almost inevitable in advanced EGFR-mutant non-small cell lung cancer (NSCLC), and human epidermal growth factor receptor 2 (HER2) amplification or overexpression is a recognized bypass resistance mechanism for which no standard therapy has been established.",
+          "Experience with HER2-targeted antibody-drug conjugates combined with immunotherapy in this setting is scarce, and this case series describes four consecutive patients treated with trastuzumab rezetecan plus adebrelimab after EGFR-TKI failure.",
+          "Case description: Four consecutive patients with stage IV EGFR-mutant lung adenocarcinoma who developed HER2 amplification (copy number 5-39.5 by next-generation sequencing or fluorescence in situ hybridization) or overexpression (immunohistochemistry 3+) at the time of EGFR-TKI resistance were enrolled in a registered phase Ib/II trial and received trastuzumab rezetecan (SHR-A1811, 6 mg/kg) plus adebrelimab (SHR-1316, 20 mg/kg) every 3 weeks.",
+          "The cohort comprised two women and two men (median age 62.5 years, range 44-68 years) with sensitizing EGFR mutations (L858R, n=2; L861Q, n=1; exon 19 deletion, n=1), all of whom had progressed after first- or third-generation EGFR-TKI therapy.",
+          "According to Response Evaluation Criteria in Solid Tumors (RECIST) version 1.1, three patients achieved a partial response and one achieved stable disease, with target lesion shrinkage of 15.5-49.7%; progression-free survival exceeded 32 months in one patient and was 16.5 months in another, and the median was not reached.",
+          "Toxicity was limited to grade 1-2 infusion-related reactions and fatigue, each in two patients; one patient discontinued treatment because of intolerable adverse events.",
+          "No grade ≥3 cardiotoxicity, interstitial lung disease, or treatment-related death occurred.",
+          "Conclusions: Trastuzumab rezetecan combined with adebrelimab showed antitumor activity and a manageable safety profile in four patients with HER2-altered NSCLC after acquired resistance to EGFR-TKIs.",
+          "These hypothesis-generating findings highlight the potential of HER2 alterations as a secondary actionable target and warrant confirmation in larger prospective studies."
+        ],
+        "journal": "Transl Lung Cancer Res",
+        "year": "2026",
+        "authors": [
+          "Shen S",
+          "Zhou Z",
+          "Yu Y",
+          "Sun Y",
+          "Li Z",
+          "Lu S"
+        ],
+        "doi": "10.21037/tlcr-2026-1225",
+        "publication_types": [
+          "Case Reports",
+          "Journal Article"
+        ],
+        "abstract_sha256": "2a572d2e583a7224528668a03e0d2023e5e4213f0cb3995f7ba7da3459274880",
+        "found_by": [
+          "second"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43141239/"
+      },
+      "screening": {
+        "decision": "exclude",
+        "reason": "Does not meet: drug.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "Case description: Four consecutive patients with stage IV EGFR-mutant lung adenocarcinoma who developed HER2 amplification (copy number 5-39.5 by next-generation sequencing or fluorescence in situ hybridization) or overexpression (immunohistochemistry 3+) at the time of EGFR-TKI resistance were enrolled in a registered phase Ib/II trial and received trastuzumab rezetecan (SHR-A1811, 6 mg/kg) plus adebrelimab (SHR-1316, 20 mg/kg) every 3 weeks.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "no",
+            "sentence": 3,
+            "evidence": "Case description: Four consecutive patients with stage IV EGFR-mutant lung adenocarcinoma who developed HER2 amplification (copy number 5-39.5 by next-generation sequencing or fluorescence in situ hybridization) or overexpression (immunohistochemistry 3+) at the time of EGFR-TKI resistance were enrolled in a registered phase Ib/II trial and received trastuzumab rezetecan (SHR-A1811, 6 mg/kg) plus adebrelimab (SHR-1316, 20 mg/kg) every 3 weeks.",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "Case description: Four consecutive patients with stage IV EGFR-mutant lung adenocarcinoma who developed HER2 amplification (copy number 5-39.5 by next-generation sequencing or fluorescence in situ hybridization) or overexpression (immunohistochemistry 3+) at the time of EGFR-TKI resistance were enrolled in a registered phase Ib/II trial and received trastuzumab rezetecan (SHR-A1811, 6 mg/kg) plus adebrelimab (SHR-1316, 20 mg/kg) every 3 weeks.",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "Case description: Four consecutive patients with stage IV EGFR-mutant lung adenocarcinoma who developed HER2 amplification (copy number 5-39.5 by next-generation sequencing or fluorescence in situ hybridization) or overexpression (immunohistochemistry 3+) at the time of EGFR-TKI resistance were enrolled in a registered phase Ib/II trial and received trastuzumab rezetecan (SHR-A1811, 6 mg/kg) plus adebrelimab (SHR-1316, 20 mg/kg) every 3 weeks.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "route": {
+        "outcome": "excluded",
+        "reasons": [
+          "Does not meet: drug."
+        ],
+        "problems": 0
+      }
+    },
+    {
+      "paper": {
+        "pmid": "43140889",
+        "title": "Histological transformation as a driver of EGFR-TKI resistance in lung adenocarcinoma: clinical landscape, molecular mechanisms, detection, and lineage-targeted therapy.",
+        "abstract": "Although EGFR tyrosine kinase inhibitors (TKIs) are the standard therapy for advanced EGFR-mutant lung adenocarcinoma, acquired resistance remains inevitable. In addition to on-target mutations and bypass pathway activation, histological transformation represents a clinically aggressive mechanism of acquired resistance, whereby the adenocarcinoma transdifferentiates into small-cell, squamous, sarcomatoid/carcinosarcomatous, or mesenchymal phenotypes. We propose that transformation reflects lineage plasticity, which has essential implications for both detection and treatment. We synthesize the clinical features of the four transformation phenotypes and delineate the underlying mechanisms at three levels, encompassing a permissive genomic state, epigenetic execution, and a transcriptional lineage switch. Further, we compare detection modalities, contrasting the definitive but invasive tissue biopsy with the early-warning but histology-blind liquid biopsy. As the therapeutically actionable dependency resides in the transformed lineage rather than the original EGFR oncogene, we structure emerging therapies around four molecular axes: epigenetic modifiers, lineage signaling pathways, cell-surface antigens (DLL3, etc.), and the DNA-damage response (DDR). Besides, we review established practice, active trials, and open problems. Overall, transformation should be understood as a disease of lineage that demands both lineage-aware surveillance and lineage-targeted therapy. Further investigations for the development, surveillance, and treatment of histological transformation are urgently needed in the future.",
+        "sentences": [
+          "Although EGFR tyrosine kinase inhibitors (TKIs) are the standard therapy for advanced EGFR-mutant lung adenocarcinoma, acquired resistance remains inevitable.",
+          "In addition to on-target mutations and bypass pathway activation, histological transformation represents a clinically aggressive mechanism of acquired resistance, whereby the adenocarcinoma transdifferentiates into small-cell, squamous, sarcomatoid/carcinosarcomatous, or mesenchymal phenotypes.",
+          "We propose that transformation reflects lineage plasticity, which has essential implications for both detection and treatment.",
+          "We synthesize the clinical features of the four transformation phenotypes and delineate the underlying mechanisms at three levels, encompassing a permissive genomic state, epigenetic execution, and a transcriptional lineage switch.",
+          "Further, we compare detection modalities, contrasting the definitive but invasive tissue biopsy with the early-warning but histology-blind liquid biopsy.",
+          "As the therapeutically actionable dependency resides in the transformed lineage rather than the original EGFR oncogene, we structure emerging therapies around four molecular axes: epigenetic modifiers, lineage signaling pathways, cell-surface antigens (DLL3, etc.), and the DNA-damage response (DDR).",
+          "Besides, we review established practice, active trials, and open problems.",
+          "Overall, transformation should be understood as a disease of lineage that demands both lineage-aware surveillance and lineage-targeted therapy.",
+          "Further investigations for the development, surveillance, and treatment of histological transformation are urgently needed in the future."
+        ],
+        "journal": "Transl Lung Cancer Res",
+        "year": "2026",
+        "authors": [
+          "A-Lai GH",
+          "Ma G",
+          "Li L",
+          "Park T",
+          "Lin YD"
+        ],
+        "doi": "10.21037/tlcr-2026-0952",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "abstract_sha256": "37a3d085340b0f68397e8f8a1e1c8fbd5fd23e6465892855f09b2438164f01f8",
+        "found_by": [
+          "second"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43140889/"
+      },
+      "screening": {
+        "decision": "exclude",
+        "reason": "Does not meet: drug.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 1,
+            "evidence": "Although EGFR tyrosine kinase inhibitors (TKIs) are the standard therapy for advanced EGFR-mutant lung adenocarcinoma, acquired resistance remains inevitable.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "no",
+            "sentence": 1,
+            "evidence": "Although EGFR tyrosine kinase inhibitors (TKIs) are the standard therapy for advanced EGFR-mutant lung adenocarcinoma, acquired resistance remains inevitable.",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "yes",
+            "sentence": 2,
+            "evidence": "In addition to on-target mutations and bypass pathway activation, histological transformation represents a clinically aggressive mechanism of acquired resistance, whereby the adenocarcinoma transdifferentiates into small-cell, squamous, sarcomatoid/carcinosarcomatous, or mesenchymal phenotypes.",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "no",
+            "sentence": 4,
+            "evidence": "We synthesize the clinical features of the four transformation phenotypes and delineate the underlying mechanisms at three levels, encompassing a permissive genomic state, epigenetic execution, and a transcriptional lineage switch.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "route": {
+        "outcome": "excluded",
+        "reasons": [
+          "Does not meet: drug."
+        ],
+        "problems": 0
+      }
+    },
+    {
+      "paper": {
+        "pmid": "43139048",
+        "title": "SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01): interim analysis of a multicentre, open-label, randomised, phase 3 trial in China.",
+        "abstract": "Background: SYS6010, an EGFR-targeting antibody-drug conjugate, has shown promising antitumour activity for non-small-cell lung cancer (NSCLC) in early-phase studies. SYNSTAR01 aimed to evaluate SYS6010 versus chemotherapy in patients with EGFR-mutated advanced NSCLC who progressed on EGFR tyrosine kinase inhibitor (TKI) therapy. Here we report the prespecified interim analysis. Methods: In this open-label, randomised, phase 3 trial conducted at 65 hospitals across China, patients aged 18-75 years with pathologically confirmed locally advanced or metastatic NSCLC who harboured EGFR mutations and had developed disease progression after EGFR-TKI therapy were enrolled. Eligible patients were randomly assigned in a 1:1 ratio to receive SYS6010 4·8 mg/kg or pemetrexed 500 mg/m2 plus platinum-based chemotherapy (carboplatin [area under the curve 5] or cisplatin 75 mg/m2) for 4-6 cycles, followed by pemetrexed maintenance. All treatments were given intravenously on day 1 of each 3-week cycle. Randomisation was performed using an interactive web response system, stratified by brain metastases and previous treatment with a third-generation EGFR-TKI. The primary endpoint was progression-free survival assessed by blinded independent review committee (IRC) in the intention-to-treat population. No imputation was performed for missing efficacy or safety data. This study is registered with ClinicalTrials.gov (NCT06927986), has completed enrolment, and is ongoing for treatment and follow-up. Findings: Between April 17, 2025, and Feb 10, 2026, 399 patients were randomly assigned to SYS6010 (n=199) or chemotherapy (n=200) and were included in the intention-to-treat population. 389 (98%) received study treatment (197 in the SYS6010 group and 192 in the chemotherapy group) and were included in the safety population. 243 (61%) patients were female and 156 (39%) male. With a median follow-up of 8·3 months (95% CI 7·9-8·8), the median progression-free survival assessed by IRC was 10·1 months (95% CI 8·6-12·3) with SYS6010 and 5·7 months (5·3-6·7) with chemotherapy (hazard ratio 0·36, 95% CI 0·27-0·48; p<0·0001), meeting the prespecified boundary (p=0·011). Treatment-related adverse events of grade 3 or worse occurred in 129 (65%) of 197 patients in the SYS6010 group and 66 (34%) of 192 patients in the chemotherapy group; the most common were neutropenia (76 [39%] of 197 patients vs 23 [12%] of 192 patients), leukopenia (63 [32%] vs 18 [9%]), and thrombocytopenia (58 [29%] vs 19 [10%]). Treatment-related death was reported in one (<1%) patient in the chemotherapy group, with no deaths attributed to SYS6010. Interpretation: SYS6010 demonstrated a statistically significant and clinically meaningful improvement in progression-free survival compared with chemotherapy in patients with EGFR-TKI-resistant, EGFR-mutated advanced NSCLC, thereby offering a potential new option for this population. Funding: CSPC Megalith Biopharmaceutical and the Innovative Drug Research and Development-National Science and Technology Major Project.",
+        "sentences": [
+          "Background: SYS6010, an EGFR-targeting antibody-drug conjugate, has shown promising antitumour activity for non-small-cell lung cancer (NSCLC) in early-phase studies.",
+          "SYNSTAR01 aimed to evaluate SYS6010 versus chemotherapy in patients with EGFR-mutated advanced NSCLC who progressed on EGFR tyrosine kinase inhibitor (TKI) therapy.",
+          "Here we report the prespecified interim analysis.",
+          "Methods: In this open-label, randomised, phase 3 trial conducted at 65 hospitals across China, patients aged 18-75 years with pathologically confirmed locally advanced or metastatic NSCLC who harboured EGFR mutations and had developed disease progression after EGFR-TKI therapy were enrolled.",
+          "Eligible patients were randomly assigned in a 1:1 ratio to receive SYS6010 4·8 mg/kg or pemetrexed 500 mg/m2 plus platinum-based chemotherapy (carboplatin [area under the curve 5] or cisplatin 75 mg/m2) for 4-6 cycles, followed by pemetrexed maintenance.",
+          "All treatments were given intravenously on day 1 of each 3-week cycle.",
+          "Randomisation was performed using an interactive web response system, stratified by brain metastases and previous treatment with a third-generation EGFR-TKI.",
+          "The primary endpoint was progression-free survival assessed by blinded independent review committee (IRC) in the intention-to-treat population.",
+          "No imputation was performed for missing efficacy or safety data.",
+          "This study is registered with ClinicalTrials.gov (NCT06927986), has completed enrolment, and is ongoing for treatment and follow-up.",
+          "Findings: Between April 17, 2025, and Feb 10, 2026, 399 patients were randomly assigned to SYS6010 (n=199) or chemotherapy (n=200) and were included in the intention-to-treat population.",
+          "389 (98%) received study treatment (197 in the SYS6010 group and 192 in the chemotherapy group) and were included in the safety population.",
+          "243 (61%) patients were female and 156 (39%) male.",
+          "With a median follow-up of 8·3 months (95% CI 7·9-8·8), the median progression-free survival assessed by IRC was 10·1 months (95% CI 8·6-12·3) with SYS6010 and 5·7 months (5·3-6·7) with chemotherapy (hazard ratio 0·36, 95% CI 0·27-0·48; p<0·0001), meeting the prespecified boundary (p=0·011).",
+          "Treatment-related adverse events of grade 3 or worse occurred in 129 (65%) of 197 patients in the SYS6010 group and 66 (34%) of 192 patients in the chemotherapy group; the most common were neutropenia (76 [39%] of 197 patients vs 23 [12%] of 192 patients), leukopenia (63 [32%] vs 18 [9%]), and thrombocytopenia (58 [29%] vs 19 [10%]).",
+          "Treatment-related death was reported in one (<1%) patient in the chemotherapy group, with no deaths attributed to SYS6010.",
+          "Interpretation: SYS6010 demonstrated a statistically significant and clinically meaningful improvement in progression-free survival compared with chemotherapy in patients with EGFR-TKI-resistant, EGFR-mutated advanced NSCLC, thereby offering a potential new option for this population.",
+          "Funding: CSPC Megalith Biopharmaceutical and the Innovative Drug Research and Development-National Science and Technology Major Project."
+        ],
+        "journal": "Lancet",
+        "year": "2026",
+        "authors": [
+          "Li Z",
+          "Huang Z",
+          "Liu Y",
+          "Xie S",
+          "Wang H",
+          "Wu J",
+          "Huang S",
+          "Ji Y",
+          "Liu Y",
+          "Cui W",
+          "Luo H",
+          "Wang Y",
+          "Liu H",
+          "Su X",
+          "Guo W",
+          "Li Q",
+          "Fang Y",
+          "Chu Q",
+          "Hu J",
+          "Zhang Z",
+          "Liu C",
+          "Chu T",
+          "Han L",
+          "Yu Y",
+          "Yao Y",
+          "Tang KJ",
+          "Xiao L",
+          "Zheng H",
+          "Yu Y",
+          "Tian Z",
+          "Yang B",
+          "Chen Y",
+          "Liao D",
+          "Zhuang L",
+          "Zhang C",
+          "Liu B",
+          "Dong X",
+          "Jin B",
+          "Zhou S",
+          "Sun L",
+          "Chen P",
+          "Hu C",
+          "Wan R",
+          "Xiong W",
+          "Wang X",
+          "Zhang Y",
+          "Shi A",
+          "Hou J",
+          "Zhang L",
+          "Wan X",
+          "Su Y",
+          "Zou K",
+          "Lu S"
+        ],
+        "doi": "10.1016/S0140-6736(26)02337-8",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "abstract_sha256": "fb893901701c23bec892e06b3058e339041acbc14358dc1866c5a04fad3de500",
+        "found_by": [
+          "second"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43139048/"
+      },
+      "screening": {
+        "decision": "exclude",
+        "reason": "Does not meet: drug.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 4,
+            "evidence": "Methods: In this open-label, randomised, phase 3 trial conducted at 65 hospitals across China, patients aged 18-75 years with pathologically confirmed locally advanced or metastatic NSCLC who harboured EGFR mutations and had developed disease progression after EGFR-TKI therapy were enrolled.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "no",
+            "sentence": 2,
+            "evidence": "SYNSTAR01 aimed to evaluate SYS6010 versus chemotherapy in patients with EGFR-mutated advanced NSCLC who progressed on EGFR tyrosine kinase inhibitor (TKI) therapy.",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "unclear",
+            "sentence": null,
+            "evidence": null,
+            "grounded": false
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 14,
+            "evidence": "With a median follow-up of 8·3 months (95% CI 7·9-8·8), the median progression-free survival assessed by IRC was 10·1 months (95% CI 8·6-12·3) with SYS6010 and 5·7 months (5·3-6·7) with chemotherapy (hazard ratio 0·36, 95% CI 0·27-0·48; p<0·0001), meeting the prespecified boundary (p=0·011).",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "route": {
+        "outcome": "excluded",
+        "reasons": [
+          "Does not meet: drug."
+        ],
+        "problems": 0
+      }
+    },
+    {
+      "paper": {
+        "pmid": "43126165",
+        "title": "Erlotinib plus ramucirumab versus osimertinib in untreated patients with EGFR L858R-mutated advanced non-small-cell lung cancer (REVOL858R): a multicentre, open-label, randomised phase 3 trial.",
+        "abstract": "Background: Individuals with non-small-cell lung cancer (NSCLC) with the L858R mutation of EGFR have suboptimal outcomes with osimertinib monotherapy. We aimed to evaluate whether sequential treatment with erlotinib-ramucirumab followed by osimertinib might improve outcomes for such patients compared with upfront osimertinib. Methods: In this multicentre, open-label, randomised phase 3 trial, treatment-naive patients with advanced or recurrent EGFR (L858R)-positive NSCLC were assigned (1:1) to upfront osimertinib (80 mg once a day; group A) or to erlotinib (150 mg once a day) plus ramucirumab (10 mg/kg every 2 weeks) followed by osimertinib after disease progression (group B). Eligible patients were aged 20 years or older with an Eastern Cooperative Oncology Group performance status of 0 or 1 and were enrolled at 61 hospitals in Japan. Randomisation was done centrally at the West Japan Oncology Group Data Center by minimisation, with clinical stage, sex, and the presence of brain metastases as stratification factors. The primary outcome of time to failure of strategy was defined as time from randomisation to disease progression or death during osimertinib therapy, or during the primary treatment when osimertinib was not administered (in group B), and was assessed in the full analysis set (all randomly assigned patients except those found to be ineligible after enrolment). This trial is registered with the Japan Registry of Clinical Trials, jRCTs051200142 (WJOG14420L), and is ongoing but closed to recruitment. Findings: Between March 2, 2021, and Oct 6, 2023, 234 patients were enrolled and randomly assigned (117 [50·0%] per group); 232 (99·1%) were included in the full analysis set. Superiority of the sequential treatment strategy was not shown, with a median time to failure of strategy of 14·8 (95% CI 11·6-20·9) months in group A and 16·6 (13·3-19·9) months in group B (hazard ratio [HR] 0·99 [95% CI 0·74-1·32]; p=0·72). Total duration of tyrosine kinase inhibitor (TKI) treatment (median of 17·3 [95% CI 13·1-24·1] vs 19·0 [16·6-23·0] months, HR 0·98 [0·73-1·32]) and overall survival (44·0 [95% CI 31·1-not reached] vs 38·4 [33·3-not reached] months, 0·98 [0·66-1·45]) were also similar in groups A and B, respectively. Adverse events of grade 3 or worse were more frequent in group B (72·2% [83 of 115 patients] vs 44·4% [52 of 117 patients]), including acneiform rash (19·1% [22 patients] vs 1·0% [one patient]) and hypertension (17·4% [20 patients] vs 0%). Three treatment-related events of grade 5 occurred in group A, with one event recorded in group B. Interpretation: Erlotinib plus ramucirumab followed by osimertinib did not improve time to failure of strategy and increased toxicity compared with upfront osimertinib. These findings do not support sequential strategies beginning with a first-generation EGFR TKI; upfront third-generation EGFR TKI-based therapy should remain standard first-line treatment for EGFR L858R-mutated NSCLC, and improving first-line efficacy should be the priority for this subgroup. Funding: Eli Lilly Japan.",
+        "sentences": [
+          "Background: Individuals with non-small-cell lung cancer (NSCLC) with the L858R mutation of EGFR have suboptimal outcomes with osimertinib monotherapy.",
+          "We aimed to evaluate whether sequential treatment with erlotinib-ramucirumab followed by osimertinib might improve outcomes for such patients compared with upfront osimertinib.",
+          "Methods: In this multicentre, open-label, randomised phase 3 trial, treatment-naive patients with advanced or recurrent EGFR (L858R)-positive NSCLC were assigned (1:1) to upfront osimertinib (80 mg once a day; group A) or to erlotinib (150 mg once a day) plus ramucirumab (10 mg/kg every 2 weeks) followed by osimertinib after disease progression (group B).",
+          "Eligible patients were aged 20 years or older with an Eastern Cooperative Oncology Group performance status of 0 or 1 and were enrolled at 61 hospitals in Japan.",
+          "Randomisation was done centrally at the West Japan Oncology Group Data Center by minimisation, with clinical stage, sex, and the presence of brain metastases as stratification factors.",
+          "The primary outcome of time to failure of strategy was defined as time from randomisation to disease progression or death during osimertinib therapy, or during the primary treatment when osimertinib was not administered (in group B), and was assessed in the full analysis set (all randomly assigned patients except those found to be ineligible after enrolment).",
+          "This trial is registered with the Japan Registry of Clinical Trials, jRCTs051200142 (WJOG14420L), and is ongoing but closed to recruitment.",
+          "Findings: Between March 2, 2021, and Oct 6, 2023, 234 patients were enrolled and randomly assigned (117 [50·0%] per group); 232 (99·1%) were included in the full analysis set.",
+          "Superiority of the sequential treatment strategy was not shown, with a median time to failure of strategy of 14·8 (95% CI 11·6-20·9) months in group A and 16·6 (13·3-19·9) months in group B (hazard ratio [HR] 0·99 [95% CI 0·74-1·32]; p=0·72).",
+          "Total duration of tyrosine kinase inhibitor (TKI) treatment (median of 17·3 [95% CI 13·1-24·1] vs 19·0 [16·6-23·0] months, HR 0·98 [0·73-1·32]) and overall survival (44·0 [95% CI 31·1-not reached] vs 38·4 [33·3-not reached] months, 0·98 [0·66-1·45]) were also similar in groups A and B, respectively.",
+          "Adverse events of grade 3 or worse were more frequent in group B (72·2% [83 of 115 patients] vs 44·4% [52 of 117 patients]), including acneiform rash (19·1% [22 patients] vs 1·0% [one patient]) and hypertension (17·4% [20 patients] vs 0%).",
+          "Three treatment-related events of grade 5 occurred in group A, with one event recorded in group B.",
+          "Interpretation: Erlotinib plus ramucirumab followed by osimertinib did not improve time to failure of strategy and increased toxicity compared with upfront osimertinib.",
+          "These findings do not support sequential strategies beginning with a first-generation EGFR TKI; upfront third-generation EGFR TKI-based therapy should remain standard first-line treatment for EGFR L858R-mutated NSCLC, and improving first-line efficacy should be the priority for this subgroup.",
+          "Funding: Eli Lilly Japan."
+        ],
+        "journal": "Lancet Respir Med",
+        "year": "2026",
+        "authors": [
+          "Hayashi H",
+          "Haratake N",
+          "Tanaka K",
+          "Kanemura H",
+          "Yamaguchi M",
+          "Morikawa K",
+          "Yokoyama T",
+          "Ito K",
+          "Takeyasu Y",
+          "Shoda H",
+          "Saito R",
+          "Aiba T",
+          "Yamada T",
+          "Nogawa H",
+          "Azuma K",
+          "Ishikawa N",
+          "Shimokawa M",
+          "Kenmotsu H",
+          "Yamamoto N",
+          "Seto T",
+          "WJOG14420L investigators"
+        ],
+        "doi": "10.1016/S2213-2600(26)00321-8",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "abstract_sha256": "274fd02c07972818f52cca332bd6a403a20cac1cb2e51c7780e0bdb7da88ad68",
+        "found_by": [
+          "second"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43126165/"
+      },
+      "screening": {
+        "decision": "exclude",
+        "reason": "Does not meet: resistance.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "Methods: In this multicentre, open-label, randomised phase 3 trial, treatment-naive patients with advanced or recurrent EGFR (L858R)-positive NSCLC were assigned (1:1) to upfront osimertinib (80 mg once a day; group A) or to erlotinib (150 mg once a day) plus ramucirumab (10 mg/kg every 2 weeks) followed by osimertinib after disease progression (group B).",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "Methods: In this multicentre, open-label, randomised phase 3 trial, treatment-naive patients with advanced or recurrent EGFR (L858R)-positive NSCLC were assigned (1:1) to upfront osimertinib (80 mg once a day; group A) or to erlotinib (150 mg once a day) plus ramucirumab (10 mg/kg every 2 weeks) followed by osimertinib after disease progression (group B).",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "no",
+            "sentence": 14,
+            "evidence": "These findings do not support sequential strategies beginning with a first-generation EGFR TKI; upfront third-generation EGFR TKI-based therapy should remain standard first-line treatment for EGFR L858R-mutated NSCLC, and improving first-line efficacy should be the priority for this subgroup.",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "Methods: In this multicentre, open-label, randomised phase 3 trial, treatment-naive patients with advanced or recurrent EGFR (L858R)-positive NSCLC were assigned (1:1) to upfront osimertinib (80 mg once a day; group A) or to erlotinib (150 mg once a day) plus ramucirumab (10 mg/kg every 2 weeks) followed by osimertinib after disease progression (group B).",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "route": {
+        "outcome": "excluded",
+        "reasons": [
+          "Does not meet: resistance."
+        ],
+        "problems": 0
+      }
+    },
+    {
+      "paper": {
+        "pmid": "43122182",
+        "title": "FAT1 Promotes EGFR-TKI Resistance in Non-Small Cell Lung Cancer Cells by Inducing Mitophagy.",
+        "abstract": "EGFR-TKIs improve NSCLC outcomes, but acquired resistance persists. The role of mitochondrial homeostasis remains unclear. TKI-resistant NSCLC models were established. Mitochondrial function, ROS, and mitophagy were assessed in resistant versus parental cells and after FAT1 knockdown. Mechanisms were explored via protein interaction and ubiquitination assays. In vivo studies validated therapeutic relevance. Resistant NSCLC cells displayed increased mitochondrial content, elevated mitochondrial membrane potential, and higher ATP production, together with evidence of enhanced mitophagy and reduced ROS accumulation. FAT1 was significantly upregulated in these cells and correlated with heightened drug resistance, enhanced proliferation and migration, and inhibited apoptosis. FAT1 deficiency decreased mitochondrial function and disrupted mitophagy, resulting in ROS accumulation and restored EGFR-TKI sensitivity. Treatment with the ROS scavenger NAC partially rescued the increased EGFR-TKI sensitivity induced by FAT1 knockdown. Chloroquine-induced autophagy inhibition also counteracted resistance. Mechanistically, FAT1 depletion reduced USP38 expression, whereas USP38 promoted PINK1 deubiquitination by limiting K48-linked ubiquitination, thereby maintaining PINK1 stability. In vivo, FAT1 knockdown improved the antitumor effect of EGFR-TKIs treatment, inhibiting tumor growth and decreasing PINK1 and Ki67 expression. FAT1 contributes to resistance through the USP38-PINK1 axis, enhancing mitophagy and reducing ROS. Modulation of the FAT1-USP38-PINK1 axis may represent a potential strategy to overcome EGFR-TKI resistance in NSCLC.",
+        "sentences": [
+          "EGFR-TKIs improve NSCLC outcomes, but acquired resistance persists.",
+          "The role of mitochondrial homeostasis remains unclear.",
+          "TKI-resistant NSCLC models were established.",
+          "Mitochondrial function, ROS, and mitophagy were assessed in resistant versus parental cells and after FAT1 knockdown.",
+          "Mechanisms were explored via protein interaction and ubiquitination assays.",
+          "In vivo studies validated therapeutic relevance.",
+          "Resistant NSCLC cells displayed increased mitochondrial content, elevated mitochondrial membrane potential, and higher ATP production, together with evidence of enhanced mitophagy and reduced ROS accumulation.",
+          "FAT1 was significantly upregulated in these cells and correlated with heightened drug resistance, enhanced proliferation and migration, and inhibited apoptosis.",
+          "FAT1 deficiency decreased mitochondrial function and disrupted mitophagy, resulting in ROS accumulation and restored EGFR-TKI sensitivity.",
+          "Treatment with the ROS scavenger NAC partially rescued the increased EGFR-TKI sensitivity induced by FAT1 knockdown.",
+          "Chloroquine-induced autophagy inhibition also counteracted resistance.",
+          "Mechanistically, FAT1 depletion reduced USP38 expression, whereas USP38 promoted PINK1 deubiquitination by limiting K48-linked ubiquitination, thereby maintaining PINK1 stability.",
+          "In vivo, FAT1 knockdown improved the antitumor effect of EGFR-TKIs treatment, inhibiting tumor growth and decreasing PINK1 and Ki67 expression.",
+          "FAT1 contributes to resistance through the USP38-PINK1 axis, enhancing mitophagy and reducing ROS.",
+          "Modulation of the FAT1-USP38-PINK1 axis may represent a potential strategy to overcome EGFR-TKI resistance in NSCLC."
+        ],
+        "journal": "Int J Biol Sci",
+        "year": "2027",
+        "authors": [
+          "Ding C",
+          "Huang H",
+          "Zhao Z",
+          "Zhao W",
+          "Li X",
+          "Zhang H",
+          "Liu M",
+          "Chen C",
+          "Li Y",
+          "Liu H",
+          "Chen J"
+        ],
+        "doi": "10.7150/ijbs.139485",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "abstract_sha256": "1b17f4dfafb78a5d4be917c1888932b3a8764d2eaee406773c2ed5730b6b30ef",
+        "found_by": [
+          "second"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43122182/"
+      },
+      "screening": {
+        "decision": "include",
+        "reason": "Included because unclear on: drug. Unclear counts as include, so nothing relevant is dropped.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "TKI-resistant NSCLC models were established.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "unclear",
+            "sentence": null,
+            "evidence": null,
+            "grounded": false
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "yes",
+            "sentence": 14,
+            "evidence": "FAT1 contributes to resistance through the USP38-PINK1 axis, enhancing mitophagy and reducing ROS.",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "TKI-resistant NSCLC models were established.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "extraction": {
+        "fields": {
+          "mechanism": {
+            "value": "FAT1 contributes to resistance through the USP38-PINK1 axis, enhancing mitophagy and reducing ROS",
+            "sentence": 14,
+            "quote": "FAT1 contributes to resistance through the USP38-PINK1 axis, enhancing mitophagy and reducing ROS"
+          },
+          "variant": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "context": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "drug": {
+            "value": "EGFR-TKIs",
+            "sentence": 1,
+            "quote": "EGFR-TKIs"
+          },
+          "setting": {
+            "value": "acquired resistance",
+            "sentence": 1,
+            "quote": "acquired resistance"
+          },
+          "study_type": {
+            "value": "cell-line study",
+            "sentence": 3,
+            "quote": "TKI-resistant NSCLC models were established"
+          },
+          "n_patients": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "finding_type": {
+            "value": "resistance mechanism",
+            "sentence": 14,
+            "quote": "FAT1 contributes to resistance through the USP38-PINK1 axis, enhancing mitophagy and reducing ROS."
+          },
+          "key_finding": {
+            "value": "FAT1 contributes to resistance through the USP38-PINK1 axis, enhancing mitophagy and reducing ROS.",
+            "sentence": 14,
+            "quote": "FAT1 contributes to resistance through the USP38-PINK1 axis, enhancing mitophagy and reducing ROS."
+          }
+        },
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "summary": {
+        "text": "In a cell-line study of acquired resistance to EGFR-TKIs, FAT1 was identified as a key mediator of the resistance mechanism. This process operates through the USP38-PINK1 axis, which enhances mitophagy and reduces ROS levels.",
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "code_checks": {
+        "fields": {
+          "mechanism": {
+            "passed": true,
+            "problems": []
+          },
+          "drug": {
+            "passed": true,
+            "problems": []
+          },
+          "setting": {
+            "passed": true,
+            "problems": []
+          },
+          "study_type": {
+            "passed": true,
+            "problems": []
+          },
+          "finding_type": {
+            "passed": true,
+            "problems": []
+          },
+          "key_finding": {
+            "passed": true,
+            "problems": []
+          }
+        },
+        "summary": {
+          "passed": true,
+          "problems": []
+        }
+      },
+      "model_check": {
+        "claims": [
+          {
+            "kind": "field",
+            "id": "mechanism",
+            "text": "mechanism: FAT1 contributes to resistance through the USP38-PINK1 axis, enhancing mitophagy and reducing ROS",
+            "verdict": "supported",
+            "evidence": "FAT1 contributes to resistance through the USP38-PINK1 axis, enhancing mitophagy and reducing ROS."
+          },
+          {
+            "kind": "field",
+            "id": "drug",
+            "text": "drug: EGFR-TKIs",
+            "verdict": "supported",
+            "evidence": "EGFR-TKIs improve NSCLC outcomes, but acquired resistance persists."
+          },
+          {
+            "kind": "field",
+            "id": "setting",
+            "text": "setting: acquired resistance",
+            "verdict": "supported",
+            "evidence": "EGFR-TKIs improve NSCLC outcomes, but acquired resistance persists."
+          },
+          {
+            "kind": "field",
+            "id": "study_type",
+            "text": "study_type: cell-line study (classification)",
+            "verdict": "supported",
+            "evidence": "TKI-resistant NSCLC models were established."
+          },
+          {
+            "kind": "field",
+            "id": "finding_type",
+            "text": "finding_type: resistance mechanism (classification)",
+            "verdict": "supported",
+            "evidence": "FAT1 contributes to resistance through the USP38-PINK1 axis, enhancing mitophagy and reducing ROS."
+          },
+          {
+            "kind": "field",
+            "id": "key_finding",
+            "text": "key_finding: FAT1 contributes to resistance through the USP38-PINK1 axis, enhancing mitophagy and reducing ROS.",
+            "verdict": "supported",
+            "evidence": "FAT1 contributes to resistance through the USP38-PINK1 axis, enhancing mitophagy and reducing ROS."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 1",
+            "text": "In a cell-line study of acquired resistance to EGFR-TKIs, FAT1 was identified as a key mediator of the resistance mechanism.",
+            "verdict": "supported",
+            "evidence": "FAT1 was significantly upregulated in these cells and correlated with heightened drug resistance, enhanced proliferation and migration, and inhibited apoptosis."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 2",
+            "text": "This process operates through the USP38-PINK1 axis, which enhances mitophagy and reduces ROS levels.",
+            "verdict": "supported",
+            "evidence": "Mechanistically, FAT1 depletion reduced USP38 expression, whereas USP38 promoted PINK1 deubiquitination by limiting K48-linked ubiquitination, thereby maintaining PINK1 stability."
+          }
+        ],
+        "omitted": [],
+        "model": "groq/openai/gpt-oss-120b"
+      },
+      "check_stamp": "groq/openai/gpt-oss-120b:dc5c5257c358",
+      "route": {
+        "outcome": "review",
+        "reasons": [
+          "Screening could not tell from the abstract whether it meets “Drug”."
+        ],
+        "problems": 0,
+        "notes": []
+      }
+    },
+    {
+      "paper": {
+        "pmid": "43116126",
+        "title": "Mechanisms of Acquired Resistance and Circulating Tumor DNA Clearance in EGFR-Mutated Advanced NSCLC Following Lazertinib Treatment: Results From the Phase 3 LASER301 Study.",
+        "abstract": "Introduction: In the phase 3 LASER301 trial, lazertinib, a third-generation EGFR tyrosine kinase inhibitor, significantly improved clinical outcomes compared with gefitinib in patients with treatment-naïve, EGFR-mutated advanced NSCLC. This exploratory analysis was conducted to determine the mechanisms of acquired resistance, baseline genomic profiles, and circulating tumor DNA (ctDNA) clearance in patients who received lazertinib monotherapy in LASER301. Methods: In patients with EGFR-mutated (exon 19 deletion or L858R) locally advanced or metastatic NSCLC in LASER301, next-generation sequencing was performed on samples collected at baseline and at disease progression to detect plasma EGFR mutations for establishing baseline genomic profiles and to elucidate acquired resistance mechanisms. Droplet digital polymerase chain reaction-based EGFR mutation testing was used to evaluate ctDNA clearance at baseline and at week 6 post-treatment initiation. Results: In the acquired resistance analysis cohort (n = 82), C797S (9%) was the most common EGFR alteration, whereas EGFR-independent alterations most frequently involved the receptor tyrosine kinase (23%), DNA damage repair (22%), cell cycle (17%), and RAS/MAPK (15%) pathways. In the baseline genomic analysis cohort (n = 128), EGFR amplification was significantly associated with shorter median progression-free survival (PFS; 15.0 versus 18.4 m; p = 0.014). In the ctDNA analysis cohort (n = 149), 94% (72/77) of patients with detectable plasma EGFR-mutated ctDNA at baseline achieved ctDNA clearance at week 6, which was associated with improved PFS (hazard ratio = 0.25; 95% confidence interval: 0.09-0.71; p < 0.001). Conclusions: Mechanisms of acquired lazertinib resistance were heterogenous and predominantly driven by EGFR-independent mechanisms. Elucidating mechanisms of acquired resistance to lazertinib and identifying predictive biomarkers through molecular profiling and ctDNA dynamics may help optimize treatment strategies for EGFR-mutated advanced NSCLC.",
+        "sentences": [
+          "Introduction: In the phase 3 LASER301 trial, lazertinib, a third-generation EGFR tyrosine kinase inhibitor, significantly improved clinical outcomes compared with gefitinib in patients with treatment-naïve, EGFR-mutated advanced NSCLC.",
+          "This exploratory analysis was conducted to determine the mechanisms of acquired resistance, baseline genomic profiles, and circulating tumor DNA (ctDNA) clearance in patients who received lazertinib monotherapy in LASER301.",
+          "Methods: In patients with EGFR-mutated (exon 19 deletion or L858R) locally advanced or metastatic NSCLC in LASER301, next-generation sequencing was performed on samples collected at baseline and at disease progression to detect plasma EGFR mutations for establishing baseline genomic profiles and to elucidate acquired resistance mechanisms.",
+          "Droplet digital polymerase chain reaction-based EGFR mutation testing was used to evaluate ctDNA clearance at baseline and at week 6 post-treatment initiation.",
+          "Results: In the acquired resistance analysis cohort (n = 82), C797S (9%) was the most common EGFR alteration, whereas EGFR-independent alterations most frequently involved the receptor tyrosine kinase (23%), DNA damage repair (22%), cell cycle (17%), and RAS/MAPK (15%) pathways.",
+          "In the baseline genomic analysis cohort (n = 128), EGFR amplification was significantly associated with shorter median progression-free survival (PFS; 15.0 versus 18.4 m; p = 0.014).",
+          "In the ctDNA analysis cohort (n = 149), 94% (72/77) of patients with detectable plasma EGFR-mutated ctDNA at baseline achieved ctDNA clearance at week 6, which was associated with improved PFS (hazard ratio = 0.25; 95% confidence interval: 0.09-0.71; p < 0.001).",
+          "Conclusions: Mechanisms of acquired lazertinib resistance were heterogenous and predominantly driven by EGFR-independent mechanisms.",
+          "Elucidating mechanisms of acquired resistance to lazertinib and identifying predictive biomarkers through molecular profiling and ctDNA dynamics may help optimize treatment strategies for EGFR-mutated advanced NSCLC."
+        ],
+        "journal": "JTO Clin Res Rep",
+        "year": "2026",
+        "authors": [
+          "Ahn MJ",
+          "Lee KH",
+          "Fong CH",
+          "Zimina A",
+          "Pang YK",
+          "Orlov S",
+          "Lim SM",
+          "Sun JM",
+          "Sa JK",
+          "Hong J",
+          "Kim Y",
+          "Kwon MJ",
+          "Choi S",
+          "Kim D",
+          "Kim M",
+          "Cho BC"
+        ],
+        "doi": "10.1016/j.jtocrr.2026.101078",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "abstract_sha256": "d4cb15b48ab926bcb4813ef0bf422ee488fc9219942ecf1c27526f1ed6b2c727",
+        "found_by": [
+          "second"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43116126/"
+      },
+      "screening": {
+        "decision": "exclude",
+        "reason": "Does not meet: drug, resistance.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "Methods: In patients with EGFR-mutated (exon 19 deletion or L858R) locally advanced or metastatic NSCLC in LASER301, next-generation sequencing was performed on samples collected at baseline and at disease progression to detect plasma EGFR mutations for establishing baseline genomic profiles and to elucidate acquired resistance mechanisms.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "no",
+            "sentence": 1,
+            "evidence": "Introduction: In the phase 3 LASER301 trial, lazertinib, a third-generation EGFR tyrosine kinase inhibitor, significantly improved clinical outcomes compared with gefitinib in patients with treatment-naïve, EGFR-mutated advanced NSCLC.",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "no",
+            "sentence": 2,
+            "evidence": "This exploratory analysis was conducted to determine the mechanisms of acquired resistance, baseline genomic profiles, and circulating tumor DNA (ctDNA) clearance in patients who received lazertinib monotherapy in LASER301.",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "Methods: In patients with EGFR-mutated (exon 19 deletion or L858R) locally advanced or metastatic NSCLC in LASER301, next-generation sequencing was performed on samples collected at baseline and at disease progression to detect plasma EGFR mutations for establishing baseline genomic profiles and to elucidate acquired resistance mechanisms.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "route": {
+        "outcome": "excluded",
+        "reasons": [
+          "Does not meet: drug, resistance."
+        ],
+        "problems": 0
+      }
+    },
+    {
+      "paper": {
+        "pmid": "43110573",
+        "title": "Changes in HER2 protein expression before and after EGFR TKI therapy in EGFR-mutant non-small cell lung cancer: a real world paired-biopsy study.",
+        "abstract": "Background: HER2 amplification and overexpression have been proposed as acquired resistance mechanisms after EGFR tyrosine kinase inhibitor (TKI) treatment in EGFR-mutant non-small cell lung cancer (NSCLC), but HER2 expression dynamics and prognostic relevance remain unclear. Methods: We retrospectively analyzed 145 patients with EGFR-mutant advanced NSCLC who underwent paired pre- and post-TKI tumor biopsies. HER2 expression was assessed by immunohistochemistry (IHC), HER2 silver in situ hybridization for IHC 2+/3 + tumors, and quantitative H-score. Associations with survival, histologic transformation, PD-L1 expression, and resistance mechanisms were evaluated. Results: HER2 IHC 2+/3+ was identified in 14.5% and 18.6% of tumors at pre- and post-TKI assessment, respectively. HER2 IHC increased in 25.5%, decreased in 31.0%, and remained unchanged in 43.4%. HER2 amplification was uncommon, with no actionable HER2 alteration in the NGS subset (n = 53). Pre-TKI HER2 H-score >5 was associated with shorter progression-free survival (PFS) (HR 1.51, 95% CI 1.02-2.24; p = 0.041). Post-TKI HER2 H-score > 5 was associated with longer PFS (HR 0.56, 95% CI 0.37-0.86; p = 0.008) and overall survival (HR 0.46, 95% CI 0.26-0.87; p = 0.006). T790M was more frequent in the post-TKI H-score > 5 group (62.5% vs. 39.0%; p = 0.026), and all T790M-positive patients received a third-generation EGFR TKI. The OS association was no longer significant after T790M stratification and time-dependent adjustment for third-generation EGFR TKI exposure (HR 0.54, 95% CI 0.28-1.04; p = 0.067). Low post-TKI HER2 H-score was enriched in transformed tumors. Conclusions: HER2 protein expression showed dynamic bidirectional changes after EGFR TKI treatment. Post-TKI HER2 H-score may reflect heterogeneous resistance states, but its independent prognostic value remains uncertain after consideration of the T790M-directed treatment.",
+        "sentences": [
+          "Background: HER2 amplification and overexpression have been proposed as acquired resistance mechanisms after EGFR tyrosine kinase inhibitor (TKI) treatment in EGFR-mutant non-small cell lung cancer (NSCLC), but HER2 expression dynamics and prognostic relevance remain unclear.",
+          "Methods: We retrospectively analyzed 145 patients with EGFR-mutant advanced NSCLC who underwent paired pre- and post-TKI tumor biopsies.",
+          "HER2 expression was assessed by immunohistochemistry (IHC), HER2 silver in situ hybridization for IHC 2+/3 + tumors, and quantitative H-score.",
+          "Associations with survival, histologic transformation, PD-L1 expression, and resistance mechanisms were evaluated.",
+          "Results: HER2 IHC 2+/3+ was identified in 14.5% and 18.6% of tumors at pre- and post-TKI assessment, respectively.",
+          "HER2 IHC increased in 25.5%, decreased in 31.0%, and remained unchanged in 43.4%.",
+          "HER2 amplification was uncommon, with no actionable HER2 alteration in the NGS subset (n = 53).",
+          "Pre-TKI HER2 H-score >5 was associated with shorter progression-free survival (PFS) (HR 1.51, 95% CI 1.02-2.24; p = 0.041).",
+          "Post-TKI HER2 H-score > 5 was associated with longer PFS (HR 0.56, 95% CI 0.37-0.86; p = 0.008) and overall survival (HR 0.46, 95% CI 0.26-0.87; p = 0.006).",
+          "T790M was more frequent in the post-TKI H-score > 5 group (62.5% vs. 39.0%; p = 0.026), and all T790M-positive patients received a third-generation EGFR TKI.",
+          "The OS association was no longer significant after T790M stratification and time-dependent adjustment for third-generation EGFR TKI exposure (HR 0.54, 95% CI 0.28-1.04; p = 0.067).",
+          "Low post-TKI HER2 H-score was enriched in transformed tumors.",
+          "Conclusions: HER2 protein expression showed dynamic bidirectional changes after EGFR TKI treatment.",
+          "Post-TKI HER2 H-score may reflect heterogeneous resistance states, but its independent prognostic value remains uncertain after consideration of the T790M-directed treatment."
+        ],
+        "journal": "Lung Cancer",
+        "year": "2026",
+        "authors": [
+          "Kim J",
+          "Lee Y",
+          "Park S",
+          "Jung HA",
+          "Sun JM",
+          "Lee SH",
+          "Ahn JS",
+          "Choi YL",
+          "Ahn MJ"
+        ],
+        "doi": "10.1016/j.lungcan.2026.109670",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "abstract_sha256": "5712e55704bd9bfe296c6c6cb8e24557b7be001bf21c71f71034a641333c3ab5",
+        "found_by": [
+          "second"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43110573/"
+      },
+      "screening": {
+        "decision": "include",
+        "reason": "Included because unclear on: drug. Unclear counts as include, so nothing relevant is dropped.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 2,
+            "evidence": "Methods: We retrospectively analyzed 145 patients with EGFR-mutant advanced NSCLC who underwent paired pre- and post-TKI tumor biopsies.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "unclear",
+            "sentence": null,
+            "evidence": null,
+            "grounded": false
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "yes",
+            "sentence": 1,
+            "evidence": "Background: HER2 amplification and overexpression have been proposed as acquired resistance mechanisms after EGFR tyrosine kinase inhibitor (TKI) treatment in EGFR-mutant non-small cell lung cancer (NSCLC), but HER2 expression dynamics and prognostic relevance remain unclear.",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 2,
+            "evidence": "Methods: We retrospectively analyzed 145 patients with EGFR-mutant advanced NSCLC who underwent paired pre- and post-TKI tumor biopsies.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "extraction": {
+        "fields": {
+          "mechanism": {
+            "value": "HER2 amplification and overexpression",
+            "sentence": 1,
+            "quote": "HER2 amplification and overexpression have been proposed as acquired resistance mechanisms"
+          },
+          "variant": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "context": {
+            "value": "after EGFR tyrosine kinase inhibitor (TKI) treatment in EGFR-mutant non-small cell lung cancer (NSCLC)",
+            "sentence": 1,
+            "quote": "after EGFR tyrosine kinase inhibitor (TKI) treatment in EGFR-mutant non-small cell lung cancer (NSCLC)"
+          },
+          "drug": {
+            "value": "EGFR TKI",
+            "sentence": 1,
+            "quote": "EGFR tyrosine kinase inhibitor (TKI)"
+          },
+          "setting": {
+            "value": "after EGFR TKI treatment",
+            "sentence": 1,
+            "quote": "after EGFR tyrosine kinase inhibitor (TKI) treatment"
+          },
+          "study_type": {
+            "value": "retrospective analysis",
+            "sentence": 2,
+            "quote": "We retrospectively analyzed"
+          },
+          "n_patients": {
+            "value": "145",
+            "sentence": 2,
+            "quote": "145 patients"
+          },
+          "finding_type": {
+            "value": "other",
+            "sentence": 13,
+            "quote": "HER2 protein expression showed dynamic bidirectional changes after EGFR TKI treatment."
+          },
+          "key_finding": {
+            "value": "HER2 protein expression showed dynamic bidirectional changes after EGFR TKI treatment.",
+            "sentence": 13,
+            "quote": "HER2 protein expression showed dynamic bidirectional changes after EGFR TKI treatment."
+          }
+        },
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "summary": {
+        "text": "A retrospective analysis of 145 patients with EGFR-mutant non-small cell lung cancer found that HER2 protein expression exhibited dynamic bidirectional changes following EGFR tyrosine kinase inhibitor treatment. This study highlights the role of HER2 amplification and overexpression as a mechanism in the context of post-EGFR TKI therapy.",
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "code_checks": {
+        "fields": {
+          "mechanism": {
+            "passed": true,
+            "problems": []
+          },
+          "context": {
+            "passed": true,
+            "problems": []
+          },
+          "drug": {
+            "passed": true,
+            "problems": []
+          },
+          "setting": {
+            "passed": true,
+            "problems": []
+          },
+          "study_type": {
+            "passed": true,
+            "problems": []
+          },
+          "n_patients": {
+            "passed": true,
+            "problems": []
+          },
+          "finding_type": {
+            "passed": true,
+            "problems": []
+          },
+          "key_finding": {
+            "passed": true,
+            "problems": []
+          }
+        },
+        "summary": {
+          "passed": true,
+          "problems": []
+        }
+      },
+      "model_check": {
+        "claims": [
+          {
+            "kind": "field",
+            "id": "mechanism",
+            "text": "mechanism: HER2 amplification and overexpression",
+            "verdict": "supported",
+            "evidence": "Background: HER2 amplification and overexpression have been proposed as acquired resistance mechanisms after EGFR tyrosine kinase inhibitor (TKI) treatment in EGFR-mutant non-small cell lung cancer (NSCLC), but HER2 expression dynamics and prognostic relevance remain unclear."
+          },
+          {
+            "kind": "field",
+            "id": "context",
+            "text": "context: after EGFR tyrosine kinase inhibitor (TKI) treatment in EGFR-mutant non-small cell lung cancer (NSCLC)",
+            "verdict": "supported",
+            "evidence": "Background: HER2 amplification and overexpression have been proposed as acquired resistance mechanisms after EGFR tyrosine kinase inhibitor (TKI) treatment in EGFR-mutant non-small cell lung cancer (NSCLC), but HER2 expression dynamics and prognostic relevance remain unclear."
+          },
+          {
+            "kind": "field",
+            "id": "drug",
+            "text": "drug: EGFR TKI",
+            "verdict": "supported",
+            "evidence": "Background: HER2 amplification and overexpression have been proposed as acquired resistance mechanisms after EGFR tyrosine kinase inhibitor (TKI) treatment in EGFR-mutant non-small cell lung cancer (NSCLC), but HER2 expression dynamics and prognostic relevance remain unclear."
+          },
+          {
+            "kind": "field",
+            "id": "setting",
+            "text": "setting: after EGFR TKI treatment",
+            "verdict": "supported",
+            "evidence": "Background: HER2 amplification and overexpression have been proposed as acquired resistance mechanisms after EGFR tyrosine kinase inhibitor (TKI) treatment in EGFR-mutant non-small cell lung cancer (NSCLC), but HER2 expression dynamics and prognostic relevance remain unclear."
+          },
+          {
+            "kind": "field",
+            "id": "study_type",
+            "text": "study_type: retrospective analysis (classification)",
+            "verdict": "supported",
+            "evidence": "Methods: We retrospectively analyzed 145 patients with EGFR-mutant advanced NSCLC who underwent paired pre- and post-TKI tumor biopsies."
+          },
+          {
+            "kind": "field",
+            "id": "n_patients",
+            "text": "n_patients: 145",
+            "verdict": "supported",
+            "evidence": "Methods: We retrospectively analyzed 145 patients with EGFR-mutant advanced NSCLC who underwent paired pre- and post-TKI tumor biopsies."
+          },
+          {
+            "kind": "field",
+            "id": "finding_type",
+            "text": "finding_type: other (classification)",
+            "verdict": "supported",
+            "evidence": "Conclusions: HER2 protein expression showed dynamic bidirectional changes after EGFR TKI treatment."
+          },
+          {
+            "kind": "field",
+            "id": "key_finding",
+            "text": "key_finding: HER2 protein expression showed dynamic bidirectional changes after EGFR TKI treatment.",
+            "verdict": "supported",
+            "evidence": "Conclusions: HER2 protein expression showed dynamic bidirectional changes after EGFR TKI treatment."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 1",
+            "text": "A retrospective analysis of 145 patients with EGFR-mutant non-small cell lung cancer found that HER2 protein expression exhibited dynamic bidirectional changes following EGFR tyrosine kinase inhibitor treatment.",
+            "verdict": "supported",
+            "evidence": "Conclusions: HER2 protein expression showed dynamic bidirectional changes after EGFR TKI treatment."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 2",
+            "text": "This study highlights the role of HER2 amplification and overexpression as a mechanism in the context of post-EGFR TKI therapy.",
+            "verdict": "supported",
+            "evidence": "Background: HER2 amplification and overexpression have been proposed as acquired resistance mechanisms after EGFR tyrosine kinase inhibitor (TKI) treatment in EGFR-mutant non-small cell lung cancer (NSCLC), but HER2 expression dynamics and prognostic relevance remain unclear."
+          }
+        ],
+        "omitted": [],
+        "model": "groq/openai/gpt-oss-120b"
+      },
+      "check_stamp": "groq/openai/gpt-oss-120b:dc5c5257c358",
+      "route": {
+        "outcome": "review",
+        "reasons": [
+          "Screening could not tell from the abstract whether it meets “Drug”."
+        ],
+        "problems": 0,
+        "notes": []
+      }
+    }
+  ],
+  "misses": {
+    "capture_recapture": {
+      "primary": 7,
+      "secondary": 4,
+      "both": 2,
+      "found": 9,
+      "only_secondary": [
+        "43110573",
+        "43122182"
+      ],
+      "only_primary": [
+        "43122234",
+        "43126426",
+        "43139027",
+        "43139028",
+        "43141214"
+      ],
+      "estimate": 12.3,
+      "low": 9,
+      "high": 19,
+      "missed": 3,
+      "note": "Assumes the two searches find papers independently. They are built from different terms for that reason, but some dependence remains, which makes the estimate a lower bound."
+    },
+    "audit_sample": [
+      "43116126",
+      "43126165",
+      "43139048",
+      "43140889",
+      "43141239"
+    ]
+  },
+  "audit": {
+    "started": "2026-12-06T14:27:41+00:00",
+    "finished": "2026-12-06T14:28:09+00:00",
+    "litwatch_version": "0.1.0",
+    "python": "3.12.16",
+    "writer_model": "groq/qwen/qwen3.8-27b",
+    "checker_model": "groq/openai/gpt-oss-120b",
+    "prompt_versions": {
+      "screen": "eaa3d4601ee4",
+      "extract": "06d9f4c5c64a",
+      "summary": "9aeff6edc1a3",
+      "check": "dc5c5257c358"
+    },
+    "topic_sha256": "c779c10082e50292a41ce601072b71a9ec0f96781b9f21cc1433fb3a6e5869c1"
+  }
+}
