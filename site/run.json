@@ -1,5 +1,5 @@
 {
-  "run_id": "egfr-osimertinib-resistance-2026-12-07-170542",
+  "run_id": "egfr-osimertinib-resistance-2026-12-08-164728",
   "topic": {
     "id": "egfr-osimertinib-resistance",
     "name": "EGFR-mutant lung cancer: resistance to osimertinib",
@@ -93,8 +93,8 @@
     }
   },
   "window": {
-    "start": "2026-12-01",
-    "end": "2026-12-07"
+    "start": "2026-12-02",
+    "end": "2026-12-08"
   },
   "searches": {
     "main": {
@@ -105,21 +105,19 @@
         "43139028",
         "43139027",
         "43126426",
-        "43122234",
-        "43117719"
+        "43122234"
       ]
     },
     "second": {
       "query": "(\"Drug Resistance, Neoplasm\"[mh] OR \"acquired resistance\"[tiab] OR \"disease progression\"[tiab] OR progressed[tiab]) AND (\"third-generation\"[tiab] OR \"third generation\"[tiab] OR T790M[tiab] OR C797S[tiab] OR \"EGFR-TKI\"[tiab] OR \"EGFR TKI\"[tiab]) AND (NSCLC[tiab] OR \"lung cancer\"[tiab] OR \"lung adenocarcinoma\"[tiab])",
       "pmids": [
+        "43149493",
         "43146868",
         "43141239",
         "43140889",
         "43139048",
         "43126165",
-        "43122182",
-        "43117719",
-        "43116126"
+        "43122182"
       ]
     }
   },
@@ -1688,75 +1686,78 @@
     },
     {
       "paper": {
-        "pmid": "43117719",
-        "title": "Curcumin induces ferroptosis via targeting HMOX1 and USP51-mediated GPX4 downregulation to overcome Osimertinib resistance in NSCLC.",
-        "abstract": "Acquired resistance to Osimertinib, a third-generation epidermal growth factor receptor tyrosine kinase inhibitor (EGFR-TKI), remains a major challenge in the treatment of EGFR-mutant non-small cell lung cancer (NSCLC). This study aims to investigate the role and underlying mechanism of curcumin in overcoming Osimertinib resistance. Curcumin significantly enhances Osimertinib efficacy in resistant NSCLC cell lines (HCC827OR and PC9OR), reducing IC 5 0 values and achieving strong synergy (ZIP scores: 15.623 and 20.911). RNA-seq and KEGG pathway analysis reveal ferroptosis activation as a key mechanism. Furthermore, combination therapy upregulates heme oxygenase 1 (HMOX1), downregulates glutathione peroxidase 4 (GPX4), and triggers hallmark ferroptotic changes, including iron accumulation, lipid peroxidation, reactive oxygen species (ROS) elevation, and mitochondrial shrinkage with cristae loss. Ferrostatin-1, a ferroptosis inhibitor, reverses these effects, restoring GPX4 expression, reducing ROS and lipid peroxidation, and rescuing cell viability, confirming ferroptosis as essential for synergy. In vivo, combination therapy markedly suppresses tumor growth in PC9OR xenografts compared with monotherapy, reducing tumor volume and weight, decreasing Ki67-positive cells, and modulating HMOX1/GPX4 expression in tumor tissues. Mechanistically, target-engagement experiments and molecular docking analysis show that curcumin could directly target HMOX1, and silencing HMOX1 attenuates the synergistic effect and the ferroptosis induction. Additionally, combination therapy could downregulate GPX4 by reducing USP51, a GPX4 stability regulator, and overexpression of GPX4 or USP51 markedly rescues the combination effect. In conclusion, curcumin synergizes with Osimertinib to overcome acquired resistance in NSCLC by triggering ferroptosis through direct targeting of HMOX1 and promoting GPX4 ubiquitination and degradation by inhibiting USP51. These findings provide a promising therapeutic strategy and rationale for clinical translation of ferroptosis-targeted interventions in EGFR-TKI-resistant NSCLC.",
+        "pmid": "43149493",
+        "title": "High-dose furmonertinib and intraventricular pemetrexed for leptomeningeal metastases from EGFR-mutant NSCLC after third-generation EGFR-TKI failure: a phase II trial.",
+        "abstract": "Background: Leptomeningeal metastasis (LM) after third-generation epidermal growth factor receptor (EGFR) tyrosine kinase inhibitor (TKI) resistance in EGFR-mutant non-small-cell lung cancer (NSCLC) has a poor prognosis and no standard therapy. This study evaluated high-dose furmonertinib plus intraventricular pemetrexed in this setting. Patients and methods: In this single-arm phase II study, 40 patients with EGFR-mutant NSCLC and LM that progressed on third-generation EGFR-TKIs were enrolled. Treatment comprised furmonertinib 160 mg once daily plus intraventricular pemetrexed via an Ommaya reservoir. Primary endpoints were intracranial progression-free survival (iPFS) and intracranial objective response rate. Secondary endpoints included overall survival (OS) and intracranial disease control rate. Circulating tumor DNA (ctDNA) in cerebrospinal fluid (CSF) and plasma was analyzed longitudinally. Results: The combination therapy demonstrated promising efficacy. The median iPFS was 9.56 months [95% confidence interval (CI) 7.25-11.88], and the median OS was 15.41 months (95% CI 12.72-18.10). The intracranial objective response rate was 42.5%, and the intracranial disease control rate was 87.5%. The safety profile was manageable; myelosuppression (37.5%) and nausea (22.5%) were the most common adverse events. CSF ctDNA exhibited superior sensitivity compared with plasma (somatic mutation detection rates: 100% versus 37.8%). In this exploratory analysis, a baseline CSF maximum variant allele frequency >0.5 was associated with significantly shorter iPFS [6.2 versus 12.1 months; hazard ratio (HR) = 2.48, P = 0.024] and OS (10.5 versus 19.8 months; HR = 3.12, P = 0.0039). Conclusions: High-dose furmonertinib plus intraventricular pemetrexed showed promising activity in patients with EGFR-mutant NSCLC and LM after third-generation TKI failure. CSF ctDNA analysis offers a highly sensitive prognostic tool, supporting its clinical utility in disease monitoring.",
         "sentences": [
-          "Acquired resistance to Osimertinib, a third-generation epidermal growth factor receptor tyrosine kinase inhibitor (EGFR-TKI), remains a major challenge in the treatment of EGFR-mutant non-small cell lung cancer (NSCLC).",
-          "This study aims to investigate the role and underlying mechanism of curcumin in overcoming Osimertinib resistance.",
-          "Curcumin significantly enhances Osimertinib efficacy in resistant NSCLC cell lines (HCC827OR and PC9OR), reducing IC 5 0 values and achieving strong synergy (ZIP scores: 15.623 and 20.911).",
-          "RNA-seq and KEGG pathway analysis reveal ferroptosis activation as a key mechanism.",
-          "Furthermore, combination therapy upregulates heme oxygenase 1 (HMOX1), downregulates glutathione peroxidase 4 (GPX4), and triggers hallmark ferroptotic changes, including iron accumulation, lipid peroxidation, reactive oxygen species (ROS) elevation, and mitochondrial shrinkage with cristae loss.",
-          "Ferrostatin-1, a ferroptosis inhibitor, reverses these effects, restoring GPX4 expression, reducing ROS and lipid peroxidation, and rescuing cell viability, confirming ferroptosis as essential for synergy.",
-          "In vivo, combination therapy markedly suppresses tumor growth in PC9OR xenografts compared with monotherapy, reducing tumor volume and weight, decreasing Ki67-positive cells, and modulating HMOX1/GPX4 expression in tumor tissues.",
-          "Mechanistically, target-engagement experiments and molecular docking analysis show that curcumin could directly target HMOX1, and silencing HMOX1 attenuates the synergistic effect and the ferroptosis induction.",
-          "Additionally, combination therapy could downregulate GPX4 by reducing USP51, a GPX4 stability regulator, and overexpression of GPX4 or USP51 markedly rescues the combination effect.",
-          "In conclusion, curcumin synergizes with Osimertinib to overcome acquired resistance in NSCLC by triggering ferroptosis through direct targeting of HMOX1 and promoting GPX4 ubiquitination and degradation by inhibiting USP51.",
-          "These findings provide a promising therapeutic strategy and rationale for clinical translation of ferroptosis-targeted interventions in EGFR-TKI-resistant NSCLC."
+          "Background: Leptomeningeal metastasis (LM) after third-generation epidermal growth factor receptor (EGFR) tyrosine kinase inhibitor (TKI) resistance in EGFR-mutant non-small-cell lung cancer (NSCLC) has a poor prognosis and no standard therapy.",
+          "This study evaluated high-dose furmonertinib plus intraventricular pemetrexed in this setting.",
+          "Patients and methods: In this single-arm phase II study, 40 patients with EGFR-mutant NSCLC and LM that progressed on third-generation EGFR-TKIs were enrolled.",
+          "Treatment comprised furmonertinib 160 mg once daily plus intraventricular pemetrexed via an Ommaya reservoir.",
+          "Primary endpoints were intracranial progression-free survival (iPFS) and intracranial objective response rate.",
+          "Secondary endpoints included overall survival (OS) and intracranial disease control rate.",
+          "Circulating tumor DNA (ctDNA) in cerebrospinal fluid (CSF) and plasma was analyzed longitudinally.",
+          "Results: The combination therapy demonstrated promising efficacy.",
+          "The median iPFS was 9.56 months [95% confidence interval (CI) 7.25-11.88], and the median OS was 15.41 months (95% CI 12.72-18.10).",
+          "The intracranial objective response rate was 42.5%, and the intracranial disease control rate was 87.5%.",
+          "The safety profile was manageable; myelosuppression (37.5%) and nausea (22.5%) were the most common adverse events.",
+          "CSF ctDNA exhibited superior sensitivity compared with plasma (somatic mutation detection rates: 100% versus 37.8%).",
+          "In this exploratory analysis, a baseline CSF maximum variant allele frequency >0.5 was associated with significantly shorter iPFS [6.2 versus 12.1 months; hazard ratio (HR) = 2.48, P = 0.024] and OS (10.5 versus 19.8 months; HR = 3.12, P = 0.0039).",
+          "Conclusions: High-dose furmonertinib plus intraventricular pemetrexed showed promising activity in patients with EGFR-mutant NSCLC and LM after third-generation TKI failure.",
+          "CSF ctDNA analysis offers a highly sensitive prognostic tool, supporting its clinical utility in disease monitoring."
         ],
-        "journal": "Acta Biochim Biophys Sin (Shanghai)",
+        "journal": "ESMO Open",
         "year": "2026",
         "authors": [
-          "Zhang P",
-          "Wu Z",
-          "Huang S",
-          "Hu Z",
-          "Liu X",
-          "Peng T",
-          "Li J",
-          "Zhang Q",
-          "Liu F",
-          "Diao Y",
-          "Zhang W",
-          "Ying Y"
+          "Xie Y",
+          "Xu T",
+          "Peng L",
+          "Liu N",
+          "Xu S",
+          "Cheng W",
+          "Wang X",
+          "Fang H",
+          "Chen M",
+          "Yu C",
+          "Zhang Y",
+          "Fang S"
         ],
-        "doi": "10.3724/abbs.2026210",
+        "doi": "10.1016/j.esmoop.2026.108659",
         "publication_types": [
           "Journal Article"
         ],
-        "abstract_sha256": "b413ab8d7cfe43fea30fc66c1adbb99db9558fc396c617d0d6099aa0c860da44",
+        "abstract_sha256": "a75ceb6a69b912a1b6931f7603257c4b0969973107e6e99efb8ad91db74ce2c6",
         "found_by": [
-          "main",
           "second"
         ],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43117719/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43149493/"
       },
       "screening": {
-        "decision": "include",
-        "reason": "Meets all required criteria.",
+        "decision": "exclude",
+        "reason": "Does not meet: drug.",
         "criteria": [
           {
             "id": "population",
             "required": true,
             "answer": "yes",
-            "sentence": 1,
-            "evidence": "Acquired resistance to Osimertinib, a third-generation epidermal growth factor receptor tyrosine kinase inhibitor (EGFR-TKI), remains a major challenge in the treatment of EGFR-mutant non-small cell lung cancer (NSCLC).",
+            "sentence": 3,
+            "evidence": "Patients and methods: In this single-arm phase II study, 40 patients with EGFR-mutant NSCLC and LM that progressed on third-generation EGFR-TKIs were enrolled.",
             "grounded": true
           },
           {
             "id": "drug",
             "required": true,
-            "answer": "yes",
-            "sentence": 1,
-            "evidence": "Acquired resistance to Osimertinib, a third-generation epidermal growth factor receptor tyrosine kinase inhibitor (EGFR-TKI), remains a major challenge in the treatment of EGFR-mutant non-small cell lung cancer (NSCLC).",
+            "answer": "no",
+            "sentence": 4,
+            "evidence": "Treatment comprised furmonertinib 160 mg once daily plus intraventricular pemetrexed via an Ommaya reservoir.",
             "grounded": true
           },
           {
             "id": "resistance",
             "required": true,
             "answer": "yes",
-            "sentence": 1,
-            "evidence": "Acquired resistance to Osimertinib, a third-generation epidermal growth factor receptor tyrosine kinase inhibitor (EGFR-TKI), remains a major challenge in the treatment of EGFR-mutant non-small cell lung cancer (NSCLC).",
+            "sentence": 3,
+            "evidence": "Patients and methods: In this single-arm phase II study, 40 patients with EGFR-mutant NSCLC and LM that progressed on third-generation EGFR-TKIs were enrolled.",
             "grounded": true
           },
           {
@@ -1764,179 +1765,18 @@
             "required": false,
             "answer": "yes",
             "sentence": 3,
-            "evidence": "Curcumin significantly enhances Osimertinib efficacy in resistant NSCLC cell lines (HCC827OR and PC9OR), reducing IC 5 0 values and achieving strong synergy (ZIP scores: 15.623 and 20.911).",
+            "evidence": "Patients and methods: In this single-arm phase II study, 40 patients with EGFR-mutant NSCLC and LM that progressed on third-generation EGFR-TKIs were enrolled.",
             "grounded": true
           }
         ],
         "model": "groq/qwen/qwen3.8-27b"
       },
-      "extraction": {
-        "fields": {
-          "mechanism": {
-            "value": "ferroptosis via targeting HMOX1 and USP51-mediated GPX4 downregulation",
-            "sentence": 0,
-            "quote": "Curcumin induces ferroptosis via targeting HMOX1 and USP51-mediated GPX4 downregulation to overcome Osimertinib resistance in NSCLC."
-          },
-          "variant": {
-            "value": null,
-            "sentence": null,
-            "quote": null
-          },
-          "context": {
-            "value": "acquired resistance to Osimertinib",
-            "sentence": 1,
-            "quote": "Acquired resistance to Osimertinib"
-          },
-          "drug": {
-            "value": "curcumin and Osimertinib",
-            "sentence": 10,
-            "quote": "curcumin synergizes with Osimertinib"
-          },
-          "setting": {
-            "value": "acquired resistance",
-            "sentence": 1,
-            "quote": "Acquired resistance to Osimertinib"
-          },
-          "study_type": {
-            "value": "cell-line study and in vivo xenograft study",
-            "sentence": 3,
-            "quote": "Curcumin significantly enhances Osimertinib efficacy in resistant NSCLC cell lines (HCC827OR and PC9OR)"
-          },
-          "n_patients": {
-            "value": null,
-            "sentence": null,
-            "quote": null
-          },
-          "finding_type": {
-            "value": "resistance mechanism",
-            "sentence": 10,
-            "quote": "In conclusion, curcumin synergizes with Osimertinib to overcome acquired resistance in NSCLC by triggering ferroptosis through direct targeting of HMOX1 and promoting GPX4 ubiquitination and degradation by inhibiting USP51."
-          },
-          "key_finding": {
-            "value": "curcumin synergizes with Osimertinib to overcome acquired resistance in NSCLC by triggering ferroptosis through direct targeting of HMOX1 and promoting GPX4 ubiquitination and degradation by inhibiting USP51",
-            "sentence": 10,
-            "quote": "curcumin synergizes with Osimertinib to overcome acquired resistance in NSCLC by triggering ferroptosis through direct targeting of HMOX1 and promoting GPX4 ubiquitination and degradation by inhibiting USP51"
-          }
-        },
-        "model": "groq/qwen/qwen3.8-27b"
-      },
-      "summary": {
-        "text": "In NSCLC models with acquired resistance to Osimertinib, curcumin synergizes with Osimertinib to overcome resistance by triggering ferroptosis. This mechanism involves the direct targeting of HMOX1 and the inhibition of USP51, which promotes the ubiquitination and degradation of GPX4.",
-        "model": "groq/qwen/qwen3.8-27b"
-      },
-      "code_checks": {
-        "fields": {
-          "mechanism": {
-            "passed": true,
-            "problems": []
-          },
-          "context": {
-            "passed": true,
-            "problems": []
-          },
-          "drug": {
-            "passed": true,
-            "problems": []
-          },
-          "setting": {
-            "passed": true,
-            "problems": []
-          },
-          "study_type": {
-            "passed": true,
-            "problems": []
-          },
-          "finding_type": {
-            "passed": true,
-            "problems": []
-          },
-          "key_finding": {
-            "passed": true,
-            "problems": []
-          }
-        },
-        "summary": {
-          "passed": true,
-          "problems": []
-        }
-      },
-      "model_check": {
-        "claims": [
-          {
-            "kind": "field",
-            "id": "mechanism",
-            "text": "mechanism: ferroptosis via targeting HMOX1 and USP51-mediated GPX4 downregulation",
-            "verdict": "supported",
-            "evidence": "Additionally, combination therapy could downregulate GPX4 by reducing USP51, a GPX4 stability regulator, and overexpression of GPX4 or USP51 markedly rescues the combination effect."
-          },
-          {
-            "kind": "field",
-            "id": "context",
-            "text": "context: acquired resistance to Osimertinib",
-            "verdict": "supported",
-            "evidence": "Acquired resistance to Osimertinib, a third-generation epidermal growth factor receptor tyrosine kinase inhibitor (EGFR-TKI), remains a major challenge in the treatment of EGFR-mutant non-small cell lung cancer (NSCLC)."
-          },
-          {
-            "kind": "field",
-            "id": "drug",
-            "text": "drug: curcumin and Osimertinib",
-            "verdict": "supported",
-            "evidence": "Curcumin significantly enhances Osimertinib efficacy in resistant NSCLC cell lines (HCC827OR and PC9OR), reducing IC 5 0 values and achieving strong synergy (ZIP scores: 15.623 and 20.911)."
-          },
-          {
-            "kind": "field",
-            "id": "setting",
-            "text": "setting: acquired resistance",
-            "verdict": "supported",
-            "evidence": "Acquired resistance to Osimertinib, a third-generation epidermal growth factor receptor tyrosine kinase inhibitor (EGFR-TKI), remains a major challenge in the treatment of EGFR-mutant non-small cell lung cancer (NSCLC)."
-          },
-          {
-            "kind": "field",
-            "id": "study_type",
-            "text": "study_type: cell-line study and in vivo xenograft study (classification)",
-            "verdict": "supported",
-            "evidence": "In vivo, combination therapy markedly suppresses tumor growth in PC9OR xenografts compared with monotherapy, reducing tumor volume and weight, decreasing Ki67-positive cells, and modulating HMOX1/GPX4 expression in tumor tissues."
-          },
-          {
-            "kind": "field",
-            "id": "finding_type",
-            "text": "finding_type: resistance mechanism (classification)",
-            "verdict": "beyond",
-            "evidence": null
-          },
-          {
-            "kind": "field",
-            "id": "key_finding",
-            "text": "key_finding: curcumin synergizes with Osimertinib to overcome acquired resistance in NSCLC by triggering ferroptosis through direct targeting of HMOX1 and promoting GPX4 ubiquitination and degradation by inhibiting USP51",
-            "verdict": "supported",
-            "evidence": "In conclusion, curcumin synergizes with Osimertinib to overcome acquired resistance in NSCLC by triggering ferroptosis through direct targeting of HMOX1 and promoting GPX4 ubiquitination and degradation by inhibiting USP51."
-          },
-          {
-            "kind": "summary",
-            "id": "summary 1",
-            "text": "In NSCLC models with acquired resistance to Osimertinib, curcumin synergizes with Osimertinib to overcome resistance by triggering ferroptosis.",
-            "verdict": "supported",
-            "evidence": "In conclusion, curcumin synergizes with Osimertinib to overcome acquired resistance in NSCLC by triggering ferroptosis through direct targeting of HMOX1 and promoting GPX4 ubiquitination and degradation by inhibiting USP51."
-          },
-          {
-            "kind": "summary",
-            "id": "summary 2",
-            "text": "This mechanism involves the direct targeting of HMOX1 and the inhibition of USP51, which promotes the ubiquitination and degradation of GPX4.",
-            "verdict": "supported",
-            "evidence": "In conclusion, curcumin synergizes with Osimertinib to overcome acquired resistance in NSCLC by triggering ferroptosis through direct targeting of HMOX1 and promoting GPX4 ubiquitination and degradation by inhibiting USP51."
-          }
-        ],
-        "omitted": [],
-        "model": "groq/openai/gpt-oss-120b"
-      },
-      "check_stamp": "groq/openai/gpt-oss-120b:dc5c5257c358",
       "route": {
-        "outcome": "accepted",
-        "reasons": [],
-        "problems": 0,
-        "notes": [
-          "Finding type: a judgement the second model could not confirm from the abstract."
-        ]
+        "outcome": "excluded",
+        "reasons": [
+          "Does not meet: drug."
+        ],
+        "problems": 0
       }
     },
     {
@@ -2592,107 +2432,14 @@
         "problems": 0,
         "notes": []
       }
-    },
-    {
-      "paper": {
-        "pmid": "43116126",
-        "title": "Mechanisms of Acquired Resistance and Circulating Tumor DNA Clearance in EGFR-Mutated Advanced NSCLC Following Lazertinib Treatment: Results From the Phase 3 LASER301 Study.",
-        "abstract": "Introduction: In the phase 3 LASER301 trial, lazertinib, a third-generation EGFR tyrosine kinase inhibitor, significantly improved clinical outcomes compared with gefitinib in patients with treatment-naïve, EGFR-mutated advanced NSCLC. This exploratory analysis was conducted to determine the mechanisms of acquired resistance, baseline genomic profiles, and circulating tumor DNA (ctDNA) clearance in patients who received lazertinib monotherapy in LASER301. Methods: In patients with EGFR-mutated (exon 19 deletion or L858R) locally advanced or metastatic NSCLC in LASER301, next-generation sequencing was performed on samples collected at baseline and at disease progression to detect plasma EGFR mutations for establishing baseline genomic profiles and to elucidate acquired resistance mechanisms. Droplet digital polymerase chain reaction-based EGFR mutation testing was used to evaluate ctDNA clearance at baseline and at week 6 post-treatment initiation. Results: In the acquired resistance analysis cohort (n = 82), C797S (9%) was the most common EGFR alteration, whereas EGFR-independent alterations most frequently involved the receptor tyrosine kinase (23%), DNA damage repair (22%), cell cycle (17%), and RAS/MAPK (15%) pathways. In the baseline genomic analysis cohort (n = 128), EGFR amplification was significantly associated with shorter median progression-free survival (PFS; 15.0 versus 18.4 m; p = 0.014). In the ctDNA analysis cohort (n = 149), 94% (72/77) of patients with detectable plasma EGFR-mutated ctDNA at baseline achieved ctDNA clearance at week 6, which was associated with improved PFS (hazard ratio = 0.25; 95% confidence interval: 0.09-0.71; p < 0.001). Conclusions: Mechanisms of acquired lazertinib resistance were heterogenous and predominantly driven by EGFR-independent mechanisms. Elucidating mechanisms of acquired resistance to lazertinib and identifying predictive biomarkers through molecular profiling and ctDNA dynamics may help optimize treatment strategies for EGFR-mutated advanced NSCLC.",
-        "sentences": [
-          "Introduction: In the phase 3 LASER301 trial, lazertinib, a third-generation EGFR tyrosine kinase inhibitor, significantly improved clinical outcomes compared with gefitinib in patients with treatment-naïve, EGFR-mutated advanced NSCLC.",
-          "This exploratory analysis was conducted to determine the mechanisms of acquired resistance, baseline genomic profiles, and circulating tumor DNA (ctDNA) clearance in patients who received lazertinib monotherapy in LASER301.",
-          "Methods: In patients with EGFR-mutated (exon 19 deletion or L858R) locally advanced or metastatic NSCLC in LASER301, next-generation sequencing was performed on samples collected at baseline and at disease progression to detect plasma EGFR mutations for establishing baseline genomic profiles and to elucidate acquired resistance mechanisms.",
-          "Droplet digital polymerase chain reaction-based EGFR mutation testing was used to evaluate ctDNA clearance at baseline and at week 6 post-treatment initiation.",
-          "Results: In the acquired resistance analysis cohort (n = 82), C797S (9%) was the most common EGFR alteration, whereas EGFR-independent alterations most frequently involved the receptor tyrosine kinase (23%), DNA damage repair (22%), cell cycle (17%), and RAS/MAPK (15%) pathways.",
-          "In the baseline genomic analysis cohort (n = 128), EGFR amplification was significantly associated with shorter median progression-free survival (PFS; 15.0 versus 18.4 m; p = 0.014).",
-          "In the ctDNA analysis cohort (n = 149), 94% (72/77) of patients with detectable plasma EGFR-mutated ctDNA at baseline achieved ctDNA clearance at week 6, which was associated with improved PFS (hazard ratio = 0.25; 95% confidence interval: 0.09-0.71; p < 0.001).",
-          "Conclusions: Mechanisms of acquired lazertinib resistance were heterogenous and predominantly driven by EGFR-independent mechanisms.",
-          "Elucidating mechanisms of acquired resistance to lazertinib and identifying predictive biomarkers through molecular profiling and ctDNA dynamics may help optimize treatment strategies for EGFR-mutated advanced NSCLC."
-        ],
-        "journal": "JTO Clin Res Rep",
-        "year": "2026",
-        "authors": [
-          "Ahn MJ",
-          "Lee KH",
-          "Fong CH",
-          "Zimina A",
-          "Pang YK",
-          "Orlov S",
-          "Lim SM",
-          "Sun JM",
-          "Sa JK",
-          "Hong J",
-          "Kim Y",
-          "Kwon MJ",
-          "Choi S",
-          "Kim D",
-          "Kim M",
-          "Cho BC"
-        ],
-        "doi": "10.1016/j.jtocrr.2026.101078",
-        "publication_types": [
-          "Journal Article"
-        ],
-        "abstract_sha256": "d4cb15b48ab926bcb4813ef0bf422ee488fc9219942ecf1c27526f1ed6b2c727",
-        "found_by": [
-          "second"
-        ],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43116126/"
-      },
-      "screening": {
-        "decision": "exclude",
-        "reason": "Does not meet: drug, resistance.",
-        "criteria": [
-          {
-            "id": "population",
-            "required": true,
-            "answer": "yes",
-            "sentence": 3,
-            "evidence": "Methods: In patients with EGFR-mutated (exon 19 deletion or L858R) locally advanced or metastatic NSCLC in LASER301, next-generation sequencing was performed on samples collected at baseline and at disease progression to detect plasma EGFR mutations for establishing baseline genomic profiles and to elucidate acquired resistance mechanisms.",
-            "grounded": true
-          },
-          {
-            "id": "drug",
-            "required": true,
-            "answer": "no",
-            "sentence": 1,
-            "evidence": "Introduction: In the phase 3 LASER301 trial, lazertinib, a third-generation EGFR tyrosine kinase inhibitor, significantly improved clinical outcomes compared with gefitinib in patients with treatment-naïve, EGFR-mutated advanced NSCLC.",
-            "grounded": true
-          },
-          {
-            "id": "resistance",
-            "required": true,
-            "answer": "no",
-            "sentence": 2,
-            "evidence": "This exploratory analysis was conducted to determine the mechanisms of acquired resistance, baseline genomic profiles, and circulating tumor DNA (ctDNA) clearance in patients who received lazertinib monotherapy in LASER301.",
-            "grounded": true
-          },
-          {
-            "id": "primary_data",
-            "required": false,
-            "answer": "yes",
-            "sentence": 3,
-            "evidence": "Methods: In patients with EGFR-mutated (exon 19 deletion or L858R) locally advanced or metastatic NSCLC in LASER301, next-generation sequencing was performed on samples collected at baseline and at disease progression to detect plasma EGFR mutations for establishing baseline genomic profiles and to elucidate acquired resistance mechanisms.",
-            "grounded": true
-          }
-        ],
-        "model": "groq/qwen/qwen3.8-27b"
-      },
-      "route": {
-        "outcome": "excluded",
-        "reasons": [
-          "Does not meet: drug, resistance."
-        ],
-        "problems": 0
-      }
     }
   ],
   "misses": {
     "capture_recapture": {
-      "primary": 7,
-      "secondary": 3,
-      "both": 2,
-      "found": 8,
+      "primary": 6,
+      "secondary": 2,
+      "both": 1,
+      "found": 7,
       "only_secondary": [
         "43122182"
       ],
@@ -2703,23 +2450,23 @@
         "43139028",
         "43141214"
       ],
-      "estimate": 9.7,
-      "low": 8,
-      "high": 14,
+      "estimate": 9.5,
+      "low": 7,
+      "high": 15,
       "missed": 2,
       "note": "Assumes the two searches find papers independently. They are built from different terms for that reason, but some dependence remains, which makes the estimate a lower bound."
     },
     "audit_sample": [
-      "43116126",
       "43126165",
       "43139048",
       "43140889",
-      "43141239"
+      "43141239",
+      "43149493"
     ]
   },
   "audit": {
-    "started": "2026-12-07T17:05:42+00:00",
-    "finished": "2026-12-07T17:05:50+00:00",
+    "started": "2026-12-08T16:47:28+00:00",
+    "finished": "2026-12-08T16:47:30+00:00",
     "litwatch_version": "0.1.0",
     "python": "3.12.16",
     "writer_model": "groq/qwen/qwen3.8-27b",
