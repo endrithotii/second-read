@@ -1,5 +1,5 @@
 {
-  "run_id": "egfr-osimertinib-resistance-2026-12-09-190015",
+  "run_id": "egfr-osimertinib-resistance-2026-12-10-205612",
   "topic": {
     "id": "egfr-osimertinib-resistance",
     "name": "EGFR-mutant lung cancer: resistance to osimertinib",
@@ -93,13 +93,14 @@
     }
   },
   "window": {
-    "start": "2026-12-03",
-    "end": "2026-12-09"
+    "start": "2026-12-04",
+    "end": "2026-12-10"
   },
   "searches": {
     "main": {
       "query": "(EGFR[tiab] OR \"ErbB Receptors\"[mh]) AND (osimertinib[tiab] OR AZD9291[tiab] OR Tagrisso[tiab]) AND resistan*[tiab]",
       "pmids": [
+        "43159992",
         "43157105",
         "43155455",
         "43146868",
@@ -111,6 +112,7 @@
     "second": {
       "query": "(\"Drug Resistance, Neoplasm\"[mh] OR \"acquired resistance\"[tiab] OR \"disease progression\"[tiab] OR progressed[tiab]) AND (\"third-generation\"[tiab] OR \"third generation\"[tiab] OR T790M[tiab] OR C797S[tiab] OR \"EGFR-TKI\"[tiab] OR \"EGFR TKI\"[tiab]) AND (NSCLC[tiab] OR \"lung cancer\"[tiab] OR \"lung adenocarcinoma\"[tiab])",
       "pmids": [
+        "43163036",
         "43155455",
         "43149493",
         "43146868",
@@ -121,6 +123,257 @@
     }
   },
   "entries": [
+    {
+      "paper": {
+        "pmid": "43159992",
+        "title": "PAR1 inhibition sensitizes EGFR/TP53 co-mutant NSCLC to osimertinib through suppressing PI3K-AKT pathway.",
+        "abstract": "Background: TP53 co-mutation is the most frequent concurrent alteration in EGFR-mutant NSCLC and is associated with poorer clinical outcomes with osimertinib treatment. However, actionable targets for combination strategies aimed at improving osimertinib sensitivity in EGFR/TP53 co-mutant tumors have not been fully characterized. Methods: Public and institutional cohorts were analyzed to define the co-mutation landscape of EGFR-mutant lung adenocarcinoma. Candidate genes were identified by integrating a TP53 R248Q-associated transcriptional signature with an osimertinib-resistant transcriptome. Functional studies were performed in EGFR/TP53 co-mutant cell models, and PAR1 expression was examined in clinical tumor samples. The effect of PAR1 inhibition on osimertinib response was assessed by genetic silencing and vorapaxar treatment. Results: TP53 was the most common co-mutation in EGFR-mutant lung adenocarcinoma. Integrated transcriptomic analysis identified PAR1, encoded by F2R, as a TP53 gain-of-function-associated candidate for further investigation. In EGFR/TP53 co-mutant cells, TP53 knockdown reduced PAR1 expression, whereas ectopic expression of the hotspot TP53 mutants R248Q and R273H increased F2R/PAR1 expression and modestly enhanced F2R promoter activity; in contrast, wild-type p53 had little effect on PAR1 expression. This association was further supported in clinical samples, where PAR1 expression was higher in EGFR/TP53 co-mutant tumors than in EGFR-mutant/TP53-wild-type tumors. And both genetic and pharmacologic inhibition of PAR1 enhanced sensitivity to Osimertinib. Moreover, PAR1 inhibition further reduced AKT and mTOR phosphorylation in combination with osimertinib. Conclusions: PAR1 is upregulated in EGFR/TP53 co-mutant NSCLC. PAR1 inhibition enhanced sensitivity to osimertinib in EGFR/TP53 co-mutant models, supporting PAR1 as a potential therapeutic target in this molecular subtype.",
+        "sentences": [
+          "Background: TP53 co-mutation is the most frequent concurrent alteration in EGFR-mutant NSCLC and is associated with poorer clinical outcomes with osimertinib treatment.",
+          "However, actionable targets for combination strategies aimed at improving osimertinib sensitivity in EGFR/TP53 co-mutant tumors have not been fully characterized.",
+          "Methods: Public and institutional cohorts were analyzed to define the co-mutation landscape of EGFR-mutant lung adenocarcinoma.",
+          "Candidate genes were identified by integrating a TP53 R248Q-associated transcriptional signature with an osimertinib-resistant transcriptome.",
+          "Functional studies were performed in EGFR/TP53 co-mutant cell models, and PAR1 expression was examined in clinical tumor samples.",
+          "The effect of PAR1 inhibition on osimertinib response was assessed by genetic silencing and vorapaxar treatment.",
+          "Results: TP53 was the most common co-mutation in EGFR-mutant lung adenocarcinoma.",
+          "Integrated transcriptomic analysis identified PAR1, encoded by F2R, as a TP53 gain-of-function-associated candidate for further investigation.",
+          "In EGFR/TP53 co-mutant cells, TP53 knockdown reduced PAR1 expression, whereas ectopic expression of the hotspot TP53 mutants R248Q and R273H increased F2R/PAR1 expression and modestly enhanced F2R promoter activity; in contrast, wild-type p53 had little effect on PAR1 expression.",
+          "This association was further supported in clinical samples, where PAR1 expression was higher in EGFR/TP53 co-mutant tumors than in EGFR-mutant/TP53-wild-type tumors.",
+          "And both genetic and pharmacologic inhibition of PAR1 enhanced sensitivity to Osimertinib.",
+          "Moreover, PAR1 inhibition further reduced AKT and mTOR phosphorylation in combination with osimertinib.",
+          "Conclusions: PAR1 is upregulated in EGFR/TP53 co-mutant NSCLC.",
+          "PAR1 inhibition enhanced sensitivity to osimertinib in EGFR/TP53 co-mutant models, supporting PAR1 as a potential therapeutic target in this molecular subtype."
+        ],
+        "journal": "Lung Cancer",
+        "year": "2026",
+        "authors": [
+          "Zhou H",
+          "Fan S",
+          "Yu Q",
+          "Kang Y",
+          "Quan Z",
+          "Ouyang M",
+          "Zheng H"
+        ],
+        "doi": "10.1016/j.lungcan.2026.109725",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "abstract_sha256": "f83205377d7badb909658efbb234b75210331e218f322b977d1fbca3605c60b6",
+        "found_by": [
+          "main"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43159992/"
+      },
+      "screening": {
+        "decision": "include",
+        "reason": "Included because unclear on: resistance. Unclear counts as include, so nothing relevant is dropped.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 5,
+            "evidence": "Functional studies were performed in EGFR/TP53 co-mutant cell models, and PAR1 expression was examined in clinical tumor samples.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "yes",
+            "sentence": 6,
+            "evidence": "The effect of PAR1 inhibition on osimertinib response was assessed by genetic silencing and vorapaxar treatment.",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "unclear",
+            "sentence": null,
+            "evidence": null,
+            "grounded": false
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "Methods: Public and institutional cohorts were analyzed to define the co-mutation landscape of EGFR-mutant lung adenocarcinoma.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "extraction": {
+        "fields": {
+          "mechanism": {
+            "value": "PAR1 inhibition sensitizes EGFR/TP53 co-mutant NSCLC to osimertinib through suppressing PI3K-AKT pathway",
+            "sentence": 0,
+            "quote": "PAR1 inhibition sensitizes EGFR/TP53 co-mutant NSCLC to osimertinib through suppressing PI3K-AKT pathway"
+          },
+          "variant": {
+            "value": "EGFR/TP53 co-mutation",
+            "sentence": 1,
+            "quote": "TP53 co-mutation is the most frequent concurrent alteration in EGFR-mutant NSCLC"
+          },
+          "context": {
+            "value": "EGFR-mutant NSCLC",
+            "sentence": 1,
+            "quote": "in EGFR-mutant NSCLC"
+          },
+          "drug": {
+            "value": "osimertinib",
+            "sentence": 1,
+            "quote": "osimertinib treatment"
+          },
+          "setting": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "study_type": {
+            "value": "Functional studies were performed in EGFR/TP53 co-mutant cell models, and PAR1 expression was examined in clinical tumor samples",
+            "sentence": 5,
+            "quote": "Functional studies were performed in EGFR/TP53 co-mutant cell models, and PAR1 expression was examined in clinical tumor samples"
+          },
+          "n_patients": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "finding_type": {
+            "value": "resistance mechanism",
+            "sentence": 14,
+            "quote": "PAR1 inhibition enhanced sensitivity to osimertinib in EGFR/TP53 co-mutant models, supporting PAR1 as a potential therapeutic target in this molecular subtype."
+          },
+          "key_finding": {
+            "value": "PAR1 inhibition enhanced sensitivity to osimertinib in EGFR/TP53 co-mutant models, supporting PAR1 as a potential therapeutic target in this molecular subtype.",
+            "sentence": 14,
+            "quote": "PAR1 inhibition enhanced sensitivity to osimertinib in EGFR/TP53 co-mutant models, supporting PAR1 as a potential therapeutic target in this molecular subtype."
+          }
+        },
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "summary": {
+        "text": "In EGFR/TP53 co-mutant NSCLC, PAR1 inhibition suppresses the PI3K-AKT pathway to sensitize cells to osimertinib. This finding identifies PAR1 as a potential therapeutic target to overcome resistance in this specific molecular subtype.",
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "code_checks": {
+        "fields": {
+          "mechanism": {
+            "passed": true,
+            "problems": []
+          },
+          "variant": {
+            "passed": true,
+            "problems": []
+          },
+          "context": {
+            "passed": true,
+            "problems": []
+          },
+          "drug": {
+            "passed": true,
+            "problems": []
+          },
+          "study_type": {
+            "passed": true,
+            "problems": []
+          },
+          "finding_type": {
+            "passed": true,
+            "problems": []
+          },
+          "key_finding": {
+            "passed": true,
+            "problems": []
+          }
+        },
+        "summary": {
+          "passed": true,
+          "problems": []
+        }
+      },
+      "model_check": {
+        "claims": [
+          {
+            "kind": "field",
+            "id": "mechanism",
+            "text": "mechanism: PAR1 inhibition sensitizes EGFR/TP53 co-mutant NSCLC to osimertinib through suppressing PI3K-AKT pathway",
+            "verdict": "supported",
+            "evidence": "Moreover, PAR1 inhibition further reduced AKT and mTOR phosphorylation in combination with osimertinib."
+          },
+          {
+            "kind": "field",
+            "id": "variant",
+            "text": "variant: EGFR/TP53 co-mutation",
+            "verdict": "supported",
+            "evidence": "Background: TP53 co-mutation is the most frequent concurrent alteration in EGFR-mutant NSCLC and is associated with poorer clinical outcomes with osimertinib treatment."
+          },
+          {
+            "kind": "field",
+            "id": "context",
+            "text": "context: EGFR-mutant NSCLC",
+            "verdict": "supported",
+            "evidence": "Background: TP53 co-mutation is the most frequent concurrent alteration in EGFR-mutant NSCLC and is associated with poorer clinical outcomes with osimertinib treatment."
+          },
+          {
+            "kind": "field",
+            "id": "drug",
+            "text": "drug: osimertinib",
+            "verdict": "supported",
+            "evidence": "Background: TP53 co-mutation is the most frequent concurrent alteration in EGFR-mutant NSCLC and is associated with poorer clinical outcomes with osimertinib treatment."
+          },
+          {
+            "kind": "field",
+            "id": "study_type",
+            "text": "study_type: Functional studies were performed in EGFR/TP53 co-mutant cell models, and PAR1 expression was examined in clinical tumor samples (classification)",
+            "verdict": "supported",
+            "evidence": "Functional studies were performed in EGFR/TP53 co-mutant cell models, and PAR1 expression was examined in clinical tumor samples."
+          },
+          {
+            "kind": "field",
+            "id": "finding_type",
+            "text": "finding_type: resistance mechanism (classification)",
+            "verdict": "contradicted",
+            "evidence": "And both genetic and pharmacologic inhibition of PAR1 enhanced sensitivity to Osimertinib."
+          },
+          {
+            "kind": "field",
+            "id": "key_finding",
+            "text": "key_finding: PAR1 inhibition enhanced sensitivity to osimertinib in EGFR/TP53 co-mutant models, supporting PAR1 as a potential therapeutic target in this molecular subtype.",
+            "verdict": "supported",
+            "evidence": "PAR1 inhibition enhanced sensitivity to osimertinib in EGFR/TP53 co-mutant models, supporting PAR1 as a potential therapeutic target in this molecular subtype."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 1",
+            "text": "In EGFR/TP53 co-mutant NSCLC, PAR1 inhibition suppresses the PI3K-AKT pathway to sensitize cells to osimertinib.",
+            "verdict": "supported",
+            "evidence": "Moreover, PAR1 inhibition further reduced AKT and mTOR phosphorylation in combination with osimertinib."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 2",
+            "text": "This finding identifies PAR1 as a potential therapeutic target to overcome resistance in this specific molecular subtype.",
+            "verdict": "supported",
+            "evidence": "PAR1 inhibition enhanced sensitivity to osimertinib in EGFR/TP53 co-mutant models, supporting PAR1 as a potential therapeutic target in this molecular subtype."
+          }
+        ],
+        "omitted": [],
+        "model": "groq/openai/gpt-oss-120b"
+      },
+      "check_stamp": "groq/openai/gpt-oss-120b:dc5c5257c358",
+      "route": {
+        "outcome": "review",
+        "reasons": [
+          "Screening could not tell from the abstract whether it meets “Resistance”.",
+          "Finding type: the second model says the abstract states something different."
+        ],
+        "problems": 1,
+        "notes": []
+      }
+    },
     {
       "paper": {
         "pmid": "43157105",
@@ -1696,6 +1949,94 @@
     },
     {
       "paper": {
+        "pmid": "43163036",
+        "title": "Competing risk analysis of intracranial progression in EGFR-mutant NSCLC with baseline brain metastases treated with first-line EGFR-TKI monotherapy: A real-world study.",
+        "abstract": "Background: Third-generation epidermal growth factor receptor (EGFR)-tyrosine kinase inhibitors (TKIs) are the standard first-line therapy for EGFR-mutated non-small cell lung cancer (NSCLC) patients with brain metastases. However, real-world evidence in heterogeneous populations remains limited, and the assessment of intracranial efficacy is complicated by the competing risk of death. Objectives: To evaluate the systemic and intracranial efficacy of first-line EGFR-TKI monotherapy using a competing risk framework. Design: A single-center, retrospective cohort study. Methods: We enrolled 126 EGFR-mutant NSCLC patients with baseline brain metastases receiving first-line EGFR-TKI monotherapy (third-generation, n = 76; non-third-generation, n = 50). Progression-free survival (PFS) and overall survival (OS) were analyzed using Cox regression and inverse probability of treatment weighting (IPTW). Intracranial progression was assessed using the Fine-Gray model with death as a competing event. Results: Third-generation EGFR-TKIs independently improved PFS (HR = 0.60, P = 0.031) and OS (HR = 0.42, P = 0.005), confirmed by IPTW. The 36-month cumulative incidence of intracranial progression was higher with third-generation TKIs (53.4% vs. 29.1%, P = 0.026), attributable to reduced competing mortality (P < 0.001) rather than inferior intracranial control. Multivariable Fine-Gray analysis confirmed that treatment generation was not independently associated with intracranial progression, however cerebellar/brainstem/deep nuclei involvement was an independent risk factor (sHR = 1.88, P = 0.035). Elevated baseline lactate dehydrogenase (LDH) predicted intracranial involvement at first progression (OR = 3.04, P = 0.045), and greater intracranial tumor burden was associated with in-situ failure. Conclusion: In a real-world population, third-generation EGFR-TKI monotherapy significantly improved PFS and OS. The higher cumulative incidence of intracranial progression observed with third-generation agents reflects prolonged survival enabling more intracranial events to emerge, rather than inferior intracranial disease control. Long-term intracranial surveillance remains essential for patients achieving durable systemic disease control.",
+        "sentences": [
+          "Background: Third-generation epidermal growth factor receptor (EGFR)-tyrosine kinase inhibitors (TKIs) are the standard first-line therapy for EGFR-mutated non-small cell lung cancer (NSCLC) patients with brain metastases.",
+          "However, real-world evidence in heterogeneous populations remains limited, and the assessment of intracranial efficacy is complicated by the competing risk of death.",
+          "Objectives: To evaluate the systemic and intracranial efficacy of first-line EGFR-TKI monotherapy using a competing risk framework.",
+          "Design: A single-center, retrospective cohort study.",
+          "Methods: We enrolled 126 EGFR-mutant NSCLC patients with baseline brain metastases receiving first-line EGFR-TKI monotherapy (third-generation, n = 76; non-third-generation, n = 50).",
+          "Progression-free survival (PFS) and overall survival (OS) were analyzed using Cox regression and inverse probability of treatment weighting (IPTW).",
+          "Intracranial progression was assessed using the Fine-Gray model with death as a competing event.",
+          "Results: Third-generation EGFR-TKIs independently improved PFS (HR = 0.60, P = 0.031) and OS (HR = 0.42, P = 0.005), confirmed by IPTW.",
+          "The 36-month cumulative incidence of intracranial progression was higher with third-generation TKIs (53.4% vs. 29.1%, P = 0.026), attributable to reduced competing mortality (P < 0.001) rather than inferior intracranial control.",
+          "Multivariable Fine-Gray analysis confirmed that treatment generation was not independently associated with intracranial progression, however cerebellar/brainstem/deep nuclei involvement was an independent risk factor (sHR = 1.88, P = 0.035).",
+          "Elevated baseline lactate dehydrogenase (LDH) predicted intracranial involvement at first progression (OR = 3.04, P = 0.045), and greater intracranial tumor burden was associated with in-situ failure.",
+          "Conclusion: In a real-world population, third-generation EGFR-TKI monotherapy significantly improved PFS and OS.",
+          "The higher cumulative incidence of intracranial progression observed with third-generation agents reflects prolonged survival enabling more intracranial events to emerge, rather than inferior intracranial disease control.",
+          "Long-term intracranial surveillance remains essential for patients achieving durable systemic disease control."
+        ],
+        "journal": "Ther Adv Med Oncol",
+        "year": "2026",
+        "authors": [
+          "Wang H",
+          "Bai L",
+          "Wang J",
+          "Qiu Y",
+          "Huang D",
+          "Tang KJ"
+        ],
+        "doi": "10.1177/17588359261511579",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "abstract_sha256": "d47d71c6c960c920ea0c38b7c3f1d7e51378b9416d44c3f607bf571f28064ef6",
+        "found_by": [
+          "second"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43163036/"
+      },
+      "screening": {
+        "decision": "exclude",
+        "reason": "Does not meet: drug, resistance.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 5,
+            "evidence": "Methods: We enrolled 126 EGFR-mutant NSCLC patients with baseline brain metastases receiving first-line EGFR-TKI monotherapy (third-generation, n = 76; non-third-generation, n = 50).",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "no",
+            "sentence": 5,
+            "evidence": "Methods: We enrolled 126 EGFR-mutant NSCLC patients with baseline brain metastases receiving first-line EGFR-TKI monotherapy (third-generation, n = 76; non-third-generation, n = 50).",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "no",
+            "sentence": 9,
+            "evidence": "The 36-month cumulative incidence of intracranial progression was higher with third-generation TKIs (53.4% vs. 29.1%, P = 0.026), attributable to reduced competing mortality (P < 0.001) rather than inferior intracranial control.",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 4,
+            "evidence": "Design: A single-center, retrospective cohort study.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "route": {
+        "outcome": "excluded",
+        "reasons": [
+          "Does not meet: drug, resistance."
+        ],
+        "problems": 0
+      }
+    },
+    {
+      "paper": {
         "pmid": "43149493",
         "title": "High-dose furmonertinib and intraventricular pemetrexed for leptomeningeal metastases from EGFR-mutant NSCLC after third-generation EGFR-TKI failure: a phase II trial.",
         "abstract": "Background: Leptomeningeal metastasis (LM) after third-generation epidermal growth factor receptor (EGFR) tyrosine kinase inhibitor (TKI) resistance in EGFR-mutant non-small-cell lung cancer (NSCLC) has a poor prognosis and no standard therapy. This study evaluated high-dose furmonertinib plus intraventricular pemetrexed in this setting. Patients and methods: In this single-arm phase II study, 40 patients with EGFR-mutant NSCLC and LM that progressed on third-generation EGFR-TKIs were enrolled. Treatment comprised furmonertinib 160 mg once daily plus intraventricular pemetrexed via an Ommaya reservoir. Primary endpoints were intracranial progression-free survival (iPFS) and intracranial objective response rate. Secondary endpoints included overall survival (OS) and intracranial disease control rate. Circulating tumor DNA (ctDNA) in cerebrospinal fluid (CSF) and plasma was analyzed longitudinally. Results: The combination therapy demonstrated promising efficacy. The median iPFS was 9.56 months [95% confidence interval (CI) 7.25-11.88], and the median OS was 15.41 months (95% CI 12.72-18.10). The intracranial objective response rate was 42.5%, and the intracranial disease control rate was 87.5%. The safety profile was manageable; myelosuppression (37.5%) and nausea (22.5%) were the most common adverse events. CSF ctDNA exhibited superior sensitivity compared with plasma (somatic mutation detection rates: 100% versus 37.8%). In this exploratory analysis, a baseline CSF maximum variant allele frequency >0.5 was associated with significantly shorter iPFS [6.2 versus 12.1 months; hazard ratio (HR) = 2.48, P = 0.024] and OS (10.5 versus 19.8 months; HR = 3.12, P = 0.0039). Conclusions: High-dose furmonertinib plus intraventricular pemetrexed showed promising activity in patients with EGFR-mutant NSCLC and LM after third-generation TKI failure. CSF ctDNA analysis offers a highly sensitive prognostic tool, supporting its clinical utility in disease monitoring.",
@@ -2098,20 +2439,21 @@
   ],
   "misses": {
     "capture_recapture": {
-      "primary": 6,
+      "primary": 7,
       "secondary": 2,
       "both": 2,
-      "found": 6,
+      "found": 7,
       "only_secondary": [],
       "only_primary": [
         "43139027",
         "43139028",
         "43141214",
-        "43157105"
+        "43157105",
+        "43159992"
       ],
-      "estimate": 6.0,
-      "low": 6,
-      "high": 6,
+      "estimate": 7.0,
+      "low": 7,
+      "high": 7,
       "missed": 0,
       "note": "Assumes the two searches find papers independently. They are built from different terms for that reason, but some dependence remains, which makes the estimate a lower bound."
     },
@@ -2119,12 +2461,13 @@
       "43139048",
       "43140889",
       "43141239",
-      "43149493"
+      "43149493",
+      "43163036"
     ]
   },
   "audit": {
-    "started": "2026-12-09T19:00:15+00:00",
-    "finished": "2026-12-09T19:01:18+00:00",
+    "started": "2026-12-10T20:56:12+00:00",
+    "finished": "2026-12-10T20:56:20+00:00",
     "litwatch_version": "0.1.0",
     "python": "3.12.16",
     "writer_model": "groq/qwen/qwen3.8-27b",
