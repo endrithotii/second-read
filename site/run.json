@@ -1,5 +1,5 @@
 {
-  "run_id": "egfr-osimertinib-resistance-2026-12-11-220031",
+  "run_id": "egfr-osimertinib-resistance-2026-12-12-204751",
   "topic": {
     "id": "egfr-osimertinib-resistance",
     "name": "EGFR-mutant lung cancer: resistance to osimertinib",
@@ -93,13 +93,15 @@
     }
   },
   "window": {
-    "start": "2026-12-05",
-    "end": "2026-12-11"
+    "start": "2026-12-06",
+    "end": "2026-12-12"
   },
   "searches": {
     "main": {
       "query": "(EGFR[tiab] OR \"ErbB Receptors\"[mh]) AND (osimertinib[tiab] OR AZD9291[tiab] OR Tagrisso[tiab]) AND resistan*[tiab]",
       "pmids": [
+        "43173436",
+        "43172360",
         "43168808",
         "43166144",
         "43159992",
@@ -112,6 +114,7 @@
     "second": {
       "query": "(\"Drug Resistance, Neoplasm\"[mh] OR \"acquired resistance\"[tiab] OR \"disease progression\"[tiab] OR progressed[tiab]) AND (\"third-generation\"[tiab] OR \"third generation\"[tiab] OR T790M[tiab] OR C797S[tiab] OR \"EGFR-TKI\"[tiab] OR \"EGFR TKI\"[tiab]) AND (NSCLC[tiab] OR \"lung cancer\"[tiab] OR \"lung adenocarcinoma\"[tiab])",
       "pmids": [
+        "43172360",
         "43169315",
         "43166776",
         "43166144",
@@ -125,6 +128,505 @@
     }
   },
   "entries": [
+    {
+      "paper": {
+        "pmid": "43173436",
+        "title": "T-DXd plus osimertinib for HER2-overexpressing NSCLC after osimertinib resistance: a multicenter real-world study.",
+        "abstract": "Background: HER2 overexpression is a key resistance mechanism to osimertinib in EGFR-mutant non-small cell lung cancer (NSCLC). However, real-world evidence remains limited. Methods: This first real-world study included 3,589 EGFR-mutant NSCLC patients from six PLAGH medical centers, and 50 patients with HER2 overexpression (immunohistochemistry (IHC) 2+/3+) met the inclusion criteria. HER2 overexpression was either present at diagnosis (n = 33, Cohort P) or acquired under osimertinib therapy (n = 17, Cohort A). Clinicopathological data, objective response rate (ORR), progression-free survival (PFS), and adverse events were analyzed. Results: The most common EGFR mutation was exon 21 L858R (n = 29), and TP53 (n = 24) was the most common co-mutation. In Cohort P, 3 patients received trastuzumab deruxtecan (T-DXd) plus osimertinib achieved PFS exceeding 14.0 months (individual PFS: 14.0, 15.8, and 29.0 months), with the ORR of 66.7%. The mPFS in Cohort P patients who did not receive T-DXd plus osimertinib (n = 30) was 6.7 months (95% CI, 3.7-9.7). In Cohort A, 7 patients received T-DXd plus osimertinib, with an ORR of 14.3% and an mPFS of 13.2 months (95% CI, 7.0-19.4), compared with 3.8 months (95% CI, 2.9-4.7) in those not receiving T-DXd plus osimertinib (n = 10). Treatment-related adverse events occurred in 100.0% of patients receiving T-DXd plus osimertinib (mostly grade 1-2), with hematologic AEs as the most common type. Conclusion: In summary, T-DXd plus EGFR-TKI may offer clinical benefit for patients with HER2 overexpression after osimertinib resistance. However, the potential role of this combination must be tested in prospective trials. Clinical trial number: Not Applicable.",
+        "sentences": [
+          "Background: HER2 overexpression is a key resistance mechanism to osimertinib in EGFR-mutant non-small cell lung cancer (NSCLC).",
+          "However, real-world evidence remains limited.",
+          "Methods: This first real-world study included 3,589 EGFR-mutant NSCLC patients from six PLAGH medical centers, and 50 patients with HER2 overexpression (immunohistochemistry (IHC) 2+/3+) met the inclusion criteria.",
+          "HER2 overexpression was either present at diagnosis (n = 33, Cohort P) or acquired under osimertinib therapy (n = 17, Cohort A).",
+          "Clinicopathological data, objective response rate (ORR), progression-free survival (PFS), and adverse events were analyzed.",
+          "Results: The most common EGFR mutation was exon 21 L858R (n = 29), and TP53 (n = 24) was the most common co-mutation.",
+          "In Cohort P, 3 patients received trastuzumab deruxtecan (T-DXd) plus osimertinib achieved PFS exceeding 14.0 months (individual PFS: 14.0, 15.8, and 29.0 months), with the ORR of 66.7%.",
+          "The mPFS in Cohort P patients who did not receive T-DXd plus osimertinib (n = 30) was 6.7 months (95% CI, 3.7-9.7).",
+          "In Cohort A, 7 patients received T-DXd plus osimertinib, with an ORR of 14.3% and an mPFS of 13.2 months (95% CI, 7.0-19.4), compared with 3.8 months (95% CI, 2.9-4.7) in those not receiving T-DXd plus osimertinib (n = 10).",
+          "Treatment-related adverse events occurred in 100.0% of patients receiving T-DXd plus osimertinib (mostly grade 1-2), with hematologic AEs as the most common type.",
+          "Conclusion: In summary, T-DXd plus EGFR-TKI may offer clinical benefit for patients with HER2 overexpression after osimertinib resistance.",
+          "However, the potential role of this combination must be tested in prospective trials.",
+          "Clinical trial number: Not Applicable."
+        ],
+        "journal": "BMC Pulm Med",
+        "year": "2026",
+        "authors": [
+          "Liu C",
+          "Li T",
+          "Liu X",
+          "Ji CC",
+          "Li F",
+          "Liu M",
+          "Wang A",
+          "Liu ZF",
+          "Zhang T",
+          "Hu Y"
+        ],
+        "doi": "10.1186/s12890-026-04905-9",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "abstract_sha256": "e62f7c1644654bc3b7e3abf786f5e46279c50058373ea4c8d1cbf0f0fd2b4869",
+        "found_by": [
+          "main"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43173436/"
+      },
+      "screening": {
+        "decision": "include",
+        "reason": "Meets all required criteria.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "Methods: This first real-world study included 3,589 EGFR-mutant NSCLC patients from six PLAGH medical centers, and 50 patients with HER2 overexpression (immunohistochemistry (IHC) 2+/3+) met the inclusion criteria.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "yes",
+            "sentence": 1,
+            "evidence": "Background: HER2 overexpression is a key resistance mechanism to osimertinib in EGFR-mutant non-small cell lung cancer (NSCLC).",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "yes",
+            "sentence": 1,
+            "evidence": "Background: HER2 overexpression is a key resistance mechanism to osimertinib in EGFR-mutant non-small cell lung cancer (NSCLC).",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "Methods: This first real-world study included 3,589 EGFR-mutant NSCLC patients from six PLAGH medical centers, and 50 patients with HER2 overexpression (immunohistochemistry (IHC) 2+/3+) met the inclusion criteria.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "extraction": {
+        "fields": {
+          "mechanism": {
+            "value": "HER2 overexpression",
+            "sentence": 1,
+            "quote": "HER2 overexpression is a key resistance mechanism to osimertinib"
+          },
+          "variant": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "context": {
+            "value": "in EGFR-mutant non-small cell lung cancer (NSCLC)",
+            "sentence": 1,
+            "quote": "in EGFR-mutant non-small cell lung cancer (NSCLC)"
+          },
+          "drug": {
+            "value": "trastuzumab deruxtecan (T-DXd) plus osimertinib",
+            "sentence": 7,
+            "quote": "trastuzumab deruxtecan (T-DXd) plus osimertinib"
+          },
+          "setting": {
+            "value": "after osimertinib resistance",
+            "sentence": 0,
+            "quote": "after osimertinib resistance"
+          },
+          "study_type": {
+            "value": "multicenter real-world study",
+            "sentence": 0,
+            "quote": "multicenter real-world study"
+          },
+          "n_patients": {
+            "value": "50",
+            "sentence": 3,
+            "quote": "50 patients with HER2 overexpression"
+          },
+          "finding_type": {
+            "value": "treatment after resistance",
+            "sentence": 11,
+            "quote": "T-DXd plus EGFR-TKI may offer clinical benefit for patients with HER2 overexpression after osimertinib resistance."
+          },
+          "key_finding": {
+            "value": "T-DXd plus EGFR-TKI may offer clinical benefit for patients with HER2 overexpression after osimertinib resistance.",
+            "sentence": 11,
+            "quote": "T-DXd plus EGFR-TKI may offer clinical benefit for patients with HER2 overexpression after osimertinib resistance."
+          }
+        },
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "summary": {
+        "text": "A multicenter real-world study of 50 patients with EGFR-mutant non-small cell lung cancer found that trastuzumab deruxtecan plus osimertinib may offer clinical benefit for those with HER2 overexpression after osimertinib resistance.",
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "code_checks": {
+        "fields": {
+          "mechanism": {
+            "passed": true,
+            "problems": []
+          },
+          "context": {
+            "passed": true,
+            "problems": []
+          },
+          "drug": {
+            "passed": true,
+            "problems": []
+          },
+          "setting": {
+            "passed": true,
+            "problems": []
+          },
+          "study_type": {
+            "passed": true,
+            "problems": []
+          },
+          "n_patients": {
+            "passed": true,
+            "problems": []
+          },
+          "finding_type": {
+            "passed": true,
+            "problems": []
+          },
+          "key_finding": {
+            "passed": true,
+            "problems": []
+          }
+        },
+        "summary": {
+          "passed": true,
+          "problems": []
+        }
+      },
+      "model_check": {
+        "claims": [
+          {
+            "kind": "field",
+            "id": "mechanism",
+            "text": "mechanism: HER2 overexpression",
+            "verdict": "supported",
+            "evidence": "Background: HER2 overexpression is a key resistance mechanism to osimertinib in EGFR-mutant non-small cell lung cancer (NSCLC)."
+          },
+          {
+            "kind": "field",
+            "id": "context",
+            "text": "context: in EGFR-mutant non-small cell lung cancer (NSCLC)",
+            "verdict": "supported",
+            "evidence": "Background: HER2 overexpression is a key resistance mechanism to osimertinib in EGFR-mutant non-small cell lung cancer (NSCLC)."
+          },
+          {
+            "kind": "field",
+            "id": "drug",
+            "text": "drug: trastuzumab deruxtecan (T-DXd) plus osimertinib",
+            "verdict": "supported",
+            "evidence": "In Cohort P, 3 patients received trastuzumab deruxtecan (T-DXd) plus osimertinib achieved PFS exceeding 14.0 months (individual PFS: 14.0, 15.8, and 29.0 months), with the ORR of 66.7%."
+          },
+          {
+            "kind": "field",
+            "id": "setting",
+            "text": "setting: after osimertinib resistance",
+            "verdict": "supported",
+            "evidence": "Conclusion: In summary, T-DXd plus EGFR-TKI may offer clinical benefit for patients with HER2 overexpression after osimertinib resistance."
+          },
+          {
+            "kind": "field",
+            "id": "study_type",
+            "text": "study_type: multicenter real-world study (classification)",
+            "verdict": "supported",
+            "evidence": "Methods: This first real-world study included 3,589 EGFR-mutant NSCLC patients from six PLAGH medical centers, and 50 patients with HER2 overexpression (immunohistochemistry (IHC) 2+/3+) met the inclusion criteria."
+          },
+          {
+            "kind": "field",
+            "id": "n_patients",
+            "text": "n_patients: 50",
+            "verdict": "supported",
+            "evidence": "Methods: This first real-world study included 3,589 EGFR-mutant NSCLC patients from six PLAGH medical centers, and 50 patients with HER2 overexpression (immunohistochemistry (IHC) 2+/3+) met the inclusion criteria."
+          },
+          {
+            "kind": "field",
+            "id": "finding_type",
+            "text": "finding_type: treatment after resistance (classification)",
+            "verdict": "supported",
+            "evidence": "Conclusion: In summary, T-DXd plus EGFR-TKI may offer clinical benefit for patients with HER2 overexpression after osimertinib resistance."
+          },
+          {
+            "kind": "field",
+            "id": "key_finding",
+            "text": "key_finding: T-DXd plus EGFR-TKI may offer clinical benefit for patients with HER2 overexpression after osimertinib resistance.",
+            "verdict": "supported",
+            "evidence": "Conclusion: In summary, T-DXd plus EGFR-TKI may offer clinical benefit for patients with HER2 overexpression after osimertinib resistance."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 1",
+            "text": "A multicenter real-world study of 50 patients with EGFR-mutant non-small cell lung cancer found that trastuzumab deruxtecan plus osimertinib may offer clinical benefit for those with HER2 overexpression after osimertinib resistance.",
+            "verdict": "supported",
+            "evidence": "Conclusion: In summary, T-DXd plus EGFR-TKI may offer clinical benefit for patients with HER2 overexpression after osimertinib resistance."
+          }
+        ],
+        "omitted": [],
+        "model": "groq/openai/gpt-oss-120b"
+      },
+      "check_stamp": "groq/openai/gpt-oss-120b:dc5c5257c358",
+      "route": {
+        "outcome": "review",
+        "reasons": [
+          "Sent to a reviewer by policy: finding type is “treatment after resistance”."
+        ],
+        "problems": 0,
+        "notes": []
+      }
+    },
+    {
+      "paper": {
+        "pmid": "43172360",
+        "title": "SRPK1 promotes EMT-associated osimertinib resistance through kinase-independent stabilization of β-catenin in NSCLC.",
+        "abstract": "Acquired resistance to osimertinib remains a major obstacle in the treatment of epidermal growth factor receptor (EGFR)-mutant non-small cell lung cancer (NSCLC). Although multiple resistance mechanisms have been reported, the molecular basis of resistance is unclear. Here, we identified serine/arginine-rich protein-specific kinase 1 (SRPK1) as a candidate regulator of acquired osimertinib resistance through RNA sequencing and analysis of public datasets. Elevated SRPK1 expression was associated with persistent EGFR signaling, enhanced migration and invasion, and epithelial-mesenchymal transition (EMT)-associated phenotypes. Functionally, SRPK1 overexpression promoted osimertinib resistance, whereas SRPK1 depletion restored drug sensitivity in resistant cells. We also found that resistant cells exhibited sustained activation of Wnt/β-catenin signaling accompanied by impaired ubiquitin-proteasome degradation of β-catenin. SRPK1 prolonged the stability of β-catenin and suppressed its polyubiquitination. Further investigation demonstrated that SRPK1 interacted with the E3 ubiquitin ligase TRIM21 and interfered with the interaction between TRIM21 and β-catenin, thereby reducing TRIM21-mediated ubiquitination and degradation of β-catenin. Importantly, this regulatory process was independent of SRPK1 kinase activity, as SRPK1 failed to phosphorylate either β-catenin or TRIM21 in vitro. These findings extend the context-dependent regulation of β-catenin by TRIM21 to osimertinib-resistant in NSCLC, highlighting SRPK1 as a potential therapeutic target in EGFR-mutant disease.",
+        "sentences": [
+          "Acquired resistance to osimertinib remains a major obstacle in the treatment of epidermal growth factor receptor (EGFR)-mutant non-small cell lung cancer (NSCLC).",
+          "Although multiple resistance mechanisms have been reported, the molecular basis of resistance is unclear.",
+          "Here, we identified serine/arginine-rich protein-specific kinase 1 (SRPK1) as a candidate regulator of acquired osimertinib resistance through RNA sequencing and analysis of public datasets.",
+          "Elevated SRPK1 expression was associated with persistent EGFR signaling, enhanced migration and invasion, and epithelial-mesenchymal transition (EMT)-associated phenotypes.",
+          "Functionally, SRPK1 overexpression promoted osimertinib resistance, whereas SRPK1 depletion restored drug sensitivity in resistant cells.",
+          "We also found that resistant cells exhibited sustained activation of Wnt/β-catenin signaling accompanied by impaired ubiquitin-proteasome degradation of β-catenin.",
+          "SRPK1 prolonged the stability of β-catenin and suppressed its polyubiquitination.",
+          "Further investigation demonstrated that SRPK1 interacted with the E3 ubiquitin ligase TRIM21 and interfered with the interaction between TRIM21 and β-catenin, thereby reducing TRIM21-mediated ubiquitination and degradation of β-catenin.",
+          "Importantly, this regulatory process was independent of SRPK1 kinase activity, as SRPK1 failed to phosphorylate either β-catenin or TRIM21 in vitro.",
+          "These findings extend the context-dependent regulation of β-catenin by TRIM21 to osimertinib-resistant in NSCLC, highlighting SRPK1 as a potential therapeutic target in EGFR-mutant disease."
+        ],
+        "journal": "J Biol Chem",
+        "year": "2026",
+        "authors": [
+          "Huang JQ",
+          "Li JL",
+          "Chen KY",
+          "Gong P",
+          "Gong LY"
+        ],
+        "doi": "10.1016/j.jbc.2026.113838",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "abstract_sha256": "0e7470e4e046b5031f0f346f0c973fdc14fef39126554e6116c0f5574f992598",
+        "found_by": [
+          "main",
+          "second"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43172360/"
+      },
+      "screening": {
+        "decision": "include",
+        "reason": "Meets all required criteria.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 1,
+            "evidence": "Acquired resistance to osimertinib remains a major obstacle in the treatment of epidermal growth factor receptor (EGFR)-mutant non-small cell lung cancer (NSCLC).",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "yes",
+            "sentence": 1,
+            "evidence": "Acquired resistance to osimertinib remains a major obstacle in the treatment of epidermal growth factor receptor (EGFR)-mutant non-small cell lung cancer (NSCLC).",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "yes",
+            "sentence": 5,
+            "evidence": "Functionally, SRPK1 overexpression promoted osimertinib resistance, whereas SRPK1 depletion restored drug sensitivity in resistant cells.",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "Here, we identified serine/arginine-rich protein-specific kinase 1 (SRPK1) as a candidate regulator of acquired osimertinib resistance through RNA sequencing and analysis of public datasets.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "extraction": {
+        "fields": {
+          "mechanism": {
+            "value": "kinase-independent stabilization of β-catenin",
+            "sentence": 0,
+            "quote": "kinase-independent stabilization of β-catenin"
+          },
+          "variant": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "context": {
+            "value": "EGFR-mutant non-small cell lung cancer (NSCLC)",
+            "sentence": 1,
+            "quote": "epidermal growth factor receptor (EGFR)-mutant non-small cell lung cancer (NSCLC)"
+          },
+          "drug": {
+            "value": "osimertinib",
+            "sentence": 1,
+            "quote": "osimertinib"
+          },
+          "setting": {
+            "value": "acquired resistance",
+            "sentence": 1,
+            "quote": "Acquired resistance"
+          },
+          "study_type": {
+            "value": "cell-line study",
+            "sentence": 5,
+            "quote": "SRPK1 overexpression promoted osimertinib resistance, whereas SRPK1 depletion restored drug sensitivity in resistant cells"
+          },
+          "n_patients": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "finding_type": {
+            "value": "resistance mechanism",
+            "sentence": 3,
+            "quote": "we identified serine/arginine-rich protein-specific kinase 1 (SRPK1) as a candidate regulator of acquired osimertinib resistance"
+          },
+          "key_finding": {
+            "value": "SRPK1 promotes EMT-associated osimertinib resistance through kinase-independent stabilization of β-catenin in NSCLC.",
+            "sentence": 0,
+            "quote": "SRPK1 promotes EMT-associated osimertinib resistance through kinase-independent stabilization of β-catenin in NSCLC."
+          }
+        },
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "summary": {
+        "text": "In a cell-line study of EGFR-mutant non-small cell lung cancer, SRPK1 was identified as a mechanism of acquired resistance to osimertinib. This resistance is driven by the kinase-independent stabilization of β-catenin, which promotes an epithelial-to-mesenchymal transition (EMT)-associated phenotype.",
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "code_checks": {
+        "fields": {
+          "mechanism": {
+            "passed": true,
+            "problems": []
+          },
+          "context": {
+            "passed": true,
+            "problems": []
+          },
+          "drug": {
+            "passed": true,
+            "problems": []
+          },
+          "setting": {
+            "passed": true,
+            "problems": []
+          },
+          "study_type": {
+            "passed": true,
+            "problems": []
+          },
+          "finding_type": {
+            "passed": true,
+            "problems": []
+          },
+          "key_finding": {
+            "passed": true,
+            "problems": []
+          }
+        },
+        "summary": {
+          "passed": true,
+          "problems": []
+        }
+      },
+      "model_check": {
+        "claims": [
+          {
+            "kind": "field",
+            "id": "mechanism",
+            "text": "mechanism: kinase-independent stabilization of β-catenin",
+            "verdict": "supported",
+            "evidence": "Importantly, this regulatory process was independent of SRPK1 kinase activity, as SRPK1 failed to phosphorylate either β-catenin or TRIM21 in vitro."
+          },
+          {
+            "kind": "field",
+            "id": "context",
+            "text": "context: EGFR-mutant non-small cell lung cancer (NSCLC)",
+            "verdict": "supported",
+            "evidence": "Acquired resistance to osimertinib remains a major obstacle in the treatment of epidermal growth factor receptor (EGFR)-mutant non-small cell lung cancer (NSCLC)."
+          },
+          {
+            "kind": "field",
+            "id": "drug",
+            "text": "drug: osimertinib",
+            "verdict": "supported",
+            "evidence": "Acquired resistance to osimertinib remains a major obstacle in the treatment of epidermal growth factor receptor (EGFR)-mutant non-small cell lung cancer (NSCLC)."
+          },
+          {
+            "kind": "field",
+            "id": "setting",
+            "text": "setting: acquired resistance",
+            "verdict": "supported",
+            "evidence": "Acquired resistance to osimertinib remains a major obstacle in the treatment of epidermal growth factor receptor (EGFR)-mutant non-small cell lung cancer (NSCLC)."
+          },
+          {
+            "kind": "field",
+            "id": "study_type",
+            "text": "study_type: cell-line study (classification)",
+            "verdict": "supported",
+            "evidence": "Functionally, SRPK1 overexpression promoted osimertinib resistance, whereas SRPK1 depletion restored drug sensitivity in resistant cells."
+          },
+          {
+            "kind": "field",
+            "id": "finding_type",
+            "text": "finding_type: resistance mechanism (classification)",
+            "verdict": "supported",
+            "evidence": "Here, we identified serine/arginine-rich protein-specific kinase 1 (SRPK1) as a candidate regulator of acquired osimertinib resistance through RNA sequencing and analysis of public datasets."
+          },
+          {
+            "kind": "field",
+            "id": "key_finding",
+            "text": "key_finding: SRPK1 promotes EMT-associated osimertinib resistance through kinase-independent stabilization of β-catenin in NSCLC.",
+            "verdict": "supported",
+            "evidence": "Elevated SRPK1 expression was associated with persistent EGFR signaling, enhanced migration and invasion, and epithelial-mesenchymal transition (EMT)-associated phenotypes."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 1",
+            "text": "In a cell-line study of EGFR-mutant non-small cell lung cancer, SRPK1 was identified as a mechanism of acquired resistance to osimertinib.",
+            "verdict": "supported",
+            "evidence": "Here, we identified serine/arginine-rich protein-specific kinase 1 (SRPK1) as a candidate regulator of acquired osimertinib resistance through RNA sequencing and analysis of public datasets."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 2",
+            "text": "This resistance is driven by the kinase-independent stabilization of β-catenin, which promotes an epithelial-to-mesenchymal transition (EMT)-associated phenotype.",
+            "verdict": "supported",
+            "evidence": "Importantly, this regulatory process was independent of SRPK1 kinase activity, as SRPK1 failed to phosphorylate either β-catenin or TRIM21 in vitro."
+          }
+        ],
+        "omitted": [],
+        "model": "groq/openai/gpt-oss-120b"
+      },
+      "check_stamp": "groq/openai/gpt-oss-120b:dc5c5257c358",
+      "route": {
+        "outcome": "accepted",
+        "reasons": [],
+        "problems": 0,
+        "notes": []
+      }
+    },
     {
       "paper": {
         "pmid": "43168808",
@@ -2602,10 +3104,10 @@
   ],
   "misses": {
     "capture_recapture": {
-      "primary": 7,
-      "secondary": 4,
-      "both": 3,
-      "found": 8,
+      "primary": 9,
+      "secondary": 5,
+      "both": 4,
+      "found": 10,
       "only_secondary": [
         "43169315"
       ],
@@ -2613,11 +3115,12 @@
         "43141214",
         "43157105",
         "43159992",
-        "43168808"
+        "43168808",
+        "43173436"
       ],
-      "estimate": 9.0,
-      "low": 8,
-      "high": 12,
+      "estimate": 11.0,
+      "low": 10,
+      "high": 14,
       "missed": 1,
       "note": "Assumes the two searches find papers independently. They are built from different terms for that reason, but some dependence remains, which makes the estimate a lower bound."
     },
@@ -2630,8 +3133,8 @@
     ]
   },
   "audit": {
-    "started": "2026-12-11T22:00:31+00:00",
-    "finished": "2026-12-11T22:02:19+00:00",
+    "started": "2026-12-12T20:47:51+00:00",
+    "finished": "2026-12-12T20:48:33+00:00",
     "litwatch_version": "0.1.0",
     "python": "3.12.16",
     "writer_model": "groq/qwen/qwen3.8-27b",
