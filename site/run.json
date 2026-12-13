@@ -1,5 +1,5 @@
 {
-  "run_id": "egfr-osimertinib-resistance-2026-12-12-204751",
+  "run_id": "egfr-osimertinib-resistance-2026-12-13-195832",
   "topic": {
     "id": "egfr-osimertinib-resistance",
     "name": "EGFR-mutant lung cancer: resistance to osimertinib",
@@ -93,8 +93,8 @@
     }
   },
   "window": {
-    "start": "2026-12-06",
-    "end": "2026-12-12"
+    "start": "2026-12-07",
+    "end": "2026-12-13"
   },
   "searches": {
     "main": {
@@ -107,8 +107,7 @@
         "43159992",
         "43157105",
         "43155455",
-        "43146868",
-        "43141214"
+        "43146868"
       ]
     },
     "second": {
@@ -116,14 +115,13 @@
       "pmids": [
         "43172360",
         "43169315",
+        "43168808",
         "43166776",
         "43166144",
         "43163036",
         "43155455",
         "43149493",
-        "43146868",
-        "43141239",
-        "43140889"
+        "43146868"
       ]
     }
   },
@@ -665,7 +663,8 @@
         ],
         "abstract_sha256": "fd366dc0d48af03c9d39f4cd183b235c6cf0a721cb55f843191d186da45c04dc",
         "found_by": [
-          "main"
+          "main",
+          "second"
         ],
         "url": "https://pubmed.ncbi.nlm.nih.gov/43168808/"
       },
@@ -2157,267 +2156,6 @@
     },
     {
       "paper": {
-        "pmid": "43141214",
-        "title": "Upfront treatment strategies for advanced NSCLC with EGFR/TP53 co-mutations: evolving from EGFR-TKI monotherapy to combined intensification therapy.",
-        "abstract": "In the treatment of advanced EGFR-mutant non-small cell lung cancer (NSCLC), third-generation EGFR tyrosine kinase inhibitors (TKIs) are established as the standard first-line therapy. However, the presence of TP53 co-mutations is prevalent and consistently correlates with earlier resistance and poorer survival outcomes. TP53 mutations facilitate EGFR-TKI resistance through multiple interconnected mechanisms, including defective DNA damage repair, genomic and chromosomal instability, activation of the cGAS-STING pathway, epithelial-mesenchymal transition, reprogramming of downstream signaling pathways such as PI3K/AKT, NF-κB, and STAT3, broader clonal evolution toward EGFR-independent resistance, and lineage transformation, particularly in the presence of concurrent RB1 alterations. Retrospective cohort studies and meta-analyses indicate reduced progression-free and overall survival rates associated with EGFR-TKI monotherapy, particularly in certain TP53 subtypes such as gain-of-function and exon 8 mutations. Prospective investigations suggest that intensified treatment regimens may mitigate these adverse outcomes to some extent. In the TOP trial, the combination of osimertinib and chemotherapy demonstrated improved progression-free survival compared to osimertinib monotherapy in treatment-naive patients with concurrent TP53 mutations. Similarly, the ACROSS2 study reported benefits with the combination of aumolertinib and chemotherapy. Furthermore, anti-angiogenic combinations and amivantamab-based therapies have shown promising efficacy in TP53-mutant subgroups, albeit with increased toxicity. Current evidence positions TP53 co-mutation as a negative prognostic marker for monotherapy and as a potential biomarker for risk-adapted combination therapies, highlighting the necessity for prospective stratification based on TP53 subtype. Future research should focus on conducting prospective clinical trials that target specific TP53 mutation subtypes in EGFR-mutant NSCLC. Also, this should include the integration of dynamic ctDNA clearance monitoring through liquid biopsy and the development of novel combination therapeutic strategies. The ultimate goal is to achieve a paradigm shift from empirical treatment to individualized precision medicine, guided by the molecular characteristics of TP53.",
-        "sentences": [
-          "In the treatment of advanced EGFR-mutant non-small cell lung cancer (NSCLC), third-generation EGFR tyrosine kinase inhibitors (TKIs) are established as the standard first-line therapy.",
-          "However, the presence of TP53 co-mutations is prevalent and consistently correlates with earlier resistance and poorer survival outcomes.",
-          "TP53 mutations facilitate EGFR-TKI resistance through multiple interconnected mechanisms, including defective DNA damage repair, genomic and chromosomal instability, activation of the cGAS-STING pathway, epithelial-mesenchymal transition, reprogramming of downstream signaling pathways such as PI3K/AKT, NF-κB, and STAT3, broader clonal evolution toward EGFR-independent resistance, and lineage transformation, particularly in the presence of concurrent RB1 alterations.",
-          "Retrospective cohort studies and meta-analyses indicate reduced progression-free and overall survival rates associated with EGFR-TKI monotherapy, particularly in certain TP53 subtypes such as gain-of-function and exon 8 mutations.",
-          "Prospective investigations suggest that intensified treatment regimens may mitigate these adverse outcomes to some extent.",
-          "In the TOP trial, the combination of osimertinib and chemotherapy demonstrated improved progression-free survival compared to osimertinib monotherapy in treatment-naive patients with concurrent TP53 mutations.",
-          "Similarly, the ACROSS2 study reported benefits with the combination of aumolertinib and chemotherapy.",
-          "Furthermore, anti-angiogenic combinations and amivantamab-based therapies have shown promising efficacy in TP53-mutant subgroups, albeit with increased toxicity.",
-          "Current evidence positions TP53 co-mutation as a negative prognostic marker for monotherapy and as a potential biomarker for risk-adapted combination therapies, highlighting the necessity for prospective stratification based on TP53 subtype.",
-          "Future research should focus on conducting prospective clinical trials that target specific TP53 mutation subtypes in EGFR-mutant NSCLC.",
-          "Also, this should include the integration of dynamic ctDNA clearance monitoring through liquid biopsy and the development of novel combination therapeutic strategies.",
-          "The ultimate goal is to achieve a paradigm shift from empirical treatment to individualized precision medicine, guided by the molecular characteristics of TP53."
-        ],
-        "journal": "Front Pharmacol",
-        "year": "2026",
-        "authors": [
-          "Ding J",
-          "Yuan N",
-          "Li H"
-        ],
-        "doi": "10.3389/fphar.2026.1996869",
-        "publication_types": [
-          "Journal Article",
-          "Review"
-        ],
-        "abstract_sha256": "ad3e7720b908a74e2b327190b40277fde509d717a44f2c1dfe7144c6fdc57cc2",
-        "found_by": [
-          "main"
-        ],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43141214/"
-      },
-      "screening": {
-        "decision": "include",
-        "reason": "Included because unclear on: resistance. Unclear counts as include, so nothing relevant is dropped.",
-        "criteria": [
-          {
-            "id": "population",
-            "required": true,
-            "answer": "yes",
-            "sentence": 1,
-            "evidence": "In the treatment of advanced EGFR-mutant non-small cell lung cancer (NSCLC), third-generation EGFR tyrosine kinase inhibitors (TKIs) are established as the standard first-line therapy.",
-            "grounded": true
-          },
-          {
-            "id": "drug",
-            "required": true,
-            "answer": "yes",
-            "sentence": 6,
-            "evidence": "In the TOP trial, the combination of osimertinib and chemotherapy demonstrated improved progression-free survival compared to osimertinib monotherapy in treatment-naive patients with concurrent TP53 mutations.",
-            "grounded": true
-          },
-          {
-            "id": "resistance",
-            "required": true,
-            "answer": "unclear",
-            "sentence": null,
-            "evidence": null,
-            "grounded": false
-          },
-          {
-            "id": "primary_data",
-            "required": false,
-            "answer": "no",
-            "sentence": 4,
-            "evidence": "Retrospective cohort studies and meta-analyses indicate reduced progression-free and overall survival rates associated with EGFR-TKI monotherapy, particularly in certain TP53 subtypes such as gain-of-function and exon 8 mutations.",
-            "grounded": true
-          }
-        ],
-        "model": "groq/qwen/qwen3.8-27b"
-      },
-      "extraction": {
-        "fields": {
-          "mechanism": {
-            "value": "TP53 mutations facilitate EGFR-TKI resistance through multiple interconnected mechanisms, including defective DNA damage repair, genomic and chromosomal instability, activation of the cGAS-STING pathway, epithelial-mesenchymal transition, reprogramming of downstream signaling pathways such as PI3K/AKT, NF-κB, and STAT3, broader clonal evolution toward EGFR-independent resistance, and lineage transformation, particularly in the presence of concurrent RB1 alterations",
-            "sentence": 3,
-            "quote": "TP53 mutations facilitate EGFR-TKI resistance through multiple interconnected mechanisms, including defective DNA damage repair, genomic and chromosomal instability, activation of the cGAS-STING pathway, epithelial-mesenchymal transition, reprogramming of downstream signaling pathways such as PI3K/AKT, NF-κB, and STAT3, broader clonal evolution toward EGFR-independent resistance, and lineage transformation, particularly in the presence of concurrent RB1 alterations"
-          },
-          "variant": {
-            "value": "TP53 mutations",
-            "sentence": 3,
-            "quote": "TP53 mutations"
-          },
-          "context": {
-            "value": "concurrent RB1 alterations",
-            "sentence": 3,
-            "quote": "particularly in the presence of concurrent RB1 alterations"
-          },
-          "drug": {
-            "value": "osimertinib and chemotherapy",
-            "sentence": 6,
-            "quote": "the combination of osimertinib and chemotherapy"
-          },
-          "setting": {
-            "value": "treatment-naive",
-            "sentence": 6,
-            "quote": "treatment-naive patients"
-          },
-          "study_type": {
-            "value": "TOP trial",
-            "sentence": 6,
-            "quote": "In the TOP trial"
-          },
-          "n_patients": {
-            "value": null,
-            "sentence": null,
-            "quote": null
-          },
-          "finding_type": {
-            "value": "resistance mechanism",
-            "sentence": 3,
-            "quote": "TP53 mutations facilitate EGFR-TKI resistance through multiple interconnected mechanisms"
-          },
-          "key_finding": {
-            "value": "TP53 mutations facilitate EGFR-TKI resistance through multiple interconnected mechanisms, including defective DNA damage repair, genomic and chromosomal instability, activation of the cGAS-STING pathway, epithelial-mesenchymal transition, reprogramming of downstream signaling pathways such as PI3K/AKT, NF-κB, and STAT3, broader clonal evolution toward EGFR-independent resistance, and lineage transformation, particularly in the presence of concurrent RB1 alterations.",
-            "sentence": 3,
-            "quote": "TP53 mutations facilitate EGFR-TKI resistance through multiple interconnected mechanisms, including defective DNA damage repair, genomic and chromosomal instability, activation of the cGAS-STING pathway, epithelial-mesenchymal transition, reprogramming of downstream signaling pathways such as PI3K/AKT, NF-κB, and STAT3, broader clonal evolution toward EGFR-independent resistance, and lineage transformation, particularly in the presence of concurrent RB1 alterations."
-          }
-        },
-        "model": "groq/qwen/qwen3.8-27b"
-      },
-      "summary": {
-        "text": "In the TOP trial, TP53 mutations in treatment-naive patients receiving osimertinib and chemotherapy facilitate EGFR-TKI resistance through mechanisms such as defective DNA damage repair, genomic instability, and activation of the cGAS-STING pathway. These mutations also drive epithelial-mesenchymal transition, reprogramming of PI3K/AKT, NF-κB, and STAT3 signaling, and lineage transformation, particularly when concurrent RB1 alterations are present.",
-        "model": "groq/qwen/qwen3.8-27b"
-      },
-      "code_checks": {
-        "fields": {
-          "mechanism": {
-            "passed": true,
-            "problems": []
-          },
-          "variant": {
-            "passed": true,
-            "problems": []
-          },
-          "context": {
-            "passed": true,
-            "problems": []
-          },
-          "drug": {
-            "passed": true,
-            "problems": []
-          },
-          "setting": {
-            "passed": true,
-            "problems": []
-          },
-          "study_type": {
-            "passed": true,
-            "problems": []
-          },
-          "finding_type": {
-            "passed": true,
-            "problems": []
-          },
-          "key_finding": {
-            "passed": true,
-            "problems": []
-          }
-        },
-        "summary": {
-          "passed": true,
-          "problems": []
-        }
-      },
-      "model_check": {
-        "claims": [
-          {
-            "kind": "field",
-            "id": "mechanism",
-            "text": "mechanism: TP53 mutations facilitate EGFR-TKI resistance through multiple interconnected mechanisms, including defective DNA damage repair, genomic and chromosomal instability, activation of the cGAS-STING pathway, epithelial-mesenchymal transition, reprogramming of downstream signaling pathways such as PI3K/AKT, NF-κB, and STAT3, broader clonal evolution toward EGFR-independent resistance, and lineage transformation, particularly in the presence of concurrent RB1 alterations",
-            "verdict": "supported",
-            "evidence": "TP53 mutations facilitate EGFR-TKI resistance through multiple interconnected mechanisms, including defective DNA damage repair, genomic and chromosomal instability, activation of the cGAS-STING pathway, epithelial-mesenchymal transition, reprogramming of downstream signaling pathways such as PI3K/AKT, NF-κB, and STAT3, broader clonal evolution toward EGFR-independent resistance, and lineage transformation, particularly in the presence of concurrent RB1 alterations."
-          },
-          {
-            "kind": "field",
-            "id": "variant",
-            "text": "variant: TP53 mutations",
-            "verdict": "supported",
-            "evidence": "However, the presence of TP53 co-mutations is prevalent and consistently correlates with earlier resistance and poorer survival outcomes."
-          },
-          {
-            "kind": "field",
-            "id": "context",
-            "text": "context: concurrent RB1 alterations",
-            "verdict": "supported",
-            "evidence": "TP53 mutations facilitate EGFR-TKI resistance through multiple interconnected mechanisms, including defective DNA damage repair, genomic and chromosomal instability, activation of the cGAS-STING pathway, epithelial-mesenchymal transition, reprogramming of downstream signaling pathways such as PI3K/AKT, NF-κB, and STAT3, broader clonal evolution toward EGFR-independent resistance, and lineage transformation, particularly in the presence of concurrent RB1 alterations."
-          },
-          {
-            "kind": "field",
-            "id": "drug",
-            "text": "drug: osimertinib and chemotherapy",
-            "verdict": "supported",
-            "evidence": "In the TOP trial, the combination of osimertinib and chemotherapy demonstrated improved progression-free survival compared to osimertinib monotherapy in treatment-naive patients with concurrent TP53 mutations."
-          },
-          {
-            "kind": "field",
-            "id": "setting",
-            "text": "setting: treatment-naive",
-            "verdict": "supported",
-            "evidence": "In the TOP trial, the combination of osimertinib and chemotherapy demonstrated improved progression-free survival compared to osimertinib monotherapy in treatment-naive patients with concurrent TP53 mutations."
-          },
-          {
-            "kind": "field",
-            "id": "study_type",
-            "text": "study_type: TOP trial (classification)",
-            "verdict": "supported",
-            "evidence": "In the TOP trial, the combination of osimertinib and chemotherapy demonstrated improved progression-free survival compared to osimertinib monotherapy in treatment-naive patients with concurrent TP53 mutations."
-          },
-          {
-            "kind": "field",
-            "id": "finding_type",
-            "text": "finding_type: resistance mechanism (classification)",
-            "verdict": "supported",
-            "evidence": "TP53 mutations facilitate EGFR-TKI resistance through multiple interconnected mechanisms, including defective DNA damage repair, genomic and chromosomal instability, activation of the cGAS-STING pathway, epithelial-mesenchymal transition, reprogramming of downstream signaling pathways such as PI3K/AKT, NF-κB, and STAT3, broader clonal evolution toward EGFR-independent resistance, and lineage transformation, particularly in the presence of concurrent RB1 alterations."
-          },
-          {
-            "kind": "field",
-            "id": "key_finding",
-            "text": "key_finding: TP53 mutations facilitate EGFR-TKI resistance through multiple interconnected mechanisms, including defective DNA damage repair, genomic and chromosomal instability, activation of the cGAS-STING pathway, epithelial-mesenchymal transition, reprogramming of downstream signaling pathways such as PI3K/AKT, NF-κB, and STAT3, broader clonal evolution toward EGFR-independent resistance, and lineage transformation, particularly in the presence of concurrent RB1 alterations.",
-            "verdict": "supported",
-            "evidence": "TP53 mutations facilitate EGFR-TKI resistance through multiple interconnected mechanisms, including defective DNA damage repair, genomic and chromosomal instability, activation of the cGAS-STING pathway, epithelial-mesenchymal transition, reprogramming of downstream signaling pathways such as PI3K/AKT, NF-κB, and STAT3, broader clonal evolution toward EGFR-independent resistance, and lineage transformation, particularly in the presence of concurrent RB1 alterations."
-          },
-          {
-            "kind": "summary",
-            "id": "summary 1",
-            "text": "In the TOP trial, TP53 mutations in treatment-naive patients receiving osimertinib and chemotherapy facilitate EGFR-TKI resistance through mechanisms such as defective DNA damage repair, genomic instability, and activation of the cGAS-STING pathway.",
-            "verdict": "beyond",
-            "evidence": null
-          },
-          {
-            "kind": "summary",
-            "id": "summary 2",
-            "text": "These mutations also drive epithelial-mesenchymal transition, reprogramming of PI3K/AKT, NF-κB, and STAT3 signaling, and lineage transformation, particularly when concurrent RB1 alterations are present.",
-            "verdict": "supported",
-            "evidence": "TP53 mutations facilitate EGFR-TKI resistance through multiple interconnected mechanisms, including defective DNA damage repair, genomic and chromosomal instability, activation of the cGAS-STING pathway, epithelial-mesenchymal transition, reprogramming of downstream signaling pathways such as PI3K/AKT, NF-κB, and STAT3, broader clonal evolution toward EGFR-independent resistance, and lineage transformation, particularly in the presence of concurrent RB1 alterations."
-          }
-        ],
-        "omitted": [
-          "third-generation EGFR tyrosine kinase inhibitors are established as the standard first-line therapy.",
-          "the combination of osimertinib and chemotherapy demonstrated improved progression-free survival compared to osimertinib monotherapy in treatment-naive patients with concurrent TP53 mutations"
-        ],
-        "model": "groq/openai/gpt-oss-120b"
-      },
-      "check_stamp": "groq/openai/gpt-oss-120b:dc5c5257c358",
-      "route": {
-        "outcome": "review",
-        "reasons": [
-          "Screening could not tell from the abstract whether it meets “Resistance”.",
-          "Summary sentence 1: the second model could not find this in the abstract.",
-          "The second model found 2 relevant findings the record leaves out."
-        ],
-        "problems": 2,
-        "notes": []
-      }
-    },
-    {
-      "paper": {
         "pmid": "43169315",
         "title": "Structural and Enzyme Kinetic Basis Underpinning the Activity of 4-Anilinoquinazoline-Based Fourth-Generation EGFR Inhibitors.",
         "abstract": "Acquired resistance to epidermal growth factor receptor (EGFR) tyrosine kinase inhibitors (TKIs) remains a major challenge in the treatment of EGFR mutant non-small cell lung cancer (NSCLC). The EGFR gatekeeper mutation T790M confers resistance to first-generation EGFR inhibitors that act through ATP competition by increasing the affinity of the kinase for ATP. Third-generation inhibitors partially overcome this limitation by forming a covalent bond with Cys797, thereby enhancing their ability to compete with ATP; however, the C797S mutation abolishes this covalent interaction and leads to renewed drug resistance. To overcome C797S-mediated resistance, a range of so-called fourth-generation inhibitors have been developed, some of which retain the classical 4-anilinoquinazoline scaffold. In this study, we compared the potencies of two such candidate compounds, BDTX-1535 and WSD0922, together with first- and second-generation inhibitors that also share the 4-anilinoquinazoline scaffold, in clinically relevant cell models harboring EGFR C797S with or without T790M mutation. By combining the experimentally determined structure of EGFR/BDTX-1535 complex, molecular docking models of WSD0922, and analysis of the effects of the C797S mutation on EGFR kinase kinetics, we sought to explore structural and enzymatic factors associated with differences in inhibitor potency. These findings provide comparative insight into the behavior of 4-anilinoquinazoline-based EGFR inhibitors and may help guide subsequent inhibitor optimization.",
@@ -2671,7 +2409,7 @@
     {
       "paper": {
         "pmid": "43166776",
-        "title": "Metabolic reprogramming in advanced EGFR-mutant non-small cell lung cancer: resistance mechanisms, therapeutic vulnerabilities, and translational challenges.",
+        "title": "Metabolic reprogramming in advanced EGFR-mutant non-small cell lung cancer: Resistance mechanisms, therapeutic vulnerabilities, and translational challenges.",
         "abstract": "Metabolic reprogramming is increasingly recognized as a determinant of response and resistance to epidermal growth factor receptor tyrosine kinase inhibitors (EGFR-TKIs) in EGFR-mutant non-small cell lung cancer (NSCLC). This structured narrative review critically examines state-dependent metabolic adaptations in untreated tumors, drug-tolerant persisters, and acquired resistance. Evidence supports functional roles for altered glucose flux, redox buffering, lipid synthesis and membrane remodeling, fatty acid oxidation, amino acid utilization, and ferroptosis defense. However, many proposed dependencies remain model-specific, and protein depletion or changes in metabolite abundance or enzyme expression alone do not establish dependence on metabolic activity. Pemetrexed-containing chemotherapy provides a clinical link to folate-dependent nucleotide synthesis. Clinical evidence for metabolic biomarkers and combination therapies remains limited, with inconsistent findings for repurposed agents such as metformin and statins. Translation will require resistance-state stratification, pharmacodynamic confirmation of target engagement, and demonstration of therapeutic selectivity. Metabolic co-targeting should therefore be regarded as an investigational strategy rather than an established component of EGFR-directed therapy.",
         "sentences": [
           "Metabolic reprogramming is increasingly recognized as a determinant of response and resistance to epidermal growth factor receptor tyrosine kinase inhibitors (EGFR-TKIs) in EGFR-mutant non-small cell lung cancer (NSCLC).",
@@ -2933,208 +2671,37 @@
         ],
         "problems": 0
       }
-    },
-    {
-      "paper": {
-        "pmid": "43141239",
-        "title": "Trastuzumab rezetecan plus adebrelimab in patients with HER2-altered non-small cell lung cancer after acquired resistance to EGFR-TKIs: a retrospective case series of four patients.",
-        "abstract": "Background: Acquired resistance to epidermal growth factor receptor tyrosine kinase inhibitors (EGFR-TKIs) is almost inevitable in advanced EGFR-mutant non-small cell lung cancer (NSCLC), and human epidermal growth factor receptor 2 (HER2) amplification or overexpression is a recognized bypass resistance mechanism for which no standard therapy has been established. Experience with HER2-targeted antibody-drug conjugates combined with immunotherapy in this setting is scarce, and this case series describes four consecutive patients treated with trastuzumab rezetecan plus adebrelimab after EGFR-TKI failure. Case description: Four consecutive patients with stage IV EGFR-mutant lung adenocarcinoma who developed HER2 amplification (copy number 5-39.5 by next-generation sequencing or fluorescence in situ hybridization) or overexpression (immunohistochemistry 3+) at the time of EGFR-TKI resistance were enrolled in a registered phase Ib/II trial and received trastuzumab rezetecan (SHR-A1811, 6 mg/kg) plus adebrelimab (SHR-1316, 20 mg/kg) every 3 weeks. The cohort comprised two women and two men (median age 62.5 years, range 44-68 years) with sensitizing EGFR mutations (L858R, n=2; L861Q, n=1; exon 19 deletion, n=1), all of whom had progressed after first- or third-generation EGFR-TKI therapy. According to Response Evaluation Criteria in Solid Tumors (RECIST) version 1.1, three patients achieved a partial response and one achieved stable disease, with target lesion shrinkage of 15.5-49.7%; progression-free survival exceeded 32 months in one patient and was 16.5 months in another, and the median was not reached. Toxicity was limited to grade 1-2 infusion-related reactions and fatigue, each in two patients; one patient discontinued treatment because of intolerable adverse events. No grade ≥3 cardiotoxicity, interstitial lung disease, or treatment-related death occurred. Conclusions: Trastuzumab rezetecan combined with adebrelimab showed antitumor activity and a manageable safety profile in four patients with HER2-altered NSCLC after acquired resistance to EGFR-TKIs. These hypothesis-generating findings highlight the potential of HER2 alterations as a secondary actionable target and warrant confirmation in larger prospective studies.",
-        "sentences": [
-          "Background: Acquired resistance to epidermal growth factor receptor tyrosine kinase inhibitors (EGFR-TKIs) is almost inevitable in advanced EGFR-mutant non-small cell lung cancer (NSCLC), and human epidermal growth factor receptor 2 (HER2) amplification or overexpression is a recognized bypass resistance mechanism for which no standard therapy has been established.",
-          "Experience with HER2-targeted antibody-drug conjugates combined with immunotherapy in this setting is scarce, and this case series describes four consecutive patients treated with trastuzumab rezetecan plus adebrelimab after EGFR-TKI failure.",
-          "Case description: Four consecutive patients with stage IV EGFR-mutant lung adenocarcinoma who developed HER2 amplification (copy number 5-39.5 by next-generation sequencing or fluorescence in situ hybridization) or overexpression (immunohistochemistry 3+) at the time of EGFR-TKI resistance were enrolled in a registered phase Ib/II trial and received trastuzumab rezetecan (SHR-A1811, 6 mg/kg) plus adebrelimab (SHR-1316, 20 mg/kg) every 3 weeks.",
-          "The cohort comprised two women and two men (median age 62.5 years, range 44-68 years) with sensitizing EGFR mutations (L858R, n=2; L861Q, n=1; exon 19 deletion, n=1), all of whom had progressed after first- or third-generation EGFR-TKI therapy.",
-          "According to Response Evaluation Criteria in Solid Tumors (RECIST) version 1.1, three patients achieved a partial response and one achieved stable disease, with target lesion shrinkage of 15.5-49.7%; progression-free survival exceeded 32 months in one patient and was 16.5 months in another, and the median was not reached.",
-          "Toxicity was limited to grade 1-2 infusion-related reactions and fatigue, each in two patients; one patient discontinued treatment because of intolerable adverse events.",
-          "No grade ≥3 cardiotoxicity, interstitial lung disease, or treatment-related death occurred.",
-          "Conclusions: Trastuzumab rezetecan combined with adebrelimab showed antitumor activity and a manageable safety profile in four patients with HER2-altered NSCLC after acquired resistance to EGFR-TKIs.",
-          "These hypothesis-generating findings highlight the potential of HER2 alterations as a secondary actionable target and warrant confirmation in larger prospective studies."
-        ],
-        "journal": "Transl Lung Cancer Res",
-        "year": "2026",
-        "authors": [
-          "Shen S",
-          "Zhou Z",
-          "Yu Y",
-          "Sun Y",
-          "Li Z",
-          "Lu S"
-        ],
-        "doi": "10.21037/tlcr-2026-1225",
-        "publication_types": [
-          "Case Reports",
-          "Journal Article"
-        ],
-        "abstract_sha256": "2a572d2e583a7224528668a03e0d2023e5e4213f0cb3995f7ba7da3459274880",
-        "found_by": [
-          "second"
-        ],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43141239/"
-      },
-      "screening": {
-        "decision": "exclude",
-        "reason": "Does not meet: drug.",
-        "criteria": [
-          {
-            "id": "population",
-            "required": true,
-            "answer": "yes",
-            "sentence": 3,
-            "evidence": "Case description: Four consecutive patients with stage IV EGFR-mutant lung adenocarcinoma who developed HER2 amplification (copy number 5-39.5 by next-generation sequencing or fluorescence in situ hybridization) or overexpression (immunohistochemistry 3+) at the time of EGFR-TKI resistance were enrolled in a registered phase Ib/II trial and received trastuzumab rezetecan (SHR-A1811, 6 mg/kg) plus adebrelimab (SHR-1316, 20 mg/kg) every 3 weeks.",
-            "grounded": true
-          },
-          {
-            "id": "drug",
-            "required": true,
-            "answer": "no",
-            "sentence": 3,
-            "evidence": "Case description: Four consecutive patients with stage IV EGFR-mutant lung adenocarcinoma who developed HER2 amplification (copy number 5-39.5 by next-generation sequencing or fluorescence in situ hybridization) or overexpression (immunohistochemistry 3+) at the time of EGFR-TKI resistance were enrolled in a registered phase Ib/II trial and received trastuzumab rezetecan (SHR-A1811, 6 mg/kg) plus adebrelimab (SHR-1316, 20 mg/kg) every 3 weeks.",
-            "grounded": true
-          },
-          {
-            "id": "resistance",
-            "required": true,
-            "answer": "yes",
-            "sentence": 3,
-            "evidence": "Case description: Four consecutive patients with stage IV EGFR-mutant lung adenocarcinoma who developed HER2 amplification (copy number 5-39.5 by next-generation sequencing or fluorescence in situ hybridization) or overexpression (immunohistochemistry 3+) at the time of EGFR-TKI resistance were enrolled in a registered phase Ib/II trial and received trastuzumab rezetecan (SHR-A1811, 6 mg/kg) plus adebrelimab (SHR-1316, 20 mg/kg) every 3 weeks.",
-            "grounded": true
-          },
-          {
-            "id": "primary_data",
-            "required": false,
-            "answer": "yes",
-            "sentence": 3,
-            "evidence": "Case description: Four consecutive patients with stage IV EGFR-mutant lung adenocarcinoma who developed HER2 amplification (copy number 5-39.5 by next-generation sequencing or fluorescence in situ hybridization) or overexpression (immunohistochemistry 3+) at the time of EGFR-TKI resistance were enrolled in a registered phase Ib/II trial and received trastuzumab rezetecan (SHR-A1811, 6 mg/kg) plus adebrelimab (SHR-1316, 20 mg/kg) every 3 weeks.",
-            "grounded": true
-          }
-        ],
-        "model": "groq/qwen/qwen3.8-27b"
-      },
-      "route": {
-        "outcome": "excluded",
-        "reasons": [
-          "Does not meet: drug."
-        ],
-        "problems": 0
-      }
-    },
-    {
-      "paper": {
-        "pmid": "43140889",
-        "title": "Histological transformation as a driver of EGFR-TKI resistance in lung adenocarcinoma: clinical landscape, molecular mechanisms, detection, and lineage-targeted therapy.",
-        "abstract": "Although EGFR tyrosine kinase inhibitors (TKIs) are the standard therapy for advanced EGFR-mutant lung adenocarcinoma, acquired resistance remains inevitable. In addition to on-target mutations and bypass pathway activation, histological transformation represents a clinically aggressive mechanism of acquired resistance, whereby the adenocarcinoma transdifferentiates into small-cell, squamous, sarcomatoid/carcinosarcomatous, or mesenchymal phenotypes. We propose that transformation reflects lineage plasticity, which has essential implications for both detection and treatment. We synthesize the clinical features of the four transformation phenotypes and delineate the underlying mechanisms at three levels, encompassing a permissive genomic state, epigenetic execution, and a transcriptional lineage switch. Further, we compare detection modalities, contrasting the definitive but invasive tissue biopsy with the early-warning but histology-blind liquid biopsy. As the therapeutically actionable dependency resides in the transformed lineage rather than the original EGFR oncogene, we structure emerging therapies around four molecular axes: epigenetic modifiers, lineage signaling pathways, cell-surface antigens (DLL3, etc.), and the DNA-damage response (DDR). Besides, we review established practice, active trials, and open problems. Overall, transformation should be understood as a disease of lineage that demands both lineage-aware surveillance and lineage-targeted therapy. Further investigations for the development, surveillance, and treatment of histological transformation are urgently needed in the future.",
-        "sentences": [
-          "Although EGFR tyrosine kinase inhibitors (TKIs) are the standard therapy for advanced EGFR-mutant lung adenocarcinoma, acquired resistance remains inevitable.",
-          "In addition to on-target mutations and bypass pathway activation, histological transformation represents a clinically aggressive mechanism of acquired resistance, whereby the adenocarcinoma transdifferentiates into small-cell, squamous, sarcomatoid/carcinosarcomatous, or mesenchymal phenotypes.",
-          "We propose that transformation reflects lineage plasticity, which has essential implications for both detection and treatment.",
-          "We synthesize the clinical features of the four transformation phenotypes and delineate the underlying mechanisms at three levels, encompassing a permissive genomic state, epigenetic execution, and a transcriptional lineage switch.",
-          "Further, we compare detection modalities, contrasting the definitive but invasive tissue biopsy with the early-warning but histology-blind liquid biopsy.",
-          "As the therapeutically actionable dependency resides in the transformed lineage rather than the original EGFR oncogene, we structure emerging therapies around four molecular axes: epigenetic modifiers, lineage signaling pathways, cell-surface antigens (DLL3, etc.), and the DNA-damage response (DDR).",
-          "Besides, we review established practice, active trials, and open problems.",
-          "Overall, transformation should be understood as a disease of lineage that demands both lineage-aware surveillance and lineage-targeted therapy.",
-          "Further investigations for the development, surveillance, and treatment of histological transformation are urgently needed in the future."
-        ],
-        "journal": "Transl Lung Cancer Res",
-        "year": "2026",
-        "authors": [
-          "A-Lai GH",
-          "Ma G",
-          "Li L",
-          "Park T",
-          "Lin YD"
-        ],
-        "doi": "10.21037/tlcr-2026-0952",
-        "publication_types": [
-          "Journal Article",
-          "Review"
-        ],
-        "abstract_sha256": "37a3d085340b0f68397e8f8a1e1c8fbd5fd23e6465892855f09b2438164f01f8",
-        "found_by": [
-          "second"
-        ],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43140889/"
-      },
-      "screening": {
-        "decision": "exclude",
-        "reason": "Does not meet: drug.",
-        "criteria": [
-          {
-            "id": "population",
-            "required": true,
-            "answer": "yes",
-            "sentence": 1,
-            "evidence": "Although EGFR tyrosine kinase inhibitors (TKIs) are the standard therapy for advanced EGFR-mutant lung adenocarcinoma, acquired resistance remains inevitable.",
-            "grounded": true
-          },
-          {
-            "id": "drug",
-            "required": true,
-            "answer": "no",
-            "sentence": 1,
-            "evidence": "Although EGFR tyrosine kinase inhibitors (TKIs) are the standard therapy for advanced EGFR-mutant lung adenocarcinoma, acquired resistance remains inevitable.",
-            "grounded": true
-          },
-          {
-            "id": "resistance",
-            "required": true,
-            "answer": "yes",
-            "sentence": 2,
-            "evidence": "In addition to on-target mutations and bypass pathway activation, histological transformation represents a clinically aggressive mechanism of acquired resistance, whereby the adenocarcinoma transdifferentiates into small-cell, squamous, sarcomatoid/carcinosarcomatous, or mesenchymal phenotypes.",
-            "grounded": true
-          },
-          {
-            "id": "primary_data",
-            "required": false,
-            "answer": "no",
-            "sentence": 4,
-            "evidence": "We synthesize the clinical features of the four transformation phenotypes and delineate the underlying mechanisms at three levels, encompassing a permissive genomic state, epigenetic execution, and a transcriptional lineage switch.",
-            "grounded": true
-          }
-        ],
-        "model": "groq/qwen/qwen3.8-27b"
-      },
-      "route": {
-        "outcome": "excluded",
-        "reasons": [
-          "Does not meet: drug."
-        ],
-        "problems": 0
-      }
     }
   ],
   "misses": {
     "capture_recapture": {
-      "primary": 9,
-      "secondary": 5,
-      "both": 4,
-      "found": 10,
+      "primary": 8,
+      "secondary": 6,
+      "both": 5,
+      "found": 9,
       "only_secondary": [
         "43169315"
       ],
       "only_primary": [
-        "43141214",
         "43157105",
         "43159992",
-        "43168808",
         "43173436"
       ],
-      "estimate": 11.0,
-      "low": 10,
-      "high": 14,
-      "missed": 1,
+      "estimate": 9.5,
+      "low": 9,
+      "high": 11,
+      "missed": 0,
       "note": "Assumes the two searches find papers independently. They are built from different terms for that reason, but some dependence remains, which makes the estimate a lower bound."
     },
     "audit_sample": [
-      "43140889",
-      "43141239",
       "43149493",
       "43163036",
       "43166776"
     ]
   },
   "audit": {
-    "started": "2026-12-12T20:47:51+00:00",
-    "finished": "2026-12-12T20:48:33+00:00",
+    "started": "2026-12-13T19:58:32+00:00",
+    "finished": "2026-12-13T19:58:33+00:00",
     "litwatch_version": "0.1.0",
     "python": "3.12.16",
     "writer_model": "groq/qwen/qwen3.8-27b",
