@@ -1,5 +1,5 @@
 {
-  "run_id": "egfr-osimertinib-resistance-2026-12-13-195832",
+  "run_id": "egfr-osimertinib-resistance-2026-12-14-224609",
   "topic": {
     "id": "egfr-osimertinib-resistance",
     "name": "EGFR-mutant lung cancer: resistance to osimertinib",
@@ -93,21 +93,22 @@
     }
   },
   "window": {
-    "start": "2026-12-07",
-    "end": "2026-12-13"
+    "start": "2026-12-08",
+    "end": "2026-12-14"
   },
   "searches": {
     "main": {
       "query": "(EGFR[tiab] OR \"ErbB Receptors\"[mh]) AND (osimertinib[tiab] OR AZD9291[tiab] OR Tagrisso[tiab]) AND resistan*[tiab]",
       "pmids": [
+        "43184808",
+        "43182571",
         "43173436",
         "43172360",
         "43168808",
         "43166144",
         "43159992",
         "43157105",
-        "43155455",
-        "43146868"
+        "43155455"
       ]
     },
     "second": {
@@ -119,13 +120,336 @@
         "43166776",
         "43166144",
         "43163036",
-        "43155455",
-        "43149493",
-        "43146868"
+        "43155455"
       ]
     }
   },
   "entries": [
+    {
+      "paper": {
+        "pmid": "43184808",
+        "title": "The potential of natural products for overcoming EGFR-TKI resistance in EGFR-mutant NSCLC: a pharmacological and in silico-based drug discovery.",
+        "abstract": "Background: Natural products have been investigated as potential sensitizers in EGFR-TKI-resistant EGFR-mutant NSCLC, but anticancer activity in resistant models must be distinguished from restoration of TKI responsiveness. Methods: Six databases were searched on 17 April 2026. Experimental findings were reviewed alongside SwissADME predictions and exploratory docking across five literature- and pathway-informed receptor kinases. Native-ligand redocking and 25 ns production molecular-dynamics trajectories were used to examine pose reproduction and simulated structural behavior. Toxicity predictions were generated using ProTox-3. Results: Twenty-seven studies described 19 single compounds and five multi-component preparations. Sixteen compounds passed the SwissADME bioavailability-score filter and underwent docking. Dauricine, berberine, and celastrol supplied the target-specific top-scoring complexes. Four native-ligand controls had RMSDs below 2 Å; ALK-crizotinib yielded 2.704 Å. The MD profiles showed variable ligand displacement and did not establish converged binding stability. Published combination experiments provided mechanism-specific resensitization evidence, but the computational results did not establish comparative resistance-reversing efficacy. Conclusion: The integrated analysis identifies experimentally contextualized computational candidates for further investigation. Direct target-engagement, resistance-specific combination, pharmacokinetic, and safety studies are required. Docking scores and score-derived Kscore values are not experimental inhibition constants.",
+        "sentences": [
+          "Background: Natural products have been investigated as potential sensitizers in EGFR-TKI-resistant EGFR-mutant NSCLC, but anticancer activity in resistant models must be distinguished from restoration of TKI responsiveness.",
+          "Methods: Six databases were searched on 17 April 2026.",
+          "Experimental findings were reviewed alongside SwissADME predictions and exploratory docking across five literature- and pathway-informed receptor kinases.",
+          "Native-ligand redocking and 25 ns production molecular-dynamics trajectories were used to examine pose reproduction and simulated structural behavior.",
+          "Toxicity predictions were generated using ProTox-3.",
+          "Results: Twenty-seven studies described 19 single compounds and five multi-component preparations.",
+          "Sixteen compounds passed the SwissADME bioavailability-score filter and underwent docking.",
+          "Dauricine, berberine, and celastrol supplied the target-specific top-scoring complexes.",
+          "Four native-ligand controls had RMSDs below 2 Å; ALK-crizotinib yielded 2.704 Å.",
+          "The MD profiles showed variable ligand displacement and did not establish converged binding stability.",
+          "Published combination experiments provided mechanism-specific resensitization evidence, but the computational results did not establish comparative resistance-reversing efficacy.",
+          "Conclusion: The integrated analysis identifies experimentally contextualized computational candidates for further investigation.",
+          "Direct target-engagement, resistance-specific combination, pharmacokinetic, and safety studies are required.",
+          "Docking scores and score-derived Kscore values are not experimental inhibition constants."
+        ],
+        "journal": "Invest New Drugs",
+        "year": "2026",
+        "authors": [
+          "Luan T",
+          "Zare A",
+          "Sun B"
+        ],
+        "doi": "10.1007/s10637-026-01645-9",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "abstract_sha256": "52c6eb585ed88f1f65b202df1eeafff5ac1ed3fbdf4be7b02116a9222f6b3b6c",
+        "found_by": [
+          "main"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43184808/"
+      },
+      "screening": {
+        "decision": "exclude",
+        "reason": "Does not meet: drug.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 1,
+            "evidence": "Background: Natural products have been investigated as potential sensitizers in EGFR-TKI-resistant EGFR-mutant NSCLC, but anticancer activity in resistant models must be distinguished from restoration of TKI responsiveness.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "no",
+            "sentence": 1,
+            "evidence": "Background: Natural products have been investigated as potential sensitizers in EGFR-TKI-resistant EGFR-mutant NSCLC, but anticancer activity in resistant models must be distinguished from restoration of TKI responsiveness.",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "yes",
+            "sentence": 1,
+            "evidence": "Background: Natural products have been investigated as potential sensitizers in EGFR-TKI-resistant EGFR-mutant NSCLC, but anticancer activity in resistant models must be distinguished from restoration of TKI responsiveness.",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "no",
+            "sentence": 2,
+            "evidence": "Methods: Six databases were searched on 17 April 2026.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "route": {
+        "outcome": "excluded",
+        "reasons": [
+          "Does not meet: drug."
+        ],
+        "problems": 0
+      }
+    },
+    {
+      "paper": {
+        "pmid": "43182571",
+        "title": "CAF-mediated compartmentalized dual POSTN-ITGB8 axis drives osimertinib resistance in lung adenocarcinoma.",
+        "abstract": "Lung adenocarcinoma (LUAD) represents a histological subtype of lung cancer with substantial disease burden. A particularly prominent feature in Asian populations is the exceptionally high incidence of epidermal growth factor receptor (EGFR) mutations. For EGFR-mutant LUAD, osimertinib therapy faces the nearly inevitable development of acquired resistance, and its underlying mechanisms remain incompletely understood. By integrating clinical data, organoid models, and single-cell RNA sequencing (scRNA-seq), we confirmed that integrin subunit beta 8 (ITGB8) was highly expressed in LUAD and strongly correlates with poor prognosis and reduced response to osimertinib. ScRNA-seq analysis revealed a dominant paracrine axis between ITGB8+ cancer cells and periostin (POSTN)-expressing cancer-associated fibroblasts (POSTN+ CAFs). Employing extensive in vitro and in vivo approaches, we established that CAF-derived POSTN drives LUAD malignancy and acquires resistance via a novel compartmentalized dual mechanism. This dual mechanism involves exosomal POSTN being internalized by ITGB8+ cancer cells, where it directly binds to and activates mechanistic target of rapamycin (mTOR) signaling. In parallel, secreted POSTN engages the cell surface ITGB8 receptor to initiate the canonical focal adhesion kinase (FAK)/proto-oncogene tyrosine-protein kinase Src (Src)/protein kinase B (AKT) signaling cascade. Consequently, targeting the POSTN-ITGB8 axis effectively suppresses tumor growth and metastasis, and reverses osimertinib resistance. Overall, our study unveils a novel crosstalk axis that promotes LUAD progression and osimertinib resistance, providing a compelling rationale for developing combination therapies co-targeting POSTN and ITGB8.",
+        "sentences": [
+          "Lung adenocarcinoma (LUAD) represents a histological subtype of lung cancer with substantial disease burden.",
+          "A particularly prominent feature in Asian populations is the exceptionally high incidence of epidermal growth factor receptor (EGFR) mutations.",
+          "For EGFR-mutant LUAD, osimertinib therapy faces the nearly inevitable development of acquired resistance, and its underlying mechanisms remain incompletely understood.",
+          "By integrating clinical data, organoid models, and single-cell RNA sequencing (scRNA-seq), we confirmed that integrin subunit beta 8 (ITGB8) was highly expressed in LUAD and strongly correlates with poor prognosis and reduced response to osimertinib.",
+          "ScRNA-seq analysis revealed a dominant paracrine axis between ITGB8+ cancer cells and periostin (POSTN)-expressing cancer-associated fibroblasts (POSTN+ CAFs).",
+          "Employing extensive in vitro and in vivo approaches, we established that CAF-derived POSTN drives LUAD malignancy and acquires resistance via a novel compartmentalized dual mechanism.",
+          "This dual mechanism involves exosomal POSTN being internalized by ITGB8+ cancer cells, where it directly binds to and activates mechanistic target of rapamycin (mTOR) signaling.",
+          "In parallel, secreted POSTN engages the cell surface ITGB8 receptor to initiate the canonical focal adhesion kinase (FAK)/proto-oncogene tyrosine-protein kinase Src (Src)/protein kinase B (AKT) signaling cascade.",
+          "Consequently, targeting the POSTN-ITGB8 axis effectively suppresses tumor growth and metastasis, and reverses osimertinib resistance.",
+          "Overall, our study unveils a novel crosstalk axis that promotes LUAD progression and osimertinib resistance, providing a compelling rationale for developing combination therapies co-targeting POSTN and ITGB8."
+        ],
+        "journal": "J Pharm Anal",
+        "year": "2026",
+        "authors": [
+          "Cao J",
+          "Liu Y",
+          "Chen J",
+          "Li X",
+          "Yin Z",
+          "Xue X",
+          "Chen B",
+          "Zhou B",
+          "Zheng C"
+        ],
+        "doi": "10.1016/j.jpha.2026.101689",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "abstract_sha256": "9879e8002ab1769479e7fb2298b507a741aa3bb17a61b5be1f809e6c2e592032",
+        "found_by": [
+          "main"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43182571/"
+      },
+      "screening": {
+        "decision": "include",
+        "reason": "Meets all required criteria.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "For EGFR-mutant LUAD, osimertinib therapy faces the nearly inevitable development of acquired resistance, and its underlying mechanisms remain incompletely understood.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "For EGFR-mutant LUAD, osimertinib therapy faces the nearly inevitable development of acquired resistance, and its underlying mechanisms remain incompletely understood.",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "yes",
+            "sentence": 6,
+            "evidence": "Employing extensive in vitro and in vivo approaches, we established that CAF-derived POSTN drives LUAD malignancy and acquires resistance via a novel compartmentalized dual mechanism.",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 4,
+            "evidence": "By integrating clinical data, organoid models, and single-cell RNA sequencing (scRNA-seq), we confirmed that integrin subunit beta 8 (ITGB8) was highly expressed in LUAD and strongly correlates with poor prognosis and reduced response to osimertinib.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "extraction": {
+        "fields": {
+          "mechanism": {
+            "value": "CAF-mediated compartmentalized dual POSTN-ITGB8 axis",
+            "sentence": 0,
+            "quote": "CAF-mediated compartmentalized dual POSTN-ITGB8 axis drives osimertinib resistance"
+          },
+          "variant": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "context": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "drug": {
+            "value": "osimertinib",
+            "sentence": 3,
+            "quote": "osimertinib therapy"
+          },
+          "setting": {
+            "value": "acquired resistance",
+            "sentence": 3,
+            "quote": "development of acquired resistance"
+          },
+          "study_type": {
+            "value": "integrating clinical data, organoid models, and single-cell RNA sequencing (scRNA-seq)",
+            "sentence": 4,
+            "quote": "integrating clinical data, organoid models, and single-cell RNA sequencing (scRNA-seq)"
+          },
+          "n_patients": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "finding_type": {
+            "value": "resistance mechanism",
+            "sentence": 6,
+            "quote": "we established that CAF-derived POSTN drives LUAD malignancy and acquires resistance via a novel compartmentalized dual mechanism"
+          },
+          "key_finding": {
+            "value": "CAF-derived POSTN drives LUAD malignancy and acquires resistance via a novel compartmentalized dual mechanism involving exosomal POSTN binding to mTOR and secreted POSTN engaging ITGB8 to initiate FAK/Src/AKT signaling.",
+            "sentence": 6,
+            "quote": "we established that CAF-derived POSTN drives LUAD malignancy and acquires resistance via a novel compartmentalized dual mechanism"
+          }
+        },
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "summary": {
+        "text": "Integrating clinical data, organoid models, and single-cell RNA sequencing reveals that cancer-associated fibroblast-derived POSTN drives lung adenocarcinoma malignancy and osimertinib acquired resistance through a novel compartmentalized dual mechanism. This process involves exosomal POSTN binding to mTOR and secreted POSTN engaging ITGB8 to initiate FAK/Src/AKT signaling.",
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "code_checks": {
+        "fields": {
+          "mechanism": {
+            "passed": true,
+            "problems": []
+          },
+          "drug": {
+            "passed": true,
+            "problems": []
+          },
+          "setting": {
+            "passed": true,
+            "problems": []
+          },
+          "study_type": {
+            "passed": true,
+            "problems": []
+          },
+          "finding_type": {
+            "passed": true,
+            "problems": []
+          },
+          "key_finding": {
+            "passed": false,
+            "problems": [
+              "Not in the quote: ITGB8, FAK, AKT."
+            ]
+          }
+        },
+        "summary": {
+          "passed": true,
+          "problems": []
+        }
+      },
+      "model_check": {
+        "claims": [
+          {
+            "kind": "field",
+            "id": "mechanism",
+            "text": "mechanism: CAF-mediated compartmentalized dual POSTN-ITGB8 axis",
+            "verdict": "supported",
+            "evidence": "CAF-mediated compartmentalized dual POSTN-ITGB8 axis drives osimertinib resistance in lung adenocarcinoma."
+          },
+          {
+            "kind": "field",
+            "id": "drug",
+            "text": "drug: osimertinib",
+            "verdict": "supported",
+            "evidence": "For EGFR-mutant LUAD, osimertinib therapy faces the nearly inevitable development of acquired resistance, and its underlying mechanisms remain incompletely understood."
+          },
+          {
+            "kind": "field",
+            "id": "setting",
+            "text": "setting: acquired resistance",
+            "verdict": "supported",
+            "evidence": "For EGFR-mutant LUAD, osimertinib therapy faces the nearly inevitable development of acquired resistance, and its underlying mechanisms remain incompletely understood."
+          },
+          {
+            "kind": "field",
+            "id": "study_type",
+            "text": "study_type: integrating clinical data, organoid models, and single-cell RNA sequencing (scRNA-seq) (classification)",
+            "verdict": "supported",
+            "evidence": "By integrating clinical data, organoid models, and single-cell RNA sequencing (scRNA-seq), we confirmed that integrin subunit beta 8 (ITGB8) was highly expressed in LUAD and strongly correlates with poor prognosis and reduced response to osimertinib."
+          },
+          {
+            "kind": "field",
+            "id": "finding_type",
+            "text": "finding_type: resistance mechanism (classification)",
+            "verdict": "supported",
+            "evidence": "Consequently, targeting the POSTN-ITGB8 axis effectively suppresses tumor growth and metastasis, and reverses osimertinib resistance."
+          },
+          {
+            "kind": "field",
+            "id": "key_finding",
+            "text": "key_finding: CAF-derived POSTN drives LUAD malignancy and acquires resistance via a novel compartmentalized dual mechanism involving exosomal POSTN binding to mTOR and secreted POSTN engaging ITGB8 to initiate FAK/Src/AKT signaling.",
+            "verdict": "supported",
+            "evidence": "Employing extensive in vitro and in vivo approaches, we established that CAF-derived POSTN drives LUAD malignancy and acquires resistance via a novel compartmentalized dual mechanism."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 1",
+            "text": "Integrating clinical data, organoid models, and single-cell RNA sequencing reveals that cancer-associated fibroblast-derived POSTN drives lung adenocarcinoma malignancy and osimertinib acquired resistance through a novel compartmentalized dual mechanism.",
+            "verdict": "supported",
+            "evidence": "By integrating clinical data, organoid models, and single-cell RNA sequencing (scRNA-seq), we confirmed that integrin subunit beta 8 (ITGB8) was highly expressed in LUAD and strongly correlates with poor prognosis and reduced response to osimertinib."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 2",
+            "text": "This process involves exosomal POSTN binding to mTOR and secreted POSTN engaging ITGB8 to initiate FAK/Src/AKT signaling.",
+            "verdict": "supported",
+            "evidence": "This dual mechanism involves exosomal POSTN being internalized by ITGB8+ cancer cells, where it directly binds to and activates mechanistic target of rapamycin (mTOR) signaling."
+          }
+        ],
+        "omitted": [],
+        "model": "groq/openai/gpt-oss-120b"
+      },
+      "check_stamp": "groq/openai/gpt-oss-120b:dc5c5257c358",
+      "route": {
+        "outcome": "review",
+        "reasons": [
+          "Key finding: Not in the quote: ITGB8, FAK, AKT."
+        ],
+        "problems": 1,
+        "notes": []
+      }
+    },
     {
       "paper": {
         "pmid": "43173436",
@@ -1889,273 +2213,6 @@
     },
     {
       "paper": {
-        "pmid": "43146868",
-        "title": "Efficacy and Safety of Osimertinib Plus Savolitinib in Patients With EGFR-Mutated NSCLC: A Systematic Review and Meta-Analysis.",
-        "abstract": "MET amplification is a principal mechanism of acquired resistance to osimertinib in patients with epidermal growth factor receptor (EGFR)-mutated non-small cell lung cancer (NSCLC). This meta-analysis evaluated the efficacy and safety of combining osimertinib with the MET inhibitor savolitinib in this population. A systematic search of PubMed, Embase, and the Cochrane Library up to August 8, 2025, identified eligible studies. Data on objective response rate (ORR), progression-free survival (PFS), and adverse events (AEs) were extracted and pooled. Eleven studies from seven articles involving 632 patients were included. The pooled ORR was 56% (95% Confidence Interval [CI]: 46%-66%, I2 = 68.7%, p = 0.0004) overall and 60% (95% CI: 47%-72%, I2 = 76.2%, p = 0.0001) in the MET-amplified subgroup. Compared to other treatments, the combination improved ORR (risk ratio [RR] = 1.40, 95% CI: 1.05-1.86), with the greatest benefit in MET-amplified patients (RR = 1.74, 95% CI: 1.22-2.48, I2 = 6.7%, p = 0.3005). Median PFS was 7.21 months (95% CI: 6.36-8.04 months, I2 = 39.9%, p = 0.1554). The most common all-grade AEs were peripheral edema (45%) and nausea (43%). AEs of Grade 3 or higher, and serious AEs occurred in 30% and 34% of patients, respectively. In conclusion, osimertinib plus savolitinib demonstrates promising efficacy and a manageable safety profile in advanced, EGFR-TKI-resistant NSCLC with MET amplification; we strongly suggested this regimen as a future standard of care for patients with resistance, thereby advancing the optimization and development of precision treatment strategies for advanced NSCLC.",
-        "sentences": [
-          "MET amplification is a principal mechanism of acquired resistance to osimertinib in patients with epidermal growth factor receptor (EGFR)-mutated non-small cell lung cancer (NSCLC).",
-          "This meta-analysis evaluated the efficacy and safety of combining osimertinib with the MET inhibitor savolitinib in this population.",
-          "A systematic search of PubMed, Embase, and the Cochrane Library up to August 8, 2025, identified eligible studies.",
-          "Data on objective response rate (ORR), progression-free survival (PFS), and adverse events (AEs) were extracted and pooled.",
-          "Eleven studies from seven articles involving 632 patients were included.",
-          "The pooled ORR was 56% (95% Confidence Interval [CI]: 46%-66%, I2 = 68.7%, p = 0.0004) overall and 60% (95% CI: 47%-72%, I2 = 76.2%, p = 0.0001) in the MET-amplified subgroup.",
-          "Compared to other treatments, the combination improved ORR (risk ratio [RR] = 1.40, 95% CI: 1.05-1.86), with the greatest benefit in MET-amplified patients (RR = 1.74, 95% CI: 1.22-2.48, I2 = 6.7%, p = 0.3005).",
-          "Median PFS was 7.21 months (95% CI: 6.36-8.04 months, I2 = 39.9%, p = 0.1554).",
-          "The most common all-grade AEs were peripheral edema (45%) and nausea (43%).",
-          "AEs of Grade 3 or higher, and serious AEs occurred in 30% and 34% of patients, respectively.",
-          "In conclusion, osimertinib plus savolitinib demonstrates promising efficacy and a manageable safety profile in advanced, EGFR-TKI-resistant NSCLC with MET amplification; we strongly suggested this regimen as a future standard of care for patients with resistance, thereby advancing the optimization and development of precision treatment strategies for advanced NSCLC."
-        ],
-        "journal": "Int J Cancer",
-        "year": "2026",
-        "authors": [
-          "Xiong Y",
-          "Zhao YF",
-          "Zhang C",
-          "Luo Z"
-        ],
-        "doi": "10.1002/ijc.70834",
-        "publication_types": [
-          "Journal Article"
-        ],
-        "abstract_sha256": "50bbc9ae666dc78c09c15d177845306d5ab2d8a6240ae1f87ee6cc68cf784210",
-        "found_by": [
-          "main",
-          "second"
-        ],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43146868/"
-      },
-      "screening": {
-        "decision": "include",
-        "reason": "Meets all required criteria.",
-        "criteria": [
-          {
-            "id": "population",
-            "required": true,
-            "answer": "yes",
-            "sentence": 1,
-            "evidence": "MET amplification is a principal mechanism of acquired resistance to osimertinib in patients with epidermal growth factor receptor (EGFR)-mutated non-small cell lung cancer (NSCLC).",
-            "grounded": true
-          },
-          {
-            "id": "drug",
-            "required": true,
-            "answer": "yes",
-            "sentence": 2,
-            "evidence": "This meta-analysis evaluated the efficacy and safety of combining osimertinib with the MET inhibitor savolitinib in this population.",
-            "grounded": true
-          },
-          {
-            "id": "resistance",
-            "required": true,
-            "answer": "yes",
-            "sentence": 1,
-            "evidence": "MET amplification is a principal mechanism of acquired resistance to osimertinib in patients with epidermal growth factor receptor (EGFR)-mutated non-small cell lung cancer (NSCLC).",
-            "grounded": true
-          },
-          {
-            "id": "primary_data",
-            "required": false,
-            "answer": "no",
-            "sentence": 0,
-            "evidence": "Efficacy and Safety of Osimertinib Plus Savolitinib in Patients With EGFR-Mutated NSCLC: A Systematic Review and Meta-Analysis.",
-            "grounded": true
-          }
-        ],
-        "model": "groq/qwen/qwen3.8-27b"
-      },
-      "extraction": {
-        "fields": {
-          "mechanism": {
-            "value": "MET amplification",
-            "sentence": 1,
-            "quote": "MET amplification is a principal mechanism of acquired resistance to osimertinib"
-          },
-          "variant": {
-            "value": "MET amplification",
-            "sentence": 1,
-            "quote": "MET amplification"
-          },
-          "context": {
-            "value": "acquired resistance to osimertinib",
-            "sentence": 1,
-            "quote": "acquired resistance to osimertinib"
-          },
-          "drug": {
-            "value": "osimertinib plus savolitinib",
-            "sentence": 2,
-            "quote": "combining osimertinib with the MET inhibitor savolitinib"
-          },
-          "setting": {
-            "value": "advanced, EGFR-TKI-resistant NSCLC with MET amplification",
-            "sentence": 11,
-            "quote": "advanced, EGFR-TKI-resistant NSCLC with MET amplification"
-          },
-          "study_type": {
-            "value": "systematic review and meta-analysis",
-            "sentence": 2,
-            "quote": "This meta-analysis evaluated"
-          },
-          "n_patients": {
-            "value": "632",
-            "sentence": 5,
-            "quote": "632 patients"
-          },
-          "finding_type": {
-            "value": "treatment after resistance",
-            "sentence": 2,
-            "quote": "This meta-analysis evaluated the efficacy and safety of combining osimertinib with the MET inhibitor savolitinib in this population."
-          },
-          "key_finding": {
-            "value": "osimertinib plus savolitinib demonstrates promising efficacy and a manageable safety profile in advanced, EGFR-TKI-resistant NSCLC with MET amplification",
-            "sentence": 11,
-            "quote": "osimertinib plus savolitinib demonstrates promising efficacy and a manageable safety profile in advanced, EGFR-TKI-resistant NSCLC with MET amplification"
-          }
-        },
-        "model": "groq/qwen/qwen3.8-27b"
-      },
-      "summary": {
-        "text": "A systematic review and meta-analysis of 632 patients found that osimertinib plus savolitinib demonstrates promising efficacy and a manageable safety profile in advanced, EGFR-TKI-resistant NSCLC with MET amplification. This combination addresses acquired resistance to osimertinib driven by MET amplification.",
-        "model": "groq/qwen/qwen3.8-27b"
-      },
-      "code_checks": {
-        "fields": {
-          "mechanism": {
-            "passed": true,
-            "problems": []
-          },
-          "variant": {
-            "passed": true,
-            "problems": []
-          },
-          "context": {
-            "passed": true,
-            "problems": []
-          },
-          "drug": {
-            "passed": true,
-            "problems": []
-          },
-          "setting": {
-            "passed": true,
-            "problems": []
-          },
-          "study_type": {
-            "passed": true,
-            "problems": []
-          },
-          "n_patients": {
-            "passed": true,
-            "problems": []
-          },
-          "finding_type": {
-            "passed": true,
-            "problems": []
-          },
-          "key_finding": {
-            "passed": true,
-            "problems": []
-          }
-        },
-        "summary": {
-          "passed": true,
-          "problems": []
-        }
-      },
-      "model_check": {
-        "claims": [
-          {
-            "kind": "field",
-            "id": "mechanism",
-            "text": "mechanism: MET amplification",
-            "verdict": "supported",
-            "evidence": "MET amplification is a principal mechanism of acquired resistance to osimertinib in patients with epidermal growth factor receptor (EGFR)-mutated non-small cell lung cancer (NSCLC)."
-          },
-          {
-            "kind": "field",
-            "id": "variant",
-            "text": "variant: MET amplification",
-            "verdict": "supported",
-            "evidence": "MET amplification is a principal mechanism of acquired resistance to osimertinib in patients with epidermal growth factor receptor (EGFR)-mutated non-small cell lung cancer (NSCLC)."
-          },
-          {
-            "kind": "field",
-            "id": "context",
-            "text": "context: acquired resistance to osimertinib",
-            "verdict": "supported",
-            "evidence": "MET amplification is a principal mechanism of acquired resistance to osimertinib in patients with epidermal growth factor receptor (EGFR)-mutated non-small cell lung cancer (NSCLC)."
-          },
-          {
-            "kind": "field",
-            "id": "drug",
-            "text": "drug: osimertinib plus savolitinib",
-            "verdict": "supported",
-            "evidence": "This meta-analysis evaluated the efficacy and safety of combining osimertinib with the MET inhibitor savolitinib in this population."
-          },
-          {
-            "kind": "field",
-            "id": "setting",
-            "text": "setting: advanced, EGFR-TKI-resistant NSCLC with MET amplification",
-            "verdict": "supported",
-            "evidence": "In conclusion, osimertinib plus savolitinib demonstrates promising efficacy and a manageable safety profile in advanced, EGFR-TKI-resistant NSCLC with MET amplification; we strongly suggested this regimen as a future standard of care for patients with resistance, thereby advancing the optimization and development of precision treatment strategies for advanced NSCLC."
-          },
-          {
-            "kind": "field",
-            "id": "study_type",
-            "text": "study_type: systematic review and meta-analysis (classification)",
-            "verdict": "supported",
-            "evidence": "This meta-analysis evaluated the efficacy and safety of combining osimertinib with the MET inhibitor savolitinib in this population."
-          },
-          {
-            "kind": "field",
-            "id": "n_patients",
-            "text": "n_patients: 632",
-            "verdict": "supported",
-            "evidence": "Eleven studies from seven articles involving 632 patients were included."
-          },
-          {
-            "kind": "field",
-            "id": "finding_type",
-            "text": "finding_type: treatment after resistance (classification)",
-            "verdict": "supported",
-            "evidence": "This meta-analysis evaluated the efficacy and safety of combining osimertinib with the MET inhibitor savolitinib in this population."
-          },
-          {
-            "kind": "field",
-            "id": "key_finding",
-            "text": "key_finding: osimertinib plus savolitinib demonstrates promising efficacy and a manageable safety profile in advanced, EGFR-TKI-resistant NSCLC with MET amplification",
-            "verdict": "supported",
-            "evidence": "In conclusion, osimertinib plus savolitinib demonstrates promising efficacy and a manageable safety profile in advanced, EGFR-TKI-resistant NSCLC with MET amplification; we strongly suggested this regimen as a future standard of care for patients with resistance, thereby advancing the optimization and development of precision treatment strategies for advanced NSCLC."
-          },
-          {
-            "kind": "summary",
-            "id": "summary 1",
-            "text": "A systematic review and meta-analysis of 632 patients found that osimertinib plus savolitinib demonstrates promising efficacy and a manageable safety profile in advanced, EGFR-TKI-resistant NSCLC with MET amplification.",
-            "verdict": "supported",
-            "evidence": "In conclusion, osimertinib plus savolitinib demonstrates promising efficacy and a manageable safety profile in advanced, EGFR-TKI-resistant NSCLC with MET amplification; we strongly suggested this regimen as a future standard of care for patients with resistance, thereby advancing the optimization and development of precision treatment strategies for advanced NSCLC."
-          },
-          {
-            "kind": "summary",
-            "id": "summary 2",
-            "text": "This combination addresses acquired resistance to osimertinib driven by MET amplification.",
-            "verdict": "supported",
-            "evidence": "In conclusion, osimertinib plus savolitinib demonstrates promising efficacy and a manageable safety profile in advanced, EGFR-TKI-resistant NSCLC with MET amplification; we strongly suggested this regimen as a future standard of care for patients with resistance, thereby advancing the optimization and development of precision treatment strategies for advanced NSCLC."
-          }
-        ],
-        "omitted": [],
-        "model": "groq/openai/gpt-oss-120b"
-      },
-      "check_stamp": "groq/openai/gpt-oss-120b:dc5c5257c358",
-      "route": {
-        "outcome": "review",
-        "reasons": [
-          "Sent to a reviewer by policy: finding type is “treatment after resistance”."
-        ],
-        "problems": 0,
-        "notes": []
-      }
-    },
-    {
-      "paper": {
         "pmid": "43169315",
         "title": "Structural and Enzyme Kinetic Basis Underpinning the Activity of 4-Anilinoquinazoline-Based Fourth-Generation EGFR Inhibitors.",
         "abstract": "Acquired resistance to epidermal growth factor receptor (EGFR) tyrosine kinase inhibitors (TKIs) remains a major challenge in the treatment of EGFR mutant non-small cell lung cancer (NSCLC). The EGFR gatekeeper mutation T790M confers resistance to first-generation EGFR inhibitors that act through ATP competition by increasing the affinity of the kinase for ATP. Third-generation inhibitors partially overcome this limitation by forming a covalent bond with Cys797, thereby enhancing their ability to compete with ATP; however, the C797S mutation abolishes this covalent interaction and leads to renewed drug resistance. To overcome C797S-mediated resistance, a range of so-called fourth-generation inhibitors have been developed, some of which retain the classical 4-anilinoquinazoline scaffold. In this study, we compared the potencies of two such candidate compounds, BDTX-1535 and WSD0922, together with first- and second-generation inhibitors that also share the 4-anilinoquinazoline scaffold, in clinically relevant cell models harboring EGFR C797S with or without T790M mutation. By combining the experimentally determined structure of EGFR/BDTX-1535 complex, molecular docking models of WSD0922, and analysis of the effects of the C797S mutation on EGFR kinase kinetics, we sought to explore structural and enzymatic factors associated with differences in inhibitor potency. These findings provide comparative insight into the behavior of 4-anilinoquinazoline-based EGFR inhibitors and may help guide subsequent inhibitor optimization.",
@@ -2576,108 +2633,13 @@
         ],
         "problems": 0
       }
-    },
-    {
-      "paper": {
-        "pmid": "43149493",
-        "title": "High-dose furmonertinib and intraventricular pemetrexed for leptomeningeal metastases from EGFR-mutant NSCLC after third-generation EGFR-TKI failure: a phase II trial.",
-        "abstract": "Background: Leptomeningeal metastasis (LM) after third-generation epidermal growth factor receptor (EGFR) tyrosine kinase inhibitor (TKI) resistance in EGFR-mutant non-small-cell lung cancer (NSCLC) has a poor prognosis and no standard therapy. This study evaluated high-dose furmonertinib plus intraventricular pemetrexed in this setting. Patients and methods: In this single-arm phase II study, 40 patients with EGFR-mutant NSCLC and LM that progressed on third-generation EGFR-TKIs were enrolled. Treatment comprised furmonertinib 160 mg once daily plus intraventricular pemetrexed via an Ommaya reservoir. Primary endpoints were intracranial progression-free survival (iPFS) and intracranial objective response rate. Secondary endpoints included overall survival (OS) and intracranial disease control rate. Circulating tumor DNA (ctDNA) in cerebrospinal fluid (CSF) and plasma was analyzed longitudinally. Results: The combination therapy demonstrated promising efficacy. The median iPFS was 9.56 months [95% confidence interval (CI) 7.25-11.88], and the median OS was 15.41 months (95% CI 12.72-18.10). The intracranial objective response rate was 42.5%, and the intracranial disease control rate was 87.5%. The safety profile was manageable; myelosuppression (37.5%) and nausea (22.5%) were the most common adverse events. CSF ctDNA exhibited superior sensitivity compared with plasma (somatic mutation detection rates: 100% versus 37.8%). In this exploratory analysis, a baseline CSF maximum variant allele frequency >0.5 was associated with significantly shorter iPFS [6.2 versus 12.1 months; hazard ratio (HR) = 2.48, P = 0.024] and OS (10.5 versus 19.8 months; HR = 3.12, P = 0.0039). Conclusions: High-dose furmonertinib plus intraventricular pemetrexed showed promising activity in patients with EGFR-mutant NSCLC and LM after third-generation TKI failure. CSF ctDNA analysis offers a highly sensitive prognostic tool, supporting its clinical utility in disease monitoring.",
-        "sentences": [
-          "Background: Leptomeningeal metastasis (LM) after third-generation epidermal growth factor receptor (EGFR) tyrosine kinase inhibitor (TKI) resistance in EGFR-mutant non-small-cell lung cancer (NSCLC) has a poor prognosis and no standard therapy.",
-          "This study evaluated high-dose furmonertinib plus intraventricular pemetrexed in this setting.",
-          "Patients and methods: In this single-arm phase II study, 40 patients with EGFR-mutant NSCLC and LM that progressed on third-generation EGFR-TKIs were enrolled.",
-          "Treatment comprised furmonertinib 160 mg once daily plus intraventricular pemetrexed via an Ommaya reservoir.",
-          "Primary endpoints were intracranial progression-free survival (iPFS) and intracranial objective response rate.",
-          "Secondary endpoints included overall survival (OS) and intracranial disease control rate.",
-          "Circulating tumor DNA (ctDNA) in cerebrospinal fluid (CSF) and plasma was analyzed longitudinally.",
-          "Results: The combination therapy demonstrated promising efficacy.",
-          "The median iPFS was 9.56 months [95% confidence interval (CI) 7.25-11.88], and the median OS was 15.41 months (95% CI 12.72-18.10).",
-          "The intracranial objective response rate was 42.5%, and the intracranial disease control rate was 87.5%.",
-          "The safety profile was manageable; myelosuppression (37.5%) and nausea (22.5%) were the most common adverse events.",
-          "CSF ctDNA exhibited superior sensitivity compared with plasma (somatic mutation detection rates: 100% versus 37.8%).",
-          "In this exploratory analysis, a baseline CSF maximum variant allele frequency >0.5 was associated with significantly shorter iPFS [6.2 versus 12.1 months; hazard ratio (HR) = 2.48, P = 0.024] and OS (10.5 versus 19.8 months; HR = 3.12, P = 0.0039).",
-          "Conclusions: High-dose furmonertinib plus intraventricular pemetrexed showed promising activity in patients with EGFR-mutant NSCLC and LM after third-generation TKI failure.",
-          "CSF ctDNA analysis offers a highly sensitive prognostic tool, supporting its clinical utility in disease monitoring."
-        ],
-        "journal": "ESMO Open",
-        "year": "2026",
-        "authors": [
-          "Xie Y",
-          "Xu T",
-          "Peng L",
-          "Liu N",
-          "Xu S",
-          "Cheng W",
-          "Wang X",
-          "Fang H",
-          "Chen M",
-          "Yu C",
-          "Zhang Y",
-          "Fang S"
-        ],
-        "doi": "10.1016/j.esmoop.2026.108659",
-        "publication_types": [
-          "Journal Article"
-        ],
-        "abstract_sha256": "a75ceb6a69b912a1b6931f7603257c4b0969973107e6e99efb8ad91db74ce2c6",
-        "found_by": [
-          "second"
-        ],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43149493/"
-      },
-      "screening": {
-        "decision": "exclude",
-        "reason": "Does not meet: drug.",
-        "criteria": [
-          {
-            "id": "population",
-            "required": true,
-            "answer": "yes",
-            "sentence": 3,
-            "evidence": "Patients and methods: In this single-arm phase II study, 40 patients with EGFR-mutant NSCLC and LM that progressed on third-generation EGFR-TKIs were enrolled.",
-            "grounded": true
-          },
-          {
-            "id": "drug",
-            "required": true,
-            "answer": "no",
-            "sentence": 4,
-            "evidence": "Treatment comprised furmonertinib 160 mg once daily plus intraventricular pemetrexed via an Ommaya reservoir.",
-            "grounded": true
-          },
-          {
-            "id": "resistance",
-            "required": true,
-            "answer": "yes",
-            "sentence": 3,
-            "evidence": "Patients and methods: In this single-arm phase II study, 40 patients with EGFR-mutant NSCLC and LM that progressed on third-generation EGFR-TKIs were enrolled.",
-            "grounded": true
-          },
-          {
-            "id": "primary_data",
-            "required": false,
-            "answer": "yes",
-            "sentence": 3,
-            "evidence": "Patients and methods: In this single-arm phase II study, 40 patients with EGFR-mutant NSCLC and LM that progressed on third-generation EGFR-TKIs were enrolled.",
-            "grounded": true
-          }
-        ],
-        "model": "groq/qwen/qwen3.8-27b"
-      },
-      "route": {
-        "outcome": "excluded",
-        "reasons": [
-          "Does not meet: drug."
-        ],
-        "problems": 0
-      }
     }
   ],
   "misses": {
     "capture_recapture": {
       "primary": 8,
-      "secondary": 6,
-      "both": 5,
+      "secondary": 5,
+      "both": 4,
       "found": 9,
       "only_secondary": [
         "43169315"
@@ -2685,23 +2647,24 @@
       "only_primary": [
         "43157105",
         "43159992",
-        "43173436"
+        "43173436",
+        "43182571"
       ],
-      "estimate": 9.5,
+      "estimate": 9.8,
       "low": 9,
-      "high": 11,
-      "missed": 0,
+      "high": 12,
+      "missed": 1,
       "note": "Assumes the two searches find papers independently. They are built from different terms for that reason, but some dependence remains, which makes the estimate a lower bound."
     },
     "audit_sample": [
-      "43149493",
       "43163036",
-      "43166776"
+      "43166776",
+      "43184808"
     ]
   },
   "audit": {
-    "started": "2026-12-13T19:58:32+00:00",
-    "finished": "2026-12-13T19:58:33+00:00",
+    "started": "2026-12-14T22:46:09+00:00",
+    "finished": "2026-12-14T22:47:02+00:00",
     "litwatch_version": "0.1.0",
     "python": "3.12.16",
     "writer_model": "groq/qwen/qwen3.8-27b",
