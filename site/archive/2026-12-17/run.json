@@ -1,0 +1,2471 @@
+{
+  "run_id": "egfr-osimertinib-resistance-2026-12-17-114321",
+  "topic": {
+    "id": "egfr-osimertinib-resistance",
+    "name": "EGFR-mutant lung cancer: resistance to osimertinib",
+    "question": "New evidence on how EGFR-mutant non-small cell lung cancer becomes resistant to osimertinib, how often each mechanism occurs, and what works after resistance.",
+    "primary_query": "(EGFR[tiab] OR \"ErbB Receptors\"[mh]) AND (osimertinib[tiab] OR AZD9291[tiab] OR Tagrisso[tiab]) AND resistan*[tiab]",
+    "secondary_query": "(\"Drug Resistance, Neoplasm\"[mh] OR \"acquired resistance\"[tiab] OR \"disease progression\"[tiab] OR progressed[tiab]) AND (\"third-generation\"[tiab] OR \"third generation\"[tiab] OR T790M[tiab] OR C797S[tiab] OR \"EGFR-TKI\"[tiab] OR \"EGFR TKI\"[tiab]) AND (NSCLC[tiab] OR \"lung cancer\"[tiab] OR \"lung adenocarcinoma\"[tiab])",
+    "criteria": [
+      {
+        "id": "population",
+        "required": true,
+        "text": "Concerns EGFR-mutant non-small cell lung cancer: patients, tumour samples, cell lines or animal models."
+      },
+      {
+        "id": "drug",
+        "required": true,
+        "text": "Involves osimertinib (also called AZD9291 or Tagrisso), alone or in combination."
+      },
+      {
+        "id": "resistance",
+        "required": true,
+        "text": "Reports on resistance to osimertinib: a mechanism, how often a mechanism occurs, or treatment after resistance."
+      },
+      {
+        "id": "primary_data",
+        "required": false,
+        "text": "Reports original data (trial, cohort, case report, laboratory study) rather than being only a review, editorial or guideline."
+      }
+    ],
+    "fields": [
+      {
+        "id": "mechanism",
+        "text": "The resistance mechanism the paper describes, genetic or not, in the paper's words, e.g. MET amplification, ERK/GATAD2A/SAA1 axis, histological transformation."
+      },
+      {
+        "id": "variant",
+        "text": "Specific genetic alteration(s) reported, as written in the paper, e.g. EGFR C797S, MET amplification. Null if the mechanism is not a genetic alteration."
+      },
+      {
+        "id": "context",
+        "text": "Context of the alteration, e.g. in cis or in trans with T790M, co-occurring alterations."
+      },
+      {
+        "id": "drug",
+        "text": "Drug or combination studied."
+      },
+      {
+        "id": "setting",
+        "text": "Treatment line or setting, e.g. first-line osimertinib, after progression."
+      },
+      {
+        "id": "study_type",
+        "kind": "judgement",
+        "text": "Study design, e.g. retrospective cohort, phase 2 trial, case report, cell-line study."
+      },
+      {
+        "id": "n_patients",
+        "text": "Number of patients, if stated. Digits only."
+      },
+      {
+        "id": "finding_type",
+        "kind": "category",
+        "values": [
+          "resistance mechanism",
+          "mechanism frequency",
+          "treatment after resistance",
+          "other"
+        ],
+        "text": "What kind of finding the paper reports. Exactly one of the allowed values."
+      },
+      {
+        "id": "key_finding",
+        "text": "The main result in one sentence, staying as close to the paper's wording as possible."
+      }
+    ],
+    "high_impact": {
+      "field": "finding_type",
+      "values": [
+        "treatment after resistance"
+      ],
+      "why": "A result on what to give after resistance can change treatment, so a person always reads it. Mechanism papers are checked like any other and reach a person when a check fails."
+    },
+    "synonyms": {
+      "osimertinib": [
+        "AZD9291",
+        "Tagrisso"
+      ],
+      "non-small cell lung cancer": [
+        "NSCLC",
+        "lung adenocarcinoma"
+      ]
+    }
+  },
+  "window": {
+    "start": "2026-12-11",
+    "end": "2026-12-17"
+  },
+  "searches": {
+    "main": {
+      "query": "(EGFR[tiab] OR \"ErbB Receptors\"[mh]) AND (osimertinib[tiab] OR AZD9291[tiab] OR Tagrisso[tiab]) AND resistan*[tiab]",
+      "pmids": [
+        "43190510",
+        "43190313",
+        "43186908",
+        "43186872",
+        "43184808",
+        "43182571",
+        "43173436",
+        "43172360",
+        "43168808"
+      ]
+    },
+    "second": {
+      "query": "(\"Drug Resistance, Neoplasm\"[mh] OR \"acquired resistance\"[tiab] OR \"disease progression\"[tiab] OR progressed[tiab]) AND (\"third-generation\"[tiab] OR \"third generation\"[tiab] OR T790M[tiab] OR C797S[tiab] OR \"EGFR-TKI\"[tiab] OR \"EGFR TKI\"[tiab]) AND (NSCLC[tiab] OR \"lung cancer\"[tiab] OR \"lung adenocarcinoma\"[tiab])",
+      "pmids": [
+        "43188864",
+        "43186908",
+        "43186872",
+        "43173436",
+        "43172360",
+        "43169315",
+        "43168808"
+      ]
+    }
+  },
+  "entries": [
+    {
+      "paper": {
+        "pmid": "43190510",
+        "title": "TP53 hotspot mutations R248Q and R273H promote EGFR-TKI resistance in LUAD through the HIF-1α/GLUT1 axis.",
+        "abstract": "Background: Resistance to EGFR tyrosine kinase inhibitor (EGFR-TKI) therapy is a major challenge in lung adenocarcinoma (LUAD). Concurrent TP53 mutations are common and associated with poor outcomes, but how TP53 mutants promote EGFR-TKI resistance and whether they create actionable vulnerabilities remain unclear. Methods: We analyzed associations of TP53 mutations with progression-free survival (PFS) and overall survival (OS) in 459 patients with EGFR-mutant (EGFRmut) LUAD, using Kaplan-Meier and Cox models from the initiation of the first EGFR-TKI. Multivariable Cox models adjusted for clinical variables and EGFR-TKI agent/generation and treatment line. Candidate discovery used a transcriptomic filtering pipeline comparing EGFRmut/TP53 mutant (TP53mut) versus EGFRmut/TP53 wild-type (TP53wt) tumours, followed by intersection with a literature-curated EGFR-relevant gene set to identify 47 candidates. SLC2A1/GLUT1 was functionally tested in isogenic models carrying TP53WT, TP53R248Q or TP53R273H. EGFR-TKI responses and metabolic phenotypes were quantified. Causality was assessed by CRISPRi silencing of SLC2A1 with GLUT1 rescue and by pathway perturbation (HIF1A knockdown with GLUT1 overexpression). Drug response phenotypes were confirmed using metabolism-independent viability and clonogenic assays. In vivo, BAY-876 plus osimertinib was tested in TP53R248Q xenografts. Results: TP53 mutations were detected in 67.8% of EGFRmut LUAD and were associated with worse PFS (adjusted hazard ratio [HR] = 2.097, 95% confidence interval [CI] 1.658-2.652, p < .001) and OS (adjusted HR = 2.314, 95% CI 1.714-3.125, p < .001), including the stage IV first-line subgroup. Mechanistically, p53R248Q and p53R273H stabilized hypoxia-inducible factor-1 alpha (HIF-1α), upregulated SLC2A1/GLUT1, and increased energy metabolism, reducing sensitivity to osimertinib and gefitinib. CRISPRi silencing of SLC2A1 and BAY-876 treatment impaired TP53R248Q- and TP53R273H-associated metabolic remodelling and EGFR-TKI resistance; GLUT1 reintroduction rescued these phenotypes, including partial rescue of HIF1A-perturbation effects. BAY-876 synergized with osimertinib and enhanced antitumour activity in p53R248Q xenografts. Conclusions: TP53R248Q and TP53R273H promote EGFR-TKI resistance through a p53-HIF-1α-GLUT1 axis, supporting GLUT1 as a therapeutically actionable metabolic dependency. Highlights: TP53 co-mutation is associated with poorer survival in EGFR tyrosine kinase inhibitor (EGFR-TKI)-treated, EGFR-mutant lung adenocarcinoma. p53 mutants R248Q and R273H stabilize hypoxia-inducible factor-1 alpha (HIF-1α), increasing GLUT1 expression and glycolysis. Genetic silencing and rescue establish GLUT1 as a mediator of EGFR-TKI resistance. BAY-876 enhances osimertinib activity in cells expressing either mutant and in R248Q xenografts.",
+        "sentences": [
+          "Background: Resistance to EGFR tyrosine kinase inhibitor (EGFR-TKI) therapy is a major challenge in lung adenocarcinoma (LUAD).",
+          "Concurrent TP53 mutations are common and associated with poor outcomes, but how TP53 mutants promote EGFR-TKI resistance and whether they create actionable vulnerabilities remain unclear.",
+          "Methods: We analyzed associations of TP53 mutations with progression-free survival (PFS) and overall survival (OS) in 459 patients with EGFR-mutant (EGFRmut) LUAD, using Kaplan-Meier and Cox models from the initiation of the first EGFR-TKI.",
+          "Multivariable Cox models adjusted for clinical variables and EGFR-TKI agent/generation and treatment line.",
+          "Candidate discovery used a transcriptomic filtering pipeline comparing EGFRmut/TP53 mutant (TP53mut) versus EGFRmut/TP53 wild-type (TP53wt) tumours, followed by intersection with a literature-curated EGFR-relevant gene set to identify 47 candidates.",
+          "SLC2A1/GLUT1 was functionally tested in isogenic models carrying TP53WT, TP53R248Q or TP53R273H.",
+          "EGFR-TKI responses and metabolic phenotypes were quantified.",
+          "Causality was assessed by CRISPRi silencing of SLC2A1 with GLUT1 rescue and by pathway perturbation (HIF1A knockdown with GLUT1 overexpression).",
+          "Drug response phenotypes were confirmed using metabolism-independent viability and clonogenic assays.",
+          "In vivo, BAY-876 plus osimertinib was tested in TP53R248Q xenografts.",
+          "Results: TP53 mutations were detected in 67.8% of EGFRmut LUAD and were associated with worse PFS (adjusted hazard ratio [HR] = 2.097, 95% confidence interval [CI] 1.658-2.652, p < .001) and OS (adjusted HR = 2.314, 95% CI 1.714-3.125, p < .001), including the stage IV first-line subgroup.",
+          "Mechanistically, p53R248Q and p53R273H stabilized hypoxia-inducible factor-1 alpha (HIF-1α), upregulated SLC2A1/GLUT1, and increased energy metabolism, reducing sensitivity to osimertinib and gefitinib.",
+          "CRISPRi silencing of SLC2A1 and BAY-876 treatment impaired TP53R248Q- and TP53R273H-associated metabolic remodelling and EGFR-TKI resistance; GLUT1 reintroduction rescued these phenotypes, including partial rescue of HIF1A-perturbation effects.",
+          "BAY-876 synergized with osimertinib and enhanced antitumour activity in p53R248Q xenografts.",
+          "Conclusions: TP53R248Q and TP53R273H promote EGFR-TKI resistance through a p53-HIF-1α-GLUT1 axis, supporting GLUT1 as a therapeutically actionable metabolic dependency.",
+          "Highlights: TP53 co-mutation is associated with poorer survival in EGFR tyrosine kinase inhibitor (EGFR-TKI)-treated, EGFR-mutant lung adenocarcinoma. p53 mutants R248Q and R273H stabilize hypoxia-inducible factor-1 alpha (HIF-1α), increasing GLUT1 expression and glycolysis.",
+          "Genetic silencing and rescue establish GLUT1 as a mediator of EGFR-TKI resistance.",
+          "BAY-876 enhances osimertinib activity in cells expressing either mutant and in R248Q xenografts."
+        ],
+        "journal": "Clin Transl Med",
+        "year": "2026",
+        "authors": [
+          "Zhao Y",
+          "Fu J",
+          "Liu Q",
+          "Yan J",
+          "Wang L",
+          "Liu Y",
+          "Huang Z",
+          "Liu L",
+          "Ren Y",
+          "Gu R",
+          "Zhang X",
+          "Fan T",
+          "Cang S"
+        ],
+        "doi": "10.1002/ctm2.70945",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "abstract_sha256": "f5c6b13da0b29b8e976538d6ddd4a77c96345fb13456ae8fc6d260652d45c075",
+        "found_by": [
+          "main"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43190510/"
+      },
+      "screening": {
+        "decision": "include",
+        "reason": "Meets all required criteria.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "Methods: We analyzed associations of TP53 mutations with progression-free survival (PFS) and overall survival (OS) in 459 patients with EGFR-mutant (EGFRmut) LUAD, using Kaplan-Meier and Cox models from the initiation of the first EGFR-TKI.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "yes",
+            "sentence": 10,
+            "evidence": "In vivo, BAY-876 plus osimertinib was tested in TP53R248Q xenografts.",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "yes",
+            "sentence": 12,
+            "evidence": "Mechanistically, p53R248Q and p53R273H stabilized hypoxia-inducible factor-1 alpha (HIF-1α), upregulated SLC2A1/GLUT1, and increased energy metabolism, reducing sensitivity to osimertinib and gefitinib.",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "Methods: We analyzed associations of TP53 mutations with progression-free survival (PFS) and overall survival (OS) in 459 patients with EGFR-mutant (EGFRmut) LUAD, using Kaplan-Meier and Cox models from the initiation of the first EGFR-TKI.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "extraction": {
+        "fields": {
+          "mechanism": {
+            "value": "p53-HIF-1α-GLUT1 axis",
+            "sentence": 15,
+            "quote": "TP53R248Q and TP53R273H promote EGFR-TKI resistance through a p53-HIF-1α-GLUT1 axis"
+          },
+          "variant": {
+            "value": "TP53R248Q and TP53R273H",
+            "sentence": 15,
+            "quote": "TP53R248Q and TP53R273H"
+          },
+          "context": {
+            "value": "concurrent with EGFR-mutant (EGFRmut) LUAD",
+            "sentence": 3,
+            "quote": "459 patients with EGFR-mutant (EGFRmut) LUAD"
+          },
+          "drug": {
+            "value": "BAY-876 plus osimertinib",
+            "sentence": 10,
+            "quote": "BAY-876 plus osimertinib"
+          },
+          "setting": {
+            "value": "first-line",
+            "sentence": 11,
+            "quote": "stage IV first-line subgroup"
+          },
+          "study_type": {
+            "value": "retrospective cohort and functional studies",
+            "sentence": 3,
+            "quote": "We analyzed associations of TP53 mutations with progression-free survival (PFS) and overall survival (OS) in 459 patients with EGFR-mutant (EGFRmut) LUAD"
+          },
+          "n_patients": {
+            "value": "459",
+            "sentence": 3,
+            "quote": "459 patients"
+          },
+          "finding_type": {
+            "value": "resistance mechanism",
+            "sentence": 15,
+            "quote": "TP53R248Q and TP53R273H promote EGFR-TKI resistance through a p53-HIF-1α-GLUT1 axis"
+          },
+          "key_finding": {
+            "value": "TP53R248Q and TP53R273H promote EGFR-TKI resistance through a p53-HIF-1α-GLUT1 axis, supporting GLUT1 as a therapeutically actionable metabolic dependency.",
+            "sentence": 15,
+            "quote": "TP53R248Q and TP53R273H promote EGFR-TKI resistance through a p53-HIF-1α-GLUT1 axis, supporting GLUT1 as a therapeutically actionable metabolic dependency."
+          }
+        },
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "summary": {
+        "text": "In a retrospective cohort of 459 patients with first-line EGFR-mutant lung adenocarcinoma, TP53R248Q and TP53R273H variants were identified as drivers of EGFR-TKI resistance via the p53-HIF-1α-GLUT1 axis. Functional studies further support GLUT1 as a therapeutically actionable metabolic dependency, with BAY-876 plus osimertinib evaluated in this context.",
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "code_checks": {
+        "fields": {
+          "mechanism": {
+            "passed": true,
+            "problems": []
+          },
+          "variant": {
+            "passed": true,
+            "problems": []
+          },
+          "context": {
+            "passed": true,
+            "problems": []
+          },
+          "drug": {
+            "passed": true,
+            "problems": []
+          },
+          "setting": {
+            "passed": true,
+            "problems": []
+          },
+          "study_type": {
+            "passed": true,
+            "problems": []
+          },
+          "n_patients": {
+            "passed": true,
+            "problems": []
+          },
+          "finding_type": {
+            "passed": true,
+            "problems": []
+          },
+          "key_finding": {
+            "passed": true,
+            "problems": []
+          }
+        },
+        "summary": {
+          "passed": true,
+          "problems": []
+        }
+      },
+      "model_check": {
+        "claims": [
+          {
+            "kind": "field",
+            "id": "mechanism",
+            "text": "mechanism: p53-HIF-1α-GLUT1 axis",
+            "verdict": "supported",
+            "evidence": "Conclusions: TP53R248Q and TP53R273H promote EGFR-TKI resistance through a p53-HIF-1α-GLUT1 axis, supporting GLUT1 as a therapeutically actionable metabolic dependency."
+          },
+          {
+            "kind": "field",
+            "id": "variant",
+            "text": "variant: TP53R248Q and TP53R273H",
+            "verdict": "supported",
+            "evidence": "TP53 hotspot mutations R248Q and R273H promote EGFR-TKI resistance in LUAD through the HIF-1α/GLUT1 axis."
+          },
+          {
+            "kind": "field",
+            "id": "context",
+            "text": "context: concurrent with EGFR-mutant (EGFRmut) LUAD",
+            "verdict": "supported",
+            "evidence": "Methods: We analyzed associations of TP53 mutations with progression-free survival (PFS) and overall survival (OS) in 459 patients with EGFR-mutant (EGFRmut) LUAD, using Kaplan-Meier and Cox models from the initiation of the first EGFR-TKI."
+          },
+          {
+            "kind": "field",
+            "id": "drug",
+            "text": "drug: BAY-876 plus osimertinib",
+            "verdict": "supported",
+            "evidence": "In vivo, BAY-876 plus osimertinib was tested in TP53R248Q xenografts."
+          },
+          {
+            "kind": "field",
+            "id": "setting",
+            "text": "setting: first-line",
+            "verdict": "supported",
+            "evidence": "Results: TP53 mutations were detected in 67.8% of EGFRmut LUAD and were associated with worse PFS (adjusted hazard ratio [HR] = 2.097, 95% confidence interval [CI] 1.658-2.652, p < .001) and OS (adjusted HR = 2.314, 95% CI 1.714-3.125, p < .001), including the stage IV first-line subgroup."
+          },
+          {
+            "kind": "field",
+            "id": "study_type",
+            "text": "study_type: retrospective cohort and functional studies (classification)",
+            "verdict": "supported",
+            "evidence": "Methods: We analyzed associations of TP53 mutations with progression-free survival (PFS) and overall survival (OS) in 459 patients with EGFR-mutant (EGFRmut) LUAD, using Kaplan-Meier and Cox models from the initiation of the first EGFR-TKI."
+          },
+          {
+            "kind": "field",
+            "id": "n_patients",
+            "text": "n_patients: 459",
+            "verdict": "supported",
+            "evidence": "Methods: We analyzed associations of TP53 mutations with progression-free survival (PFS) and overall survival (OS) in 459 patients with EGFR-mutant (EGFRmut) LUAD, using Kaplan-Meier and Cox models from the initiation of the first EGFR-TKI."
+          },
+          {
+            "kind": "field",
+            "id": "finding_type",
+            "text": "finding_type: resistance mechanism (classification)",
+            "verdict": "supported",
+            "evidence": "Mechanistically, p53R248Q and p53R273H stabilized hypoxia-inducible factor-1 alpha (HIF-1α), upregulated SLC2A1/GLUT1, and increased energy metabolism, reducing sensitivity to osimertinib and gefitinib."
+          },
+          {
+            "kind": "field",
+            "id": "key_finding",
+            "text": "key_finding: TP53R248Q and TP53R273H promote EGFR-TKI resistance through a p53-HIF-1α-GLUT1 axis, supporting GLUT1 as a therapeutically actionable metabolic dependency.",
+            "verdict": "supported",
+            "evidence": "Conclusions: TP53R248Q and TP53R273H promote EGFR-TKI resistance through a p53-HIF-1α-GLUT1 axis, supporting GLUT1 as a therapeutically actionable metabolic dependency."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 1",
+            "text": "In a retrospective cohort of 459 patients with first-line EGFR-mutant lung adenocarcinoma, TP53R248Q and TP53R273H variants were identified as drivers of EGFR-TKI resistance via the p53-HIF-1α-GLUT1 axis.",
+            "verdict": "beyond",
+            "evidence": null
+          },
+          {
+            "kind": "summary",
+            "id": "summary 2",
+            "text": "Functional studies further support GLUT1 as a therapeutically actionable metabolic dependency, with BAY-876 plus osimertinib evaluated in this context.",
+            "verdict": "supported",
+            "evidence": "CRISPRi silencing of SLC2A1 and BAY-876 treatment impaired TP53R248Q- and TP53R273H-associated metabolic remodelling and EGFR-TKI resistance; GLUT1 reintroduction rescued these phenotypes, including partial rescue of HIF1A-perturbation effects."
+          }
+        ],
+        "omitted": [],
+        "model": "groq/openai/gpt-oss-120b"
+      },
+      "check_stamp": "groq/openai/gpt-oss-120b:dc5c5257c358",
+      "route": {
+        "outcome": "review",
+        "reasons": [
+          "Summary sentence 1: the second model could not find this in the abstract."
+        ],
+        "problems": 1,
+        "notes": []
+      }
+    },
+    {
+      "paper": {
+        "pmid": "43190313",
+        "title": "Cuproptosis enhances the POLQ/BRCA1-mediated synthetic lethality to overcome acquired resistance to osimertinib in lung cancer.",
+        "abstract": "Acquired resistance to osimertinib remains a major obstacle in EGFR-mutant NSCLC. Synthetic lethality targeting the POLQ/BRCAl axis has emerged as a promising strategy to exploit DNA repair vulnerabilities in cancer, while cuproptosis-a recently identified copper-dependent cell death pathway-offers a distinct therapeutic avenue separate from conventional apoptosis. However, the relationship between synthetic lethality and cuproptosis remains entirely unexplored. Furthermore, whether these two mechanisms can effectively overcome osimertinib resistance has not yet been investigated. Herein, we engineered a hyaluronic acid-functionalized nanoparticle (HA@Cu@ART@siRNA) co-delivering the POLQ inhibitor ART558 and BRCA1-targeting siRNA, evaluating its anti-resistance efficacy in osimertinib-resistant H1975 cells (ODR) and xenograft models. The HA@Cu@ART@siRNA nanoparticle potently suppressed viability, migration, and tumor growth in resistant settings via the synthetic lethality induced by POLQ inhibitor ART558 and BRCA1-targeted siRNA, combined with the cuproptosis mechanism. More critically, the released Cu2+ actively induced cuproptosis-evidenced by DLAT downregulation and FDX1 upregulation-triggering a robust ROS burst by inducing mitochondrial dysfunction, which markedly exacerbated DNA double-strand breaks (γH2AX accumulation) to enhance synthetic lethality. Copper chelation with tetrathiomolybdate reversed cuproptosis markers, diminished ROS and γH2AX levels, and rescued the viability of osimertinib-resistant cells, further demonstrating that cuproptosis potentiates rather than merely accompanies synthetic lethality for reversing osimertinib resistance. Overall, the HA@Cu@ART@siRNA nanoparticle overcomes osimertinib resistance by leveraging cuproptosis-enhanced POLQ/BRCA1 synthetic lethality, which offers a promising therapeutic avenue for patients progressing on osimertinib.",
+        "sentences": [
+          "Acquired resistance to osimertinib remains a major obstacle in EGFR-mutant NSCLC.",
+          "Synthetic lethality targeting the POLQ/BRCAl axis has emerged as a promising strategy to exploit DNA repair vulnerabilities in cancer, while cuproptosis-a recently identified copper-dependent cell death pathway-offers a distinct therapeutic avenue separate from conventional apoptosis.",
+          "However, the relationship between synthetic lethality and cuproptosis remains entirely unexplored.",
+          "Furthermore, whether these two mechanisms can effectively overcome osimertinib resistance has not yet been investigated.",
+          "Herein, we engineered a hyaluronic acid-functionalized nanoparticle (HA@Cu@ART@siRNA) co-delivering the POLQ inhibitor ART558 and BRCA1-targeting siRNA, evaluating its anti-resistance efficacy in osimertinib-resistant H1975 cells (ODR) and xenograft models.",
+          "The HA@Cu@ART@siRNA nanoparticle potently suppressed viability, migration, and tumor growth in resistant settings via the synthetic lethality induced by POLQ inhibitor ART558 and BRCA1-targeted siRNA, combined with the cuproptosis mechanism.",
+          "More critically, the released Cu2+ actively induced cuproptosis-evidenced by DLAT downregulation and FDX1 upregulation-triggering a robust ROS burst by inducing mitochondrial dysfunction, which markedly exacerbated DNA double-strand breaks (γH2AX accumulation) to enhance synthetic lethality.",
+          "Copper chelation with tetrathiomolybdate reversed cuproptosis markers, diminished ROS and γH2AX levels, and rescued the viability of osimertinib-resistant cells, further demonstrating that cuproptosis potentiates rather than merely accompanies synthetic lethality for reversing osimertinib resistance.",
+          "Overall, the HA@Cu@ART@siRNA nanoparticle overcomes osimertinib resistance by leveraging cuproptosis-enhanced POLQ/BRCA1 synthetic lethality, which offers a promising therapeutic avenue for patients progressing on osimertinib."
+        ],
+        "journal": "Nanoscale",
+        "year": "2026",
+        "authors": [
+          "Li J",
+          "Lei M",
+          "Li Y",
+          "Jiao G",
+          "Xia Z",
+          "Zou H",
+          "Zhao Q",
+          "Zhu L"
+        ],
+        "doi": "10.1039/d6nr02471h",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "abstract_sha256": "b2c16dfa2c8c65c1f2210d8bf9a5620625ac01b12be34824623029afc93dffb6",
+        "found_by": [
+          "main"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43190313/"
+      },
+      "screening": {
+        "decision": "include",
+        "reason": "Meets all required criteria.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 1,
+            "evidence": "Acquired resistance to osimertinib remains a major obstacle in EGFR-mutant NSCLC.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "yes",
+            "sentence": 1,
+            "evidence": "Acquired resistance to osimertinib remains a major obstacle in EGFR-mutant NSCLC.",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "yes",
+            "sentence": 5,
+            "evidence": "Herein, we engineered a hyaluronic acid-functionalized nanoparticle (HA@Cu@ART@siRNA) co-delivering the POLQ inhibitor ART558 and BRCA1-targeting siRNA, evaluating its anti-resistance efficacy in osimertinib-resistant H1975 cells (ODR) and xenograft models.",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 5,
+            "evidence": "Herein, we engineered a hyaluronic acid-functionalized nanoparticle (HA@Cu@ART@siRNA) co-delivering the POLQ inhibitor ART558 and BRCA1-targeting siRNA, evaluating its anti-resistance efficacy in osimertinib-resistant H1975 cells (ODR) and xenograft models.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "extraction": {
+        "fields": {
+          "mechanism": {
+            "value": "cuproptosis-enhanced POLQ/BRCA1 synthetic lethality",
+            "sentence": 9,
+            "quote": "cuproptosis-enhanced POLQ/BRCA1 synthetic lethality"
+          },
+          "variant": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "context": {
+            "value": "acquired resistance to osimertinib in EGFR-mutant NSCLC",
+            "sentence": 1,
+            "quote": "Acquired resistance to osimertinib remains a major obstacle in EGFR-mutant NSCLC"
+          },
+          "drug": {
+            "value": "HA@Cu@ART@siRNA nanoparticle",
+            "sentence": 5,
+            "quote": "hyaluronic acid-functionalized nanoparticle (HA@Cu@ART@siRNA)"
+          },
+          "setting": {
+            "value": "osimertinib-resistant",
+            "sentence": 5,
+            "quote": "osimertinib-resistant H1975 cells (ODR) and xenograft models"
+          },
+          "study_type": {
+            "value": "cell-line and xenograft study",
+            "sentence": 5,
+            "quote": "evaluating its anti-resistance efficacy in osimertinib-resistant H1975 cells (ODR) and xenograft models"
+          },
+          "n_patients": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "finding_type": {
+            "value": "resistance mechanism",
+            "sentence": 9,
+            "quote": "the HA@Cu@ART@siRNA nanoparticle overcomes osimertinib resistance by leveraging cuproptosis-enhanced POLQ/BRCA1 synthetic lethality"
+          },
+          "key_finding": {
+            "value": "The HA@Cu@ART@siRNA nanoparticle overcomes osimertinib resistance by leveraging cuproptosis-enhanced POLQ/BRCA1 synthetic lethality.",
+            "sentence": 9,
+            "quote": "the HA@Cu@ART@siRNA nanoparticle overcomes osimertinib resistance by leveraging cuproptosis-enhanced POLQ/BRCA1 synthetic lethality"
+          }
+        },
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "summary": {
+        "text": "In the context of acquired osimertinib resistance in EGFR-mutant NSCLC, a study using cell lines and xenografts identified a resistance mechanism involving cuproptosis-enhanced POLQ/BRCA1 synthetic lethality. The HA@Cu@ART@siRNA nanoparticle was shown to overcome this resistance by leveraging this specific synthetic lethal interaction.",
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "code_checks": {
+        "fields": {
+          "mechanism": {
+            "passed": true,
+            "problems": []
+          },
+          "context": {
+            "passed": true,
+            "problems": []
+          },
+          "drug": {
+            "passed": true,
+            "problems": []
+          },
+          "setting": {
+            "passed": true,
+            "problems": []
+          },
+          "study_type": {
+            "passed": true,
+            "problems": []
+          },
+          "finding_type": {
+            "passed": true,
+            "problems": []
+          },
+          "key_finding": {
+            "passed": true,
+            "problems": []
+          }
+        },
+        "summary": {
+          "passed": true,
+          "problems": []
+        }
+      },
+      "model_check": {
+        "claims": [
+          {
+            "kind": "field",
+            "id": "mechanism",
+            "text": "mechanism: cuproptosis-enhanced POLQ/BRCA1 synthetic lethality",
+            "verdict": "supported",
+            "evidence": "Cuproptosis enhances the POLQ/BRCA1-mediated synthetic lethality to overcome acquired resistance to osimertinib in lung cancer."
+          },
+          {
+            "kind": "field",
+            "id": "context",
+            "text": "context: acquired resistance to osimertinib in EGFR-mutant NSCLC",
+            "verdict": "supported",
+            "evidence": "Acquired resistance to osimertinib remains a major obstacle in EGFR-mutant NSCLC."
+          },
+          {
+            "kind": "field",
+            "id": "drug",
+            "text": "drug: HA@Cu@ART@siRNA nanoparticle",
+            "verdict": "supported",
+            "evidence": "Herein, we engineered a hyaluronic acid-functionalized nanoparticle (HA@Cu@ART@siRNA) co-delivering the POLQ inhibitor ART558 and BRCA1-targeting siRNA, evaluating its anti-resistance efficacy in osimertinib-resistant H1975 cells (ODR) and xenograft models."
+          },
+          {
+            "kind": "field",
+            "id": "setting",
+            "text": "setting: osimertinib-resistant",
+            "verdict": "supported",
+            "evidence": "Herein, we engineered a hyaluronic acid-functionalized nanoparticle (HA@Cu@ART@siRNA) co-delivering the POLQ inhibitor ART558 and BRCA1-targeting siRNA, evaluating its anti-resistance efficacy in osimertinib-resistant H1975 cells (ODR) and xenograft models."
+          },
+          {
+            "kind": "field",
+            "id": "study_type",
+            "text": "study_type: cell-line and xenograft study (classification)",
+            "verdict": "supported",
+            "evidence": "Herein, we engineered a hyaluronic acid-functionalized nanoparticle (HA@Cu@ART@siRNA) co-delivering the POLQ inhibitor ART558 and BRCA1-targeting siRNA, evaluating its anti-resistance efficacy in osimertinib-resistant H1975 cells (ODR) and xenograft models."
+          },
+          {
+            "kind": "field",
+            "id": "finding_type",
+            "text": "finding_type: resistance mechanism (classification)",
+            "verdict": "contradicted",
+            "evidence": "Overall, the HA@Cu@ART@siRNA nanoparticle overcomes osimertinib resistance by leveraging cuproptosis-enhanced POLQ/BRCA1 synthetic lethality, which offers a promising therapeutic avenue for patients progressing on osimertinib."
+          },
+          {
+            "kind": "field",
+            "id": "key_finding",
+            "text": "key_finding: The HA@Cu@ART@siRNA nanoparticle overcomes osimertinib resistance by leveraging cuproptosis-enhanced POLQ/BRCA1 synthetic lethality.",
+            "verdict": "supported",
+            "evidence": "Overall, the HA@Cu@ART@siRNA nanoparticle overcomes osimertinib resistance by leveraging cuproptosis-enhanced POLQ/BRCA1 synthetic lethality, which offers a promising therapeutic avenue for patients progressing on osimertinib."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 1",
+            "text": "In the context of acquired osimertinib resistance in EGFR-mutant NSCLC, a study using cell lines and xenografts identified a resistance mechanism involving cuproptosis-enhanced POLQ/BRCA1 synthetic lethality.",
+            "verdict": "contradicted",
+            "evidence": "Overall, the HA@Cu@ART@siRNA nanoparticle overcomes osimertinib resistance by leveraging cuproptosis-enhanced POLQ/BRCA1 synthetic lethality, which offers a promising therapeutic avenue for patients progressing on osimertinib."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 2",
+            "text": "The HA@Cu@ART@siRNA nanoparticle was shown to overcome this resistance by leveraging this specific synthetic lethal interaction.",
+            "verdict": "supported",
+            "evidence": "Overall, the HA@Cu@ART@siRNA nanoparticle overcomes osimertinib resistance by leveraging cuproptosis-enhanced POLQ/BRCA1 synthetic lethality, which offers a promising therapeutic avenue for patients progressing on osimertinib."
+          }
+        ],
+        "omitted": [],
+        "model": "groq/openai/gpt-oss-120b"
+      },
+      "check_stamp": "groq/openai/gpt-oss-120b:dc5c5257c358",
+      "route": {
+        "outcome": "review",
+        "reasons": [
+          "Finding type: the second model says the abstract states something different.",
+          "Summary sentence 1: the second model says the abstract states something different."
+        ],
+        "problems": 2,
+        "notes": []
+      }
+    },
+    {
+      "paper": {
+        "pmid": "43186908",
+        "title": "Promotion of EMT and Reprogramming Glycolysis by GJB3 in Osimertinib-Resistant Lung Adenocarcinoma through EGFR Canonical and Noncanonical Signaling Pathways.",
+        "abstract": "Patients diagnosed with LUAD harbouring EGFR mutations often face challenges in the efficacy of targeted therapies such as osimertinib, primarily due to emergence of acquired resistance. This study seeks to elucidate the role of GJB3 in LUAD and its potential involvement in mediating resistance to EGFR-TKIs. We employed a comprehensive array of transcriptomic and bioinformatics analyses, along with cellular and molecular assays to evaluate GJB3 expression and function in LUAD cells. Our findings revealed a marked upregulation of GJB3 in LUAD cell lines, with particularly elevated levels observed in EGFR-TKI-resistant Pc-9/OR cells. Silencing of GJB3 via siRNA, in conjunction with the inhibition of EGFR and its associated canonical and non-canonical downstream signaling pathways. Survival analysis based on TCGA demonstrated a strong correlation between elevated GJB3 expression and poor clinical prognosis and advanced disease stages in LUAD patients. Functional experiments indicated that GJB3 knockdown significantly impeded cell proliferation, migration, and EMT, and glycolytic activity, while concurrently enhancing cellular sensitivity to osimertinib. Collectively, our results implicate GJB3 as a pivotal contributor to LUAD progression and resistance to EGFR-TKIs, underscoring its potential as a promising therapeutic target. Future studies are warranted to GJB3 as a predictive biomarker for treatment response and to explore combinatorial therapeutic strategies targeting both GJB3 and EGFR in LUAD management.",
+        "sentences": [
+          "Patients diagnosed with LUAD harbouring EGFR mutations often face challenges in the efficacy of targeted therapies such as osimertinib, primarily due to emergence of acquired resistance.",
+          "This study seeks to elucidate the role of GJB3 in LUAD and its potential involvement in mediating resistance to EGFR-TKIs.",
+          "We employed a comprehensive array of transcriptomic and bioinformatics analyses, along with cellular and molecular assays to evaluate GJB3 expression and function in LUAD cells.",
+          "Our findings revealed a marked upregulation of GJB3 in LUAD cell lines, with particularly elevated levels observed in EGFR-TKI-resistant Pc-9/OR cells.",
+          "Silencing of GJB3 via siRNA, in conjunction with the inhibition of EGFR and its associated canonical and non-canonical downstream signaling pathways.",
+          "Survival analysis based on TCGA demonstrated a strong correlation between elevated GJB3 expression and poor clinical prognosis and advanced disease stages in LUAD patients.",
+          "Functional experiments indicated that GJB3 knockdown significantly impeded cell proliferation, migration, and EMT, and glycolytic activity, while concurrently enhancing cellular sensitivity to osimertinib.",
+          "Collectively, our results implicate GJB3 as a pivotal contributor to LUAD progression and resistance to EGFR-TKIs, underscoring its potential as a promising therapeutic target.",
+          "Future studies are warranted to GJB3 as a predictive biomarker for treatment response and to explore combinatorial therapeutic strategies targeting both GJB3 and EGFR in LUAD management."
+        ],
+        "journal": "Eur J Pharmacol",
+        "year": "2026",
+        "authors": [
+          "Jiang P",
+          "Zhu J",
+          "Yang F",
+          "Wang G",
+          "Fu G",
+          "Zhang X",
+          "Zhou N"
+        ],
+        "doi": "10.1016/j.ejphar.2026.179667",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "abstract_sha256": "207eb323166016136f7cf707ce31d743b067d56a6937ae10e88e103841d482ae",
+        "found_by": [
+          "main",
+          "second"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43186908/"
+      },
+      "screening": {
+        "decision": "include",
+        "reason": "Meets all required criteria.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 1,
+            "evidence": "Patients diagnosed with LUAD harbouring EGFR mutations often face challenges in the efficacy of targeted therapies such as osimertinib, primarily due to emergence of acquired resistance.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "yes",
+            "sentence": 1,
+            "evidence": "Patients diagnosed with LUAD harbouring EGFR mutations often face challenges in the efficacy of targeted therapies such as osimertinib, primarily due to emergence of acquired resistance.",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "yes",
+            "sentence": 7,
+            "evidence": "Functional experiments indicated that GJB3 knockdown significantly impeded cell proliferation, migration, and EMT, and glycolytic activity, while concurrently enhancing cellular sensitivity to osimertinib.",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "We employed a comprehensive array of transcriptomic and bioinformatics analyses, along with cellular and molecular assays to evaluate GJB3 expression and function in LUAD cells.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "extraction": {
+        "fields": {
+          "mechanism": {
+            "value": "Promotion of EMT and Reprogramming Glycolysis by GJB3 in Osimertinib-Resistant Lung Adenocarcinoma through EGFR Canonical and Noncanonical Signaling Pathways",
+            "sentence": 0,
+            "quote": "Promotion of EMT and Reprogramming Glycolysis by GJB3 in Osimertinib-Resistant Lung Adenocarcinoma through EGFR Canonical and Noncanonical Signaling Pathways"
+          },
+          "variant": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "context": {
+            "value": "EGFR-TKI-resistant Pc-9/OR cells",
+            "sentence": 4,
+            "quote": "EGFR-TKI-resistant Pc-9/OR cells"
+          },
+          "drug": {
+            "value": "osimertinib",
+            "sentence": 7,
+            "quote": "osimertinib"
+          },
+          "setting": {
+            "value": "Osimertinib-Resistant Lung Adenocarcinoma",
+            "sentence": 0,
+            "quote": "Osimertinib-Resistant Lung Adenocarcinoma"
+          },
+          "study_type": {
+            "value": "cell-line study",
+            "sentence": 3,
+            "quote": "cellular and molecular assays to evaluate GJB3 expression and function in LUAD cells"
+          },
+          "n_patients": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "finding_type": {
+            "value": "resistance mechanism",
+            "sentence": 8,
+            "quote": "our results implicate GJB3 as a pivotal contributor to LUAD progression and resistance to EGFR-TKIs"
+          },
+          "key_finding": {
+            "value": "GJB3 knockdown significantly impeded cell proliferation, migration, and EMT, and glycolytic activity, while concurrently enhancing cellular sensitivity to osimertinib.",
+            "sentence": 7,
+            "quote": "GJB3 knockdown significantly impeded cell proliferation, migration, and EMT, and glycolytic activity, while concurrently enhancing cellular sensitivity to osimertinib."
+          }
+        },
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "summary": {
+        "text": "In EGFR-TKI-resistant Pc-9/OR cells, GJB3 promotes osimertinib resistance in lung adenocarcinoma by driving EMT and reprogramming glycolysis through EGFR canonical and noncanonical signaling pathways. Knockdown of GJB3 significantly impairs cell proliferation, migration, and glycolytic activity while restoring cellular sensitivity to osimertinib.",
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "code_checks": {
+        "fields": {
+          "mechanism": {
+            "passed": true,
+            "problems": []
+          },
+          "context": {
+            "passed": true,
+            "problems": []
+          },
+          "drug": {
+            "passed": true,
+            "problems": []
+          },
+          "setting": {
+            "passed": true,
+            "problems": []
+          },
+          "study_type": {
+            "passed": true,
+            "problems": []
+          },
+          "finding_type": {
+            "passed": true,
+            "problems": []
+          },
+          "key_finding": {
+            "passed": true,
+            "problems": []
+          }
+        },
+        "summary": {
+          "passed": true,
+          "problems": []
+        }
+      },
+      "model_check": {
+        "claims": [
+          {
+            "kind": "field",
+            "id": "mechanism",
+            "text": "mechanism: Promotion of EMT and Reprogramming Glycolysis by GJB3 in Osimertinib-Resistant Lung Adenocarcinoma through EGFR Canonical and Noncanonical Signaling Pathways",
+            "verdict": "supported",
+            "evidence": "Promotion of EMT and Reprogramming Glycolysis by GJB3 in Osimertinib-Resistant Lung Adenocarcinoma through EGFR Canonical and Noncanonical Signaling Pathways."
+          },
+          {
+            "kind": "field",
+            "id": "context",
+            "text": "context: EGFR-TKI-resistant Pc-9/OR cells",
+            "verdict": "contradicted",
+            "evidence": "Our findings revealed a marked upregulation of GJB3 in LUAD cell lines, with particularly elevated levels observed in EGFR-TKI-resistant Pc-9/OR cells."
+          },
+          {
+            "kind": "field",
+            "id": "drug",
+            "text": "drug: osimertinib",
+            "verdict": "supported",
+            "evidence": "Patients diagnosed with LUAD harbouring EGFR mutations often face challenges in the efficacy of targeted therapies such as osimertinib, primarily due to emergence of acquired resistance."
+          },
+          {
+            "kind": "field",
+            "id": "setting",
+            "text": "setting: Osimertinib-Resistant Lung Adenocarcinoma",
+            "verdict": "supported",
+            "evidence": "Promotion of EMT and Reprogramming Glycolysis by GJB3 in Osimertinib-Resistant Lung Adenocarcinoma through EGFR Canonical and Noncanonical Signaling Pathways."
+          },
+          {
+            "kind": "field",
+            "id": "study_type",
+            "text": "study_type: cell-line study (classification)",
+            "verdict": "supported",
+            "evidence": "Our findings revealed a marked upregulation of GJB3 in LUAD cell lines, with particularly elevated levels observed in EGFR-TKI-resistant Pc-9/OR cells."
+          },
+          {
+            "kind": "field",
+            "id": "finding_type",
+            "text": "finding_type: resistance mechanism (classification)",
+            "verdict": "supported",
+            "evidence": "Collectively, our results implicate GJB3 as a pivotal contributor to LUAD progression and resistance to EGFR-TKIs, underscoring its potential as a promising therapeutic target."
+          },
+          {
+            "kind": "field",
+            "id": "key_finding",
+            "text": "key_finding: GJB3 knockdown significantly impeded cell proliferation, migration, and EMT, and glycolytic activity, while concurrently enhancing cellular sensitivity to osimertinib.",
+            "verdict": "supported",
+            "evidence": "Functional experiments indicated that GJB3 knockdown significantly impeded cell proliferation, migration, and EMT, and glycolytic activity, while concurrently enhancing cellular sensitivity to osimertinib."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 1",
+            "text": "In EGFR-TKI-resistant Pc-9/OR cells, GJB3 promotes osimertinib resistance in lung adenocarcinoma by driving EMT and reprogramming glycolysis through EGFR canonical and noncanonical signaling pathways.",
+            "verdict": "contradicted",
+            "evidence": "Our findings revealed a marked upregulation of GJB3 in LUAD cell lines, with particularly elevated levels observed in EGFR-TKI-resistant Pc-9/OR cells."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 2",
+            "text": "Knockdown of GJB3 significantly impairs cell proliferation, migration, and glycolytic activity while restoring cellular sensitivity to osimertinib.",
+            "verdict": "supported",
+            "evidence": "Functional experiments indicated that GJB3 knockdown significantly impeded cell proliferation, migration, and EMT, and glycolytic activity, while concurrently enhancing cellular sensitivity to osimertinib."
+          }
+        ],
+        "omitted": [],
+        "model": "groq/openai/gpt-oss-120b"
+      },
+      "check_stamp": "groq/openai/gpt-oss-120b:dc5c5257c358",
+      "route": {
+        "outcome": "review",
+        "reasons": [
+          "Context: the second model says the abstract states something different.",
+          "Summary sentence 1: the second model says the abstract states something different."
+        ],
+        "problems": 2,
+        "notes": []
+      }
+    },
+    {
+      "paper": {
+        "pmid": "43186872",
+        "title": "Molecular-level Characterization of Thr790→Ile (T790I) as a Rare EGFR Gatekeeper Mutation and Rational Repurposing of Noncovalent Kinase Inhibitors to Specifically Target the Mutation.",
+        "abstract": "Human epidermal growth factor receptor (EGFR) of receptor tyrosine kinase has been established as an attractive therapeutic target against diverse cancers. However, an acquired EGFR T790M gatekeeper mutation was previously observed in patients treated with first-line anticancer agents to cause drug resistance, largely limiting the application of small-molecule kinase inhibitors in EGFR-targeted therapy. In addition to the sophisticated‌ T790M, we herein concern another T790I mutation occurring in this gatekeeper residue, which has been clinically observed to occasionally harbor in some lung adenocarcinoma patients and is sensitive to third-generation covalent kinase inhibitor Osimertinib. Here, the T790I is established as a rare EGFR gatekeeper mutation that can elicit acquired resistance to an array of noncovalent, reversible and ATP-competitive kinase inhibitors at molecular level. Steric hindrance caused by the bulky bifurcate side chain of mutant Ile790 residue is found as the prime factor to confer the resistance, which is structurally modeled to induce a displacement in inhibitor binding mode and theoretically predicted to reduce the inhibitor binding capability. Unlike the traditional T790M that can confer generic resistance to many ATP-competitive inhibitors by increasing substrate ATP affinity, the T790I was computationally predicted to have only a moderate effect on both the binding mode and potency of ATP, and thus would not confer the generic resistance. A funnel-based stepwise screening procedure is performed against ∼0.25 million druggable compound candidates to identify T790I-specific inhibitors. Consequently, four kinase inhibitor compounds (i.e. Luxeptinib, Ulixertinib, Sotrastaurin and Enzastaurin) are repurposed to have good inhibitory activities against EGFRT790I kinase, in which the Luxeptinib possesses the highest mutant-inhibitory potency, while the Sotrastaurin exhibits the strongest selectivity for mutant over wild-type kinase.",
+        "sentences": [
+          "Human epidermal growth factor receptor (EGFR) of receptor tyrosine kinase has been established as an attractive therapeutic target against diverse cancers.",
+          "However, an acquired EGFR T790M gatekeeper mutation was previously observed in patients treated with first-line anticancer agents to cause drug resistance, largely limiting the application of small-molecule kinase inhibitors in EGFR-targeted therapy.",
+          "In addition to the sophisticated‌ T790M, we herein concern another T790I mutation occurring in this gatekeeper residue, which has been clinically observed to occasionally harbor in some lung adenocarcinoma patients and is sensitive to third-generation covalent kinase inhibitor Osimertinib.",
+          "Here, the T790I is established as a rare EGFR gatekeeper mutation that can elicit acquired resistance to an array of noncovalent, reversible and ATP-competitive kinase inhibitors at molecular level.",
+          "Steric hindrance caused by the bulky bifurcate side chain of mutant Ile790 residue is found as the prime factor to confer the resistance, which is structurally modeled to induce a displacement in inhibitor binding mode and theoretically predicted to reduce the inhibitor binding capability.",
+          "Unlike the traditional T790M that can confer generic resistance to many ATP-competitive inhibitors by increasing substrate ATP affinity, the T790I was computationally predicted to have only a moderate effect on both the binding mode and potency of ATP, and thus would not confer the generic resistance.",
+          "A funnel-based stepwise screening procedure is performed against ∼0.25 million druggable compound candidates to identify T790I-specific inhibitors.",
+          "Consequently, four kinase inhibitor compounds (i.e. Luxeptinib, Ulixertinib, Sotrastaurin and Enzastaurin) are repurposed to have good inhibitory activities against EGFRT790I kinase, in which the Luxeptinib possesses the highest mutant-inhibitory potency, while the Sotrastaurin exhibits the strongest selectivity for mutant over wild-type kinase."
+        ],
+        "journal": "Arch Biochem Biophys",
+        "year": "2026",
+        "authors": [
+          "Wang J",
+          "Meng S",
+          "Xu X"
+        ],
+        "doi": "10.1016/j.abb.2026.111095",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "abstract_sha256": "ef5bdb59279030bf6a26f4911dbdbbfefb9a114254325b13f73802813b91ea11",
+        "found_by": [
+          "main",
+          "second"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43186872/"
+      },
+      "screening": {
+        "decision": "exclude",
+        "reason": "Does not meet: resistance.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "In addition to the sophisticated‌ T790M, we herein concern another T790I mutation occurring in this gatekeeper residue, which has been clinically observed to occasionally harbor in some lung adenocarcinoma patients and is sensitive to third-generation covalent kinase inhibitor Osimertinib.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "In addition to the sophisticated‌ T790M, we herein concern another T790I mutation occurring in this gatekeeper residue, which has been clinically observed to occasionally harbor in some lung adenocarcinoma patients and is sensitive to third-generation covalent kinase inhibitor Osimertinib.",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "no",
+            "sentence": 4,
+            "evidence": "Here, the T790I is established as a rare EGFR gatekeeper mutation that can elicit acquired resistance to an array of noncovalent, reversible and ATP-competitive kinase inhibitors at molecular level.",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 7,
+            "evidence": "A funnel-based stepwise screening procedure is performed against ∼0.25 million druggable compound candidates to identify T790I-specific inhibitors.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "route": {
+        "outcome": "excluded",
+        "reasons": [
+          "Does not meet: resistance."
+        ],
+        "problems": 0
+      }
+    },
+    {
+      "paper": {
+        "pmid": "43184808",
+        "title": "The potential of natural products for overcoming EGFR-TKI resistance in EGFR-mutant NSCLC: a pharmacological and in silico-based drug discovery.",
+        "abstract": "Background: Natural products have been investigated as potential sensitizers in EGFR-TKI-resistant EGFR-mutant NSCLC, but anticancer activity in resistant models must be distinguished from restoration of TKI responsiveness. Methods: Six databases were searched on 17 April 2026. Experimental findings were reviewed alongside SwissADME predictions and exploratory docking across five literature- and pathway-informed receptor kinases. Native-ligand redocking and 25 ns production molecular-dynamics trajectories were used to examine pose reproduction and simulated structural behavior. Toxicity predictions were generated using ProTox-3. Results: Twenty-seven studies described 19 single compounds and five multi-component preparations. Sixteen compounds passed the SwissADME bioavailability-score filter and underwent docking. Dauricine, berberine, and celastrol supplied the target-specific top-scoring complexes. Four native-ligand controls had RMSDs below 2 Å; ALK-crizotinib yielded 2.704 Å. The MD profiles showed variable ligand displacement and did not establish converged binding stability. Published combination experiments provided mechanism-specific resensitization evidence, but the computational results did not establish comparative resistance-reversing efficacy. Conclusion: The integrated analysis identifies experimentally contextualized computational candidates for further investigation. Direct target-engagement, resistance-specific combination, pharmacokinetic, and safety studies are required. Docking scores and score-derived Kscore values are not experimental inhibition constants.",
+        "sentences": [
+          "Background: Natural products have been investigated as potential sensitizers in EGFR-TKI-resistant EGFR-mutant NSCLC, but anticancer activity in resistant models must be distinguished from restoration of TKI responsiveness.",
+          "Methods: Six databases were searched on 17 April 2026.",
+          "Experimental findings were reviewed alongside SwissADME predictions and exploratory docking across five literature- and pathway-informed receptor kinases.",
+          "Native-ligand redocking and 25 ns production molecular-dynamics trajectories were used to examine pose reproduction and simulated structural behavior.",
+          "Toxicity predictions were generated using ProTox-3.",
+          "Results: Twenty-seven studies described 19 single compounds and five multi-component preparations.",
+          "Sixteen compounds passed the SwissADME bioavailability-score filter and underwent docking.",
+          "Dauricine, berberine, and celastrol supplied the target-specific top-scoring complexes.",
+          "Four native-ligand controls had RMSDs below 2 Å; ALK-crizotinib yielded 2.704 Å.",
+          "The MD profiles showed variable ligand displacement and did not establish converged binding stability.",
+          "Published combination experiments provided mechanism-specific resensitization evidence, but the computational results did not establish comparative resistance-reversing efficacy.",
+          "Conclusion: The integrated analysis identifies experimentally contextualized computational candidates for further investigation.",
+          "Direct target-engagement, resistance-specific combination, pharmacokinetic, and safety studies are required.",
+          "Docking scores and score-derived Kscore values are not experimental inhibition constants."
+        ],
+        "journal": "Invest New Drugs",
+        "year": "2026",
+        "authors": [
+          "Luan T",
+          "Zare A",
+          "Sun B"
+        ],
+        "doi": "10.1007/s10637-026-01645-9",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "abstract_sha256": "52c6eb585ed88f1f65b202df1eeafff5ac1ed3fbdf4be7b02116a9222f6b3b6c",
+        "found_by": [
+          "main"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43184808/"
+      },
+      "screening": {
+        "decision": "exclude",
+        "reason": "Does not meet: drug.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 1,
+            "evidence": "Background: Natural products have been investigated as potential sensitizers in EGFR-TKI-resistant EGFR-mutant NSCLC, but anticancer activity in resistant models must be distinguished from restoration of TKI responsiveness.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "no",
+            "sentence": 1,
+            "evidence": "Background: Natural products have been investigated as potential sensitizers in EGFR-TKI-resistant EGFR-mutant NSCLC, but anticancer activity in resistant models must be distinguished from restoration of TKI responsiveness.",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "yes",
+            "sentence": 1,
+            "evidence": "Background: Natural products have been investigated as potential sensitizers in EGFR-TKI-resistant EGFR-mutant NSCLC, but anticancer activity in resistant models must be distinguished from restoration of TKI responsiveness.",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "no",
+            "sentence": 2,
+            "evidence": "Methods: Six databases were searched on 17 April 2026.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "route": {
+        "outcome": "excluded",
+        "reasons": [
+          "Does not meet: drug."
+        ],
+        "problems": 0
+      }
+    },
+    {
+      "paper": {
+        "pmid": "43182571",
+        "title": "CAF-mediated compartmentalized dual POSTN-ITGB8 axis drives osimertinib resistance in lung adenocarcinoma.",
+        "abstract": "Lung adenocarcinoma (LUAD) represents a histological subtype of lung cancer with substantial disease burden. A particularly prominent feature in Asian populations is the exceptionally high incidence of epidermal growth factor receptor (EGFR) mutations. For EGFR-mutant LUAD, osimertinib therapy faces the nearly inevitable development of acquired resistance, and its underlying mechanisms remain incompletely understood. By integrating clinical data, organoid models, and single-cell RNA sequencing (scRNA-seq), we confirmed that integrin subunit beta 8 (ITGB8) was highly expressed in LUAD and strongly correlates with poor prognosis and reduced response to osimertinib. ScRNA-seq analysis revealed a dominant paracrine axis between ITGB8+ cancer cells and periostin (POSTN)-expressing cancer-associated fibroblasts (POSTN+ CAFs). Employing extensive in vitro and in vivo approaches, we established that CAF-derived POSTN drives LUAD malignancy and acquires resistance via a novel compartmentalized dual mechanism. This dual mechanism involves exosomal POSTN being internalized by ITGB8+ cancer cells, where it directly binds to and activates mechanistic target of rapamycin (mTOR) signaling. In parallel, secreted POSTN engages the cell surface ITGB8 receptor to initiate the canonical focal adhesion kinase (FAK)/proto-oncogene tyrosine-protein kinase Src (Src)/protein kinase B (AKT) signaling cascade. Consequently, targeting the POSTN-ITGB8 axis effectively suppresses tumor growth and metastasis, and reverses osimertinib resistance. Overall, our study unveils a novel crosstalk axis that promotes LUAD progression and osimertinib resistance, providing a compelling rationale for developing combination therapies co-targeting POSTN and ITGB8.",
+        "sentences": [
+          "Lung adenocarcinoma (LUAD) represents a histological subtype of lung cancer with substantial disease burden.",
+          "A particularly prominent feature in Asian populations is the exceptionally high incidence of epidermal growth factor receptor (EGFR) mutations.",
+          "For EGFR-mutant LUAD, osimertinib therapy faces the nearly inevitable development of acquired resistance, and its underlying mechanisms remain incompletely understood.",
+          "By integrating clinical data, organoid models, and single-cell RNA sequencing (scRNA-seq), we confirmed that integrin subunit beta 8 (ITGB8) was highly expressed in LUAD and strongly correlates with poor prognosis and reduced response to osimertinib.",
+          "ScRNA-seq analysis revealed a dominant paracrine axis between ITGB8+ cancer cells and periostin (POSTN)-expressing cancer-associated fibroblasts (POSTN+ CAFs).",
+          "Employing extensive in vitro and in vivo approaches, we established that CAF-derived POSTN drives LUAD malignancy and acquires resistance via a novel compartmentalized dual mechanism.",
+          "This dual mechanism involves exosomal POSTN being internalized by ITGB8+ cancer cells, where it directly binds to and activates mechanistic target of rapamycin (mTOR) signaling.",
+          "In parallel, secreted POSTN engages the cell surface ITGB8 receptor to initiate the canonical focal adhesion kinase (FAK)/proto-oncogene tyrosine-protein kinase Src (Src)/protein kinase B (AKT) signaling cascade.",
+          "Consequently, targeting the POSTN-ITGB8 axis effectively suppresses tumor growth and metastasis, and reverses osimertinib resistance.",
+          "Overall, our study unveils a novel crosstalk axis that promotes LUAD progression and osimertinib resistance, providing a compelling rationale for developing combination therapies co-targeting POSTN and ITGB8."
+        ],
+        "journal": "J Pharm Anal",
+        "year": "2026",
+        "authors": [
+          "Cao J",
+          "Liu Y",
+          "Chen J",
+          "Li X",
+          "Yin Z",
+          "Xue X",
+          "Chen B",
+          "Zhou B",
+          "Zheng C"
+        ],
+        "doi": "10.1016/j.jpha.2026.101689",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "abstract_sha256": "9879e8002ab1769479e7fb2298b507a741aa3bb17a61b5be1f809e6c2e592032",
+        "found_by": [
+          "main"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43182571/"
+      },
+      "screening": {
+        "decision": "include",
+        "reason": "Meets all required criteria.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "For EGFR-mutant LUAD, osimertinib therapy faces the nearly inevitable development of acquired resistance, and its underlying mechanisms remain incompletely understood.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "For EGFR-mutant LUAD, osimertinib therapy faces the nearly inevitable development of acquired resistance, and its underlying mechanisms remain incompletely understood.",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "yes",
+            "sentence": 6,
+            "evidence": "Employing extensive in vitro and in vivo approaches, we established that CAF-derived POSTN drives LUAD malignancy and acquires resistance via a novel compartmentalized dual mechanism.",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 4,
+            "evidence": "By integrating clinical data, organoid models, and single-cell RNA sequencing (scRNA-seq), we confirmed that integrin subunit beta 8 (ITGB8) was highly expressed in LUAD and strongly correlates with poor prognosis and reduced response to osimertinib.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "extraction": {
+        "fields": {
+          "mechanism": {
+            "value": "CAF-mediated compartmentalized dual POSTN-ITGB8 axis",
+            "sentence": 0,
+            "quote": "CAF-mediated compartmentalized dual POSTN-ITGB8 axis drives osimertinib resistance"
+          },
+          "variant": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "context": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "drug": {
+            "value": "osimertinib",
+            "sentence": 3,
+            "quote": "osimertinib therapy"
+          },
+          "setting": {
+            "value": "acquired resistance",
+            "sentence": 3,
+            "quote": "development of acquired resistance"
+          },
+          "study_type": {
+            "value": "integrating clinical data, organoid models, and single-cell RNA sequencing (scRNA-seq)",
+            "sentence": 4,
+            "quote": "integrating clinical data, organoid models, and single-cell RNA sequencing (scRNA-seq)"
+          },
+          "n_patients": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "finding_type": {
+            "value": "resistance mechanism",
+            "sentence": 6,
+            "quote": "we established that CAF-derived POSTN drives LUAD malignancy and acquires resistance via a novel compartmentalized dual mechanism"
+          },
+          "key_finding": {
+            "value": "CAF-derived POSTN drives LUAD malignancy and acquires resistance via a novel compartmentalized dual mechanism involving exosomal POSTN binding to mTOR and secreted POSTN engaging ITGB8 to initiate FAK/Src/AKT signaling.",
+            "sentence": 6,
+            "quote": "we established that CAF-derived POSTN drives LUAD malignancy and acquires resistance via a novel compartmentalized dual mechanism"
+          }
+        },
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "summary": {
+        "text": "Integrating clinical data, organoid models, and single-cell RNA sequencing reveals that cancer-associated fibroblast-derived POSTN drives lung adenocarcinoma malignancy and osimertinib acquired resistance through a novel compartmentalized dual mechanism. This process involves exosomal POSTN binding to mTOR and secreted POSTN engaging ITGB8 to initiate FAK/Src/AKT signaling.",
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "code_checks": {
+        "fields": {
+          "mechanism": {
+            "passed": true,
+            "problems": []
+          },
+          "drug": {
+            "passed": true,
+            "problems": []
+          },
+          "setting": {
+            "passed": true,
+            "problems": []
+          },
+          "study_type": {
+            "passed": true,
+            "problems": []
+          },
+          "finding_type": {
+            "passed": true,
+            "problems": []
+          },
+          "key_finding": {
+            "passed": false,
+            "problems": [
+              "Not in the quote: ITGB8, FAK, AKT."
+            ]
+          }
+        },
+        "summary": {
+          "passed": true,
+          "problems": []
+        }
+      },
+      "model_check": {
+        "claims": [
+          {
+            "kind": "field",
+            "id": "mechanism",
+            "text": "mechanism: CAF-mediated compartmentalized dual POSTN-ITGB8 axis",
+            "verdict": "supported",
+            "evidence": "CAF-mediated compartmentalized dual POSTN-ITGB8 axis drives osimertinib resistance in lung adenocarcinoma."
+          },
+          {
+            "kind": "field",
+            "id": "drug",
+            "text": "drug: osimertinib",
+            "verdict": "supported",
+            "evidence": "For EGFR-mutant LUAD, osimertinib therapy faces the nearly inevitable development of acquired resistance, and its underlying mechanisms remain incompletely understood."
+          },
+          {
+            "kind": "field",
+            "id": "setting",
+            "text": "setting: acquired resistance",
+            "verdict": "supported",
+            "evidence": "For EGFR-mutant LUAD, osimertinib therapy faces the nearly inevitable development of acquired resistance, and its underlying mechanisms remain incompletely understood."
+          },
+          {
+            "kind": "field",
+            "id": "study_type",
+            "text": "study_type: integrating clinical data, organoid models, and single-cell RNA sequencing (scRNA-seq) (classification)",
+            "verdict": "supported",
+            "evidence": "By integrating clinical data, organoid models, and single-cell RNA sequencing (scRNA-seq), we confirmed that integrin subunit beta 8 (ITGB8) was highly expressed in LUAD and strongly correlates with poor prognosis and reduced response to osimertinib."
+          },
+          {
+            "kind": "field",
+            "id": "finding_type",
+            "text": "finding_type: resistance mechanism (classification)",
+            "verdict": "supported",
+            "evidence": "Consequently, targeting the POSTN-ITGB8 axis effectively suppresses tumor growth and metastasis, and reverses osimertinib resistance."
+          },
+          {
+            "kind": "field",
+            "id": "key_finding",
+            "text": "key_finding: CAF-derived POSTN drives LUAD malignancy and acquires resistance via a novel compartmentalized dual mechanism involving exosomal POSTN binding to mTOR and secreted POSTN engaging ITGB8 to initiate FAK/Src/AKT signaling.",
+            "verdict": "supported",
+            "evidence": "Employing extensive in vitro and in vivo approaches, we established that CAF-derived POSTN drives LUAD malignancy and acquires resistance via a novel compartmentalized dual mechanism."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 1",
+            "text": "Integrating clinical data, organoid models, and single-cell RNA sequencing reveals that cancer-associated fibroblast-derived POSTN drives lung adenocarcinoma malignancy and osimertinib acquired resistance through a novel compartmentalized dual mechanism.",
+            "verdict": "supported",
+            "evidence": "By integrating clinical data, organoid models, and single-cell RNA sequencing (scRNA-seq), we confirmed that integrin subunit beta 8 (ITGB8) was highly expressed in LUAD and strongly correlates with poor prognosis and reduced response to osimertinib."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 2",
+            "text": "This process involves exosomal POSTN binding to mTOR and secreted POSTN engaging ITGB8 to initiate FAK/Src/AKT signaling.",
+            "verdict": "supported",
+            "evidence": "This dual mechanism involves exosomal POSTN being internalized by ITGB8+ cancer cells, where it directly binds to and activates mechanistic target of rapamycin (mTOR) signaling."
+          }
+        ],
+        "omitted": [],
+        "model": "groq/openai/gpt-oss-120b"
+      },
+      "check_stamp": "groq/openai/gpt-oss-120b:dc5c5257c358",
+      "route": {
+        "outcome": "review",
+        "reasons": [
+          "Key finding: Not in the quote: ITGB8, FAK, AKT."
+        ],
+        "problems": 1,
+        "notes": []
+      }
+    },
+    {
+      "paper": {
+        "pmid": "43173436",
+        "title": "T-DXd plus osimertinib for HER2-overexpressing NSCLC after osimertinib resistance: a multicenter real-world study.",
+        "abstract": "Background: HER2 overexpression is a key resistance mechanism to osimertinib in EGFR-mutant non-small cell lung cancer (NSCLC). However, real-world evidence remains limited. Methods: This first real-world study included 3,589 EGFR-mutant NSCLC patients from six PLAGH medical centers, and 50 patients with HER2 overexpression (immunohistochemistry (IHC) 2+/3+) met the inclusion criteria. HER2 overexpression was either present at diagnosis (n = 33, Cohort P) or acquired under osimertinib therapy (n = 17, Cohort A). Clinicopathological data, objective response rate (ORR), progression-free survival (PFS), and adverse events were analyzed. Results: The most common EGFR mutation was exon 21 L858R (n = 29), and TP53 (n = 24) was the most common co-mutation. In Cohort P, 3 patients received trastuzumab deruxtecan (T-DXd) plus osimertinib achieved PFS exceeding 14.0 months (individual PFS: 14.0, 15.8, and 29.0 months), with the ORR of 66.7%. The mPFS in Cohort P patients who did not receive T-DXd plus osimertinib (n = 30) was 6.7 months (95% CI, 3.7-9.7). In Cohort A, 7 patients received T-DXd plus osimertinib, with an ORR of 14.3% and an mPFS of 13.2 months (95% CI, 7.0-19.4), compared with 3.8 months (95% CI, 2.9-4.7) in those not receiving T-DXd plus osimertinib (n = 10). Treatment-related adverse events occurred in 100.0% of patients receiving T-DXd plus osimertinib (mostly grade 1-2), with hematologic AEs as the most common type. Conclusion: In summary, T-DXd plus EGFR-TKI may offer clinical benefit for patients with HER2 overexpression after osimertinib resistance. However, the potential role of this combination must be tested in prospective trials. Clinical trial number: Not Applicable.",
+        "sentences": [
+          "Background: HER2 overexpression is a key resistance mechanism to osimertinib in EGFR-mutant non-small cell lung cancer (NSCLC).",
+          "However, real-world evidence remains limited.",
+          "Methods: This first real-world study included 3,589 EGFR-mutant NSCLC patients from six PLAGH medical centers, and 50 patients with HER2 overexpression (immunohistochemistry (IHC) 2+/3+) met the inclusion criteria.",
+          "HER2 overexpression was either present at diagnosis (n = 33, Cohort P) or acquired under osimertinib therapy (n = 17, Cohort A).",
+          "Clinicopathological data, objective response rate (ORR), progression-free survival (PFS), and adverse events were analyzed.",
+          "Results: The most common EGFR mutation was exon 21 L858R (n = 29), and TP53 (n = 24) was the most common co-mutation.",
+          "In Cohort P, 3 patients received trastuzumab deruxtecan (T-DXd) plus osimertinib achieved PFS exceeding 14.0 months (individual PFS: 14.0, 15.8, and 29.0 months), with the ORR of 66.7%.",
+          "The mPFS in Cohort P patients who did not receive T-DXd plus osimertinib (n = 30) was 6.7 months (95% CI, 3.7-9.7).",
+          "In Cohort A, 7 patients received T-DXd plus osimertinib, with an ORR of 14.3% and an mPFS of 13.2 months (95% CI, 7.0-19.4), compared with 3.8 months (95% CI, 2.9-4.7) in those not receiving T-DXd plus osimertinib (n = 10).",
+          "Treatment-related adverse events occurred in 100.0% of patients receiving T-DXd plus osimertinib (mostly grade 1-2), with hematologic AEs as the most common type.",
+          "Conclusion: In summary, T-DXd plus EGFR-TKI may offer clinical benefit for patients with HER2 overexpression after osimertinib resistance.",
+          "However, the potential role of this combination must be tested in prospective trials.",
+          "Clinical trial number: Not Applicable."
+        ],
+        "journal": "BMC Pulm Med",
+        "year": "2026",
+        "authors": [
+          "Liu C",
+          "Li T",
+          "Liu X",
+          "Ji CC",
+          "Li F",
+          "Liu M",
+          "Wang A",
+          "Liu ZF",
+          "Zhang T",
+          "Hu Y"
+        ],
+        "doi": "10.1186/s12890-026-04905-9",
+        "publication_types": [
+          "Journal Article",
+          "Multicenter Study"
+        ],
+        "abstract_sha256": "e62f7c1644654bc3b7e3abf786f5e46279c50058373ea4c8d1cbf0f0fd2b4869",
+        "found_by": [
+          "main",
+          "second"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43173436/"
+      },
+      "screening": {
+        "decision": "include",
+        "reason": "Meets all required criteria.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "Methods: This first real-world study included 3,589 EGFR-mutant NSCLC patients from six PLAGH medical centers, and 50 patients with HER2 overexpression (immunohistochemistry (IHC) 2+/3+) met the inclusion criteria.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "yes",
+            "sentence": 1,
+            "evidence": "Background: HER2 overexpression is a key resistance mechanism to osimertinib in EGFR-mutant non-small cell lung cancer (NSCLC).",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "yes",
+            "sentence": 1,
+            "evidence": "Background: HER2 overexpression is a key resistance mechanism to osimertinib in EGFR-mutant non-small cell lung cancer (NSCLC).",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "Methods: This first real-world study included 3,589 EGFR-mutant NSCLC patients from six PLAGH medical centers, and 50 patients with HER2 overexpression (immunohistochemistry (IHC) 2+/3+) met the inclusion criteria.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "extraction": {
+        "fields": {
+          "mechanism": {
+            "value": "HER2 overexpression",
+            "sentence": 1,
+            "quote": "HER2 overexpression is a key resistance mechanism to osimertinib"
+          },
+          "variant": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "context": {
+            "value": "in EGFR-mutant non-small cell lung cancer (NSCLC)",
+            "sentence": 1,
+            "quote": "in EGFR-mutant non-small cell lung cancer (NSCLC)"
+          },
+          "drug": {
+            "value": "trastuzumab deruxtecan (T-DXd) plus osimertinib",
+            "sentence": 7,
+            "quote": "trastuzumab deruxtecan (T-DXd) plus osimertinib"
+          },
+          "setting": {
+            "value": "after osimertinib resistance",
+            "sentence": 0,
+            "quote": "after osimertinib resistance"
+          },
+          "study_type": {
+            "value": "multicenter real-world study",
+            "sentence": 0,
+            "quote": "multicenter real-world study"
+          },
+          "n_patients": {
+            "value": "50",
+            "sentence": 3,
+            "quote": "50 patients with HER2 overexpression"
+          },
+          "finding_type": {
+            "value": "treatment after resistance",
+            "sentence": 11,
+            "quote": "T-DXd plus EGFR-TKI may offer clinical benefit for patients with HER2 overexpression after osimertinib resistance."
+          },
+          "key_finding": {
+            "value": "T-DXd plus EGFR-TKI may offer clinical benefit for patients with HER2 overexpression after osimertinib resistance.",
+            "sentence": 11,
+            "quote": "T-DXd plus EGFR-TKI may offer clinical benefit for patients with HER2 overexpression after osimertinib resistance."
+          }
+        },
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "summary": {
+        "text": "A multicenter real-world study of 50 patients with EGFR-mutant non-small cell lung cancer found that trastuzumab deruxtecan plus osimertinib may offer clinical benefit for those with HER2 overexpression after osimertinib resistance.",
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "code_checks": {
+        "fields": {
+          "mechanism": {
+            "passed": true,
+            "problems": []
+          },
+          "context": {
+            "passed": true,
+            "problems": []
+          },
+          "drug": {
+            "passed": true,
+            "problems": []
+          },
+          "setting": {
+            "passed": true,
+            "problems": []
+          },
+          "study_type": {
+            "passed": true,
+            "problems": []
+          },
+          "n_patients": {
+            "passed": true,
+            "problems": []
+          },
+          "finding_type": {
+            "passed": true,
+            "problems": []
+          },
+          "key_finding": {
+            "passed": true,
+            "problems": []
+          }
+        },
+        "summary": {
+          "passed": true,
+          "problems": []
+        }
+      },
+      "model_check": {
+        "claims": [
+          {
+            "kind": "field",
+            "id": "mechanism",
+            "text": "mechanism: HER2 overexpression",
+            "verdict": "supported",
+            "evidence": "Background: HER2 overexpression is a key resistance mechanism to osimertinib in EGFR-mutant non-small cell lung cancer (NSCLC)."
+          },
+          {
+            "kind": "field",
+            "id": "context",
+            "text": "context: in EGFR-mutant non-small cell lung cancer (NSCLC)",
+            "verdict": "supported",
+            "evidence": "Background: HER2 overexpression is a key resistance mechanism to osimertinib in EGFR-mutant non-small cell lung cancer (NSCLC)."
+          },
+          {
+            "kind": "field",
+            "id": "drug",
+            "text": "drug: trastuzumab deruxtecan (T-DXd) plus osimertinib",
+            "verdict": "supported",
+            "evidence": "In Cohort P, 3 patients received trastuzumab deruxtecan (T-DXd) plus osimertinib achieved PFS exceeding 14.0 months (individual PFS: 14.0, 15.8, and 29.0 months), with the ORR of 66.7%."
+          },
+          {
+            "kind": "field",
+            "id": "setting",
+            "text": "setting: after osimertinib resistance",
+            "verdict": "supported",
+            "evidence": "Conclusion: In summary, T-DXd plus EGFR-TKI may offer clinical benefit for patients with HER2 overexpression after osimertinib resistance."
+          },
+          {
+            "kind": "field",
+            "id": "study_type",
+            "text": "study_type: multicenter real-world study (classification)",
+            "verdict": "supported",
+            "evidence": "Methods: This first real-world study included 3,589 EGFR-mutant NSCLC patients from six PLAGH medical centers, and 50 patients with HER2 overexpression (immunohistochemistry (IHC) 2+/3+) met the inclusion criteria."
+          },
+          {
+            "kind": "field",
+            "id": "n_patients",
+            "text": "n_patients: 50",
+            "verdict": "supported",
+            "evidence": "Methods: This first real-world study included 3,589 EGFR-mutant NSCLC patients from six PLAGH medical centers, and 50 patients with HER2 overexpression (immunohistochemistry (IHC) 2+/3+) met the inclusion criteria."
+          },
+          {
+            "kind": "field",
+            "id": "finding_type",
+            "text": "finding_type: treatment after resistance (classification)",
+            "verdict": "supported",
+            "evidence": "Conclusion: In summary, T-DXd plus EGFR-TKI may offer clinical benefit for patients with HER2 overexpression after osimertinib resistance."
+          },
+          {
+            "kind": "field",
+            "id": "key_finding",
+            "text": "key_finding: T-DXd plus EGFR-TKI may offer clinical benefit for patients with HER2 overexpression after osimertinib resistance.",
+            "verdict": "supported",
+            "evidence": "Conclusion: In summary, T-DXd plus EGFR-TKI may offer clinical benefit for patients with HER2 overexpression after osimertinib resistance."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 1",
+            "text": "A multicenter real-world study of 50 patients with EGFR-mutant non-small cell lung cancer found that trastuzumab deruxtecan plus osimertinib may offer clinical benefit for those with HER2 overexpression after osimertinib resistance.",
+            "verdict": "supported",
+            "evidence": "Conclusion: In summary, T-DXd plus EGFR-TKI may offer clinical benefit for patients with HER2 overexpression after osimertinib resistance."
+          }
+        ],
+        "omitted": [],
+        "model": "groq/openai/gpt-oss-120b"
+      },
+      "check_stamp": "groq/openai/gpt-oss-120b:dc5c5257c358",
+      "route": {
+        "outcome": "review",
+        "reasons": [
+          "Sent to a reviewer by policy: finding type is “treatment after resistance”."
+        ],
+        "problems": 0,
+        "notes": []
+      }
+    },
+    {
+      "paper": {
+        "pmid": "43172360",
+        "title": "SRPK1 promotes EMT-associated osimertinib resistance through kinase-independent stabilization of β-catenin in NSCLC.",
+        "abstract": "Acquired resistance to osimertinib remains a major obstacle in the treatment of epidermal growth factor receptor (EGFR)-mutant non-small cell lung cancer (NSCLC). Although multiple resistance mechanisms have been reported, the molecular basis of resistance is unclear. Here, we identified serine/arginine-rich protein-specific kinase 1 (SRPK1) as a candidate regulator of acquired osimertinib resistance through RNA sequencing and analysis of public datasets. Elevated SRPK1 expression was associated with persistent EGFR signaling, enhanced migration and invasion, and epithelial-mesenchymal transition (EMT)-associated phenotypes. Functionally, SRPK1 overexpression promoted osimertinib resistance, whereas SRPK1 depletion restored drug sensitivity in resistant cells. We also found that resistant cells exhibited sustained activation of Wnt/β-catenin signaling accompanied by impaired ubiquitin-proteasome degradation of β-catenin. SRPK1 prolonged the stability of β-catenin and suppressed its polyubiquitination. Further investigation demonstrated that SRPK1 interacted with the E3 ubiquitin ligase TRIM21 and interfered with the interaction between TRIM21 and β-catenin, thereby reducing TRIM21-mediated ubiquitination and degradation of β-catenin. Importantly, this regulatory process was independent of SRPK1 kinase activity, as SRPK1 failed to phosphorylate either β-catenin or TRIM21 in vitro. These findings extend the context-dependent regulation of β-catenin by TRIM21 to osimertinib-resistant in NSCLC, highlighting SRPK1 as a potential therapeutic target in EGFR-mutant disease.",
+        "sentences": [
+          "Acquired resistance to osimertinib remains a major obstacle in the treatment of epidermal growth factor receptor (EGFR)-mutant non-small cell lung cancer (NSCLC).",
+          "Although multiple resistance mechanisms have been reported, the molecular basis of resistance is unclear.",
+          "Here, we identified serine/arginine-rich protein-specific kinase 1 (SRPK1) as a candidate regulator of acquired osimertinib resistance through RNA sequencing and analysis of public datasets.",
+          "Elevated SRPK1 expression was associated with persistent EGFR signaling, enhanced migration and invasion, and epithelial-mesenchymal transition (EMT)-associated phenotypes.",
+          "Functionally, SRPK1 overexpression promoted osimertinib resistance, whereas SRPK1 depletion restored drug sensitivity in resistant cells.",
+          "We also found that resistant cells exhibited sustained activation of Wnt/β-catenin signaling accompanied by impaired ubiquitin-proteasome degradation of β-catenin.",
+          "SRPK1 prolonged the stability of β-catenin and suppressed its polyubiquitination.",
+          "Further investigation demonstrated that SRPK1 interacted with the E3 ubiquitin ligase TRIM21 and interfered with the interaction between TRIM21 and β-catenin, thereby reducing TRIM21-mediated ubiquitination and degradation of β-catenin.",
+          "Importantly, this regulatory process was independent of SRPK1 kinase activity, as SRPK1 failed to phosphorylate either β-catenin or TRIM21 in vitro.",
+          "These findings extend the context-dependent regulation of β-catenin by TRIM21 to osimertinib-resistant in NSCLC, highlighting SRPK1 as a potential therapeutic target in EGFR-mutant disease."
+        ],
+        "journal": "J Biol Chem",
+        "year": "2026",
+        "authors": [
+          "Huang JQ",
+          "Li JL",
+          "Chen KY",
+          "Gong P",
+          "Gong LY"
+        ],
+        "doi": "10.1016/j.jbc.2026.113838",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "abstract_sha256": "0e7470e4e046b5031f0f346f0c973fdc14fef39126554e6116c0f5574f992598",
+        "found_by": [
+          "main",
+          "second"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43172360/"
+      },
+      "screening": {
+        "decision": "include",
+        "reason": "Meets all required criteria.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 1,
+            "evidence": "Acquired resistance to osimertinib remains a major obstacle in the treatment of epidermal growth factor receptor (EGFR)-mutant non-small cell lung cancer (NSCLC).",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "yes",
+            "sentence": 1,
+            "evidence": "Acquired resistance to osimertinib remains a major obstacle in the treatment of epidermal growth factor receptor (EGFR)-mutant non-small cell lung cancer (NSCLC).",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "yes",
+            "sentence": 5,
+            "evidence": "Functionally, SRPK1 overexpression promoted osimertinib resistance, whereas SRPK1 depletion restored drug sensitivity in resistant cells.",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "Here, we identified serine/arginine-rich protein-specific kinase 1 (SRPK1) as a candidate regulator of acquired osimertinib resistance through RNA sequencing and analysis of public datasets.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "extraction": {
+        "fields": {
+          "mechanism": {
+            "value": "kinase-independent stabilization of β-catenin",
+            "sentence": 0,
+            "quote": "kinase-independent stabilization of β-catenin"
+          },
+          "variant": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "context": {
+            "value": "EGFR-mutant non-small cell lung cancer (NSCLC)",
+            "sentence": 1,
+            "quote": "epidermal growth factor receptor (EGFR)-mutant non-small cell lung cancer (NSCLC)"
+          },
+          "drug": {
+            "value": "osimertinib",
+            "sentence": 1,
+            "quote": "osimertinib"
+          },
+          "setting": {
+            "value": "acquired resistance",
+            "sentence": 1,
+            "quote": "Acquired resistance"
+          },
+          "study_type": {
+            "value": "cell-line study",
+            "sentence": 5,
+            "quote": "SRPK1 overexpression promoted osimertinib resistance, whereas SRPK1 depletion restored drug sensitivity in resistant cells"
+          },
+          "n_patients": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "finding_type": {
+            "value": "resistance mechanism",
+            "sentence": 3,
+            "quote": "we identified serine/arginine-rich protein-specific kinase 1 (SRPK1) as a candidate regulator of acquired osimertinib resistance"
+          },
+          "key_finding": {
+            "value": "SRPK1 promotes EMT-associated osimertinib resistance through kinase-independent stabilization of β-catenin in NSCLC.",
+            "sentence": 0,
+            "quote": "SRPK1 promotes EMT-associated osimertinib resistance through kinase-independent stabilization of β-catenin in NSCLC."
+          }
+        },
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "summary": {
+        "text": "In a cell-line study of EGFR-mutant non-small cell lung cancer, SRPK1 was identified as a mechanism of acquired resistance to osimertinib. This resistance is driven by the kinase-independent stabilization of β-catenin, which promotes an epithelial-to-mesenchymal transition (EMT)-associated phenotype.",
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "code_checks": {
+        "fields": {
+          "mechanism": {
+            "passed": true,
+            "problems": []
+          },
+          "context": {
+            "passed": true,
+            "problems": []
+          },
+          "drug": {
+            "passed": true,
+            "problems": []
+          },
+          "setting": {
+            "passed": true,
+            "problems": []
+          },
+          "study_type": {
+            "passed": true,
+            "problems": []
+          },
+          "finding_type": {
+            "passed": true,
+            "problems": []
+          },
+          "key_finding": {
+            "passed": true,
+            "problems": []
+          }
+        },
+        "summary": {
+          "passed": true,
+          "problems": []
+        }
+      },
+      "model_check": {
+        "claims": [
+          {
+            "kind": "field",
+            "id": "mechanism",
+            "text": "mechanism: kinase-independent stabilization of β-catenin",
+            "verdict": "supported",
+            "evidence": "Importantly, this regulatory process was independent of SRPK1 kinase activity, as SRPK1 failed to phosphorylate either β-catenin or TRIM21 in vitro."
+          },
+          {
+            "kind": "field",
+            "id": "context",
+            "text": "context: EGFR-mutant non-small cell lung cancer (NSCLC)",
+            "verdict": "supported",
+            "evidence": "Acquired resistance to osimertinib remains a major obstacle in the treatment of epidermal growth factor receptor (EGFR)-mutant non-small cell lung cancer (NSCLC)."
+          },
+          {
+            "kind": "field",
+            "id": "drug",
+            "text": "drug: osimertinib",
+            "verdict": "supported",
+            "evidence": "Acquired resistance to osimertinib remains a major obstacle in the treatment of epidermal growth factor receptor (EGFR)-mutant non-small cell lung cancer (NSCLC)."
+          },
+          {
+            "kind": "field",
+            "id": "setting",
+            "text": "setting: acquired resistance",
+            "verdict": "supported",
+            "evidence": "Acquired resistance to osimertinib remains a major obstacle in the treatment of epidermal growth factor receptor (EGFR)-mutant non-small cell lung cancer (NSCLC)."
+          },
+          {
+            "kind": "field",
+            "id": "study_type",
+            "text": "study_type: cell-line study (classification)",
+            "verdict": "supported",
+            "evidence": "Functionally, SRPK1 overexpression promoted osimertinib resistance, whereas SRPK1 depletion restored drug sensitivity in resistant cells."
+          },
+          {
+            "kind": "field",
+            "id": "finding_type",
+            "text": "finding_type: resistance mechanism (classification)",
+            "verdict": "supported",
+            "evidence": "Here, we identified serine/arginine-rich protein-specific kinase 1 (SRPK1) as a candidate regulator of acquired osimertinib resistance through RNA sequencing and analysis of public datasets."
+          },
+          {
+            "kind": "field",
+            "id": "key_finding",
+            "text": "key_finding: SRPK1 promotes EMT-associated osimertinib resistance through kinase-independent stabilization of β-catenin in NSCLC.",
+            "verdict": "supported",
+            "evidence": "Elevated SRPK1 expression was associated with persistent EGFR signaling, enhanced migration and invasion, and epithelial-mesenchymal transition (EMT)-associated phenotypes."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 1",
+            "text": "In a cell-line study of EGFR-mutant non-small cell lung cancer, SRPK1 was identified as a mechanism of acquired resistance to osimertinib.",
+            "verdict": "supported",
+            "evidence": "Here, we identified serine/arginine-rich protein-specific kinase 1 (SRPK1) as a candidate regulator of acquired osimertinib resistance through RNA sequencing and analysis of public datasets."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 2",
+            "text": "This resistance is driven by the kinase-independent stabilization of β-catenin, which promotes an epithelial-to-mesenchymal transition (EMT)-associated phenotype.",
+            "verdict": "supported",
+            "evidence": "Importantly, this regulatory process was independent of SRPK1 kinase activity, as SRPK1 failed to phosphorylate either β-catenin or TRIM21 in vitro."
+          }
+        ],
+        "omitted": [],
+        "model": "groq/openai/gpt-oss-120b"
+      },
+      "check_stamp": "groq/openai/gpt-oss-120b:dc5c5257c358",
+      "route": {
+        "outcome": "accepted",
+        "reasons": [],
+        "problems": 0,
+        "notes": []
+      }
+    },
+    {
+      "paper": {
+        "pmid": "43168808",
+        "title": "Targeting HDAC1 Overcomes Osimertinib Resistance and Triggers Immune Remodeling in Non-Small-Cell Lung Cancer via the STAT3-CSN3-PD-L1 Axis.",
+        "abstract": "Background: While the front-line use of osimertinib and the advent of immune checkpoint inhibitors (ICIs) have markedly improved the treatment of advanced non-small-cell lung cancer (NSCLC), patients harboring epidermal growth factor receptor‌ (EGFR) mutations continue to face the dual obstacles of acquired tyrosine kinase inhibitor (TKI) resistance and an immunosuppressive microenvironment that confers intrinsic ICI refractoriness. Although histone deacetylases (HDACs) are established modulators of gene expression and immune responses in cancer, the class-specific functions and regulatory mechanisms of HDACs in shaping the tumor immune microenvironment (TIME) of EGFR-TKI-resistant NSCLC remain poorly defined. This research aims to elucidate the immunomodulatory role of a specific HDAC class and identify novel strategies to overcome therapeutic resistance. Methods: Transcriptomic analysis of patient samples was used to correlate HDAC family expression with ICI response in patients with EGFR-mutant NSCLC treated with immunochemotherapy. Single-cell RNA sequencing, chromatin immunoprecipitation, coimmunoprecipitation, and Western blotting analyses were used to investigate HDAC1's regulatory mechanisms within the TIME. The effects of HDAC1 inhibition and anti-programmed cell death protein 1‌ antibody‌ (anti-PD-1) cotreatment were evaluated using humanized osimertinib-resistant NSCLC xenograft models and an in vitro coculture system with human peripheral blood mononuclear cells. Results: We identified that HDAC1 up-regulation correlates with immunotherapy insensitivity and poor prognosis. Mechanistically, nuclear HDAC1 deacetylated signal transducer and activator of transcription 3 (‌STAT3), promoting its phosphorylation and subsequent transcriptional activation of cytosolic osmer protein9 signalosome subunit 3 (CSN3) and C-C motif ligand 2 (CCL2). This previously uncharacterized HDAC1-STAT3-CSN3 axis stabilized programmed death-ligand 1‌ (PD-L1) via the PCI domain (for proteasome, COP9, and initiation factor 3) of CSN3 (inducing T cell dysfunction) and drove CCL2-mediated tumor-associated macrophage recruitment and M2 polarization, collectively promoting dual-pronged immune evasion. Furthermore, we developed FD1903, a romidepsin-derived class I HDAC inhibitor with enhanced selectivity, which disrupted this epigenetic pathway, reversed immune escape, and synergized with ICIs to suppress tumor growth. Conclusions: The HDAC1-STAT3 epigenetic axis regulated the immunosuppressive TIME in osimertinib-resistant NSCLC via CSN3-PD-L1-mediated T cell suppression and CCL2-dependent myeloid cell recruitment, thereby sustaining immunotherapeutic resistance. These findings suggest that HDAC1 inhibition may provide a therapeutic approach to sensitizing osimertinib-resistant tumors to anti-PD-1/PD-L1 immunotherapy.",
+        "sentences": [
+          "Background: While the front-line use of osimertinib and the advent of immune checkpoint inhibitors (ICIs) have markedly improved the treatment of advanced non-small-cell lung cancer (NSCLC), patients harboring epidermal growth factor receptor‌ (EGFR) mutations continue to face the dual obstacles of acquired tyrosine kinase inhibitor (TKI) resistance and an immunosuppressive microenvironment that confers intrinsic ICI refractoriness.",
+          "Although histone deacetylases (HDACs) are established modulators of gene expression and immune responses in cancer, the class-specific functions and regulatory mechanisms of HDACs in shaping the tumor immune microenvironment (TIME) of EGFR-TKI-resistant NSCLC remain poorly defined.",
+          "This research aims to elucidate the immunomodulatory role of a specific HDAC class and identify novel strategies to overcome therapeutic resistance.",
+          "Methods: Transcriptomic analysis of patient samples was used to correlate HDAC family expression with ICI response in patients with EGFR-mutant NSCLC treated with immunochemotherapy.",
+          "Single-cell RNA sequencing, chromatin immunoprecipitation, coimmunoprecipitation, and Western blotting analyses were used to investigate HDAC1's regulatory mechanisms within the TIME.",
+          "The effects of HDAC1 inhibition and anti-programmed cell death protein 1‌ antibody‌ (anti-PD-1) cotreatment were evaluated using humanized osimertinib-resistant NSCLC xenograft models and an in vitro coculture system with human peripheral blood mononuclear cells.",
+          "Results: We identified that HDAC1 up-regulation correlates with immunotherapy insensitivity and poor prognosis.",
+          "Mechanistically, nuclear HDAC1 deacetylated signal transducer and activator of transcription 3 (‌STAT3), promoting its phosphorylation and subsequent transcriptional activation of cytosolic osmer protein9 signalosome subunit 3 (CSN3) and C-C motif ligand 2 (CCL2).",
+          "This previously uncharacterized HDAC1-STAT3-CSN3 axis stabilized programmed death-ligand 1‌ (PD-L1) via the PCI domain (for proteasome, COP9, and initiation factor 3) of CSN3 (inducing T cell dysfunction) and drove CCL2-mediated tumor-associated macrophage recruitment and M2 polarization, collectively promoting dual-pronged immune evasion.",
+          "Furthermore, we developed FD1903, a romidepsin-derived class I HDAC inhibitor with enhanced selectivity, which disrupted this epigenetic pathway, reversed immune escape, and synergized with ICIs to suppress tumor growth.",
+          "Conclusions: The HDAC1-STAT3 epigenetic axis regulated the immunosuppressive TIME in osimertinib-resistant NSCLC via CSN3-PD-L1-mediated T cell suppression and CCL2-dependent myeloid cell recruitment, thereby sustaining immunotherapeutic resistance.",
+          "These findings suggest that HDAC1 inhibition may provide a therapeutic approach to sensitizing osimertinib-resistant tumors to anti-PD-1/PD-L1 immunotherapy."
+        ],
+        "journal": "Cancer Commun (Lond)",
+        "year": "2026",
+        "authors": [
+          "Guan L",
+          "Lei X",
+          "Liu L",
+          "Song X",
+          "Liu Q",
+          "Zhu H",
+          "He Q",
+          "Sun F",
+          "Lin H"
+        ],
+        "doi": "10.34133/cancomm.0064",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "abstract_sha256": "fd366dc0d48af03c9d39f4cd183b235c6cf0a721cb55f843191d186da45c04dc",
+        "found_by": [
+          "main",
+          "second"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43168808/"
+      },
+      "screening": {
+        "decision": "include",
+        "reason": "Meets all required criteria.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 1,
+            "evidence": "Background: While the front-line use of osimertinib and the advent of immune checkpoint inhibitors (ICIs) have markedly improved the treatment of advanced non-small-cell lung cancer (NSCLC), patients harboring epidermal growth factor receptor‌ (EGFR) mutations continue to face the dual obstacles of acquired tyrosine kinase inhibitor (TKI) resistance and an immunosuppressive microenvironment that confers intrinsic ICI refractoriness.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "yes",
+            "sentence": 1,
+            "evidence": "Background: While the front-line use of osimertinib and the advent of immune checkpoint inhibitors (ICIs) have markedly improved the treatment of advanced non-small-cell lung cancer (NSCLC), patients harboring epidermal growth factor receptor‌ (EGFR) mutations continue to face the dual obstacles of acquired tyrosine kinase inhibitor (TKI) resistance and an immunosuppressive microenvironment that confers intrinsic ICI refractoriness.",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "yes",
+            "sentence": 11,
+            "evidence": "Conclusions: The HDAC1-STAT3 epigenetic axis regulated the immunosuppressive TIME in osimertinib-resistant NSCLC via CSN3-PD-L1-mediated T cell suppression and CCL2-dependent myeloid cell recruitment, thereby sustaining immunotherapeutic resistance.",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 4,
+            "evidence": "Methods: Transcriptomic analysis of patient samples was used to correlate HDAC family expression with ICI response in patients with EGFR-mutant NSCLC treated with immunochemotherapy.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "extraction": {
+        "fields": {
+          "mechanism": {
+            "value": "HDAC1-STAT3-CSN3-PD-L1 axis",
+            "sentence": 9,
+            "quote": "This previously uncharacterized HDAC1-STAT3-CSN3 axis stabilized programmed death-ligand 1‌ (PD-L1) via the PCI domain (for proteasome, COP9, and initiation factor 3) of CSN3 (inducing T cell dysfunction) and drove CCL2-mediated tumor-associated macrophage recruitment and M2 polarization, collectively promoting dual-pronged immune evasion."
+          },
+          "variant": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "context": {
+            "value": "osimertinib-resistant NSCLC",
+            "sentence": 11,
+            "quote": "The HDAC1-STAT3 epigenetic axis regulated the immunosuppressive TIME in osimertinib-resistant NSCLC via CSN3-PD-L1-mediated T cell suppression and CCL2-dependent myeloid cell recruitment, thereby sustaining immunotherapeutic resistance."
+          },
+          "drug": {
+            "value": "FD1903",
+            "sentence": 10,
+            "quote": "Furthermore, we developed FD1903, a romidepsin-derived class I HDAC inhibitor with enhanced selectivity, which disrupted this epigenetic pathway, reversed immune escape, and synergized with ICIs to suppress tumor growth."
+          },
+          "setting": {
+            "value": "osimertinib-resistant",
+            "sentence": 6,
+            "quote": "The effects of HDAC1 inhibition and anti-programmed cell death protein 1‌ antibody‌ (anti-PD-1) cotreatment were evaluated using humanized osimertinib-resistant NSCLC xenograft models and an in vitro coculture system with human peripheral blood mononuclear cells."
+          },
+          "study_type": {
+            "value": "xenograft models and an in vitro coculture system",
+            "sentence": 6,
+            "quote": "The effects of HDAC1 inhibition and anti-programmed cell death protein 1‌ antibody‌ (anti-PD-1) cotreatment were evaluated using humanized osimertinib-resistant NSCLC xenograft models and an in vitro coculture system with human peripheral blood mononuclear cells."
+          },
+          "n_patients": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "finding_type": {
+            "value": "resistance mechanism",
+            "sentence": 9,
+            "quote": "This previously uncharacterized HDAC1-STAT3-CSN3 axis stabilized programmed death-ligand 1‌ (PD-L1) via the PCI domain (for proteasome, COP9, and initiation factor 3) of CSN3 (inducing T cell dysfunction) and drove CCL2-mediated tumor-associated macrophage recruitment and M2 polarization, collectively promoting dual-pronged immune evasion."
+          },
+          "key_finding": {
+            "value": "The HDAC1-STAT3 epigenetic axis regulated the immunosuppressive TIME in osimertinib-resistant NSCLC via CSN3-PD-L1-mediated T cell suppression and CCL2-dependent myeloid cell recruitment, thereby sustaining immunotherapeutic resistance.",
+            "sentence": 11,
+            "quote": "The HDAC1-STAT3 epigenetic axis regulated the immunosuppressive TIME in osimertinib-resistant NSCLC via CSN3-PD-L1-mediated T cell suppression and CCL2-dependent myeloid cell recruitment, thereby sustaining immunotherapeutic resistance."
+          }
+        },
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "summary": {
+        "text": "In osimertinib-resistant NSCLC, the HDAC1-STAT3 epigenetic axis sustains immunotherapeutic resistance by regulating the immunosuppressive tumor microenvironment through CSN3-PD-L1-mediated T cell suppression and CCL2-dependent myeloid cell recruitment. This mechanism was identified in xenograft models and an in vitro coculture system, where the drug FD1903 was evaluated.",
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "code_checks": {
+        "fields": {
+          "mechanism": {
+            "passed": true,
+            "problems": []
+          },
+          "context": {
+            "passed": true,
+            "problems": []
+          },
+          "drug": {
+            "passed": true,
+            "problems": []
+          },
+          "setting": {
+            "passed": true,
+            "problems": []
+          },
+          "study_type": {
+            "passed": true,
+            "problems": []
+          },
+          "finding_type": {
+            "passed": true,
+            "problems": []
+          },
+          "key_finding": {
+            "passed": true,
+            "problems": []
+          }
+        },
+        "summary": {
+          "passed": true,
+          "problems": []
+        }
+      },
+      "model_check": {
+        "claims": [
+          {
+            "kind": "field",
+            "id": "mechanism",
+            "text": "mechanism: HDAC1-STAT3-CSN3-PD-L1 axis",
+            "verdict": "supported",
+            "evidence": "Mechanistically, nuclear HDAC1 deacetylated signal transducer and activator of transcription 3 (‌STAT3), promoting its phosphorylation and subsequent transcriptional activation of cytosolic osmer protein9 signalosome subunit 3 (CSN3) and C-C motif ligand 2 (CCL2)."
+          },
+          {
+            "kind": "field",
+            "id": "context",
+            "text": "context: osimertinib-resistant NSCLC",
+            "verdict": "supported",
+            "evidence": "Conclusions: The HDAC1-STAT3 epigenetic axis regulated the immunosuppressive TIME in osimertinib-resistant NSCLC via CSN3-PD-L1-mediated T cell suppression and CCL2-dependent myeloid cell recruitment, thereby sustaining immunotherapeutic resistance."
+          },
+          {
+            "kind": "field",
+            "id": "drug",
+            "text": "drug: FD1903",
+            "verdict": "supported",
+            "evidence": "Furthermore, we developed FD1903, a romidepsin-derived class I HDAC inhibitor with enhanced selectivity, which disrupted this epigenetic pathway, reversed immune escape, and synergized with ICIs to suppress tumor growth."
+          },
+          {
+            "kind": "field",
+            "id": "setting",
+            "text": "setting: osimertinib-resistant",
+            "verdict": "supported",
+            "evidence": "Conclusions: The HDAC1-STAT3 epigenetic axis regulated the immunosuppressive TIME in osimertinib-resistant NSCLC via CSN3-PD-L1-mediated T cell suppression and CCL2-dependent myeloid cell recruitment, thereby sustaining immunotherapeutic resistance."
+          },
+          {
+            "kind": "field",
+            "id": "study_type",
+            "text": "study_type: xenograft models and an in vitro coculture system (classification)",
+            "verdict": "supported",
+            "evidence": "The effects of HDAC1 inhibition and anti-programmed cell death protein 1‌ antibody‌ (anti-PD-1) cotreatment were evaluated using humanized osimertinib-resistant NSCLC xenograft models and an in vitro coculture system with human peripheral blood mononuclear cells."
+          },
+          {
+            "kind": "field",
+            "id": "finding_type",
+            "text": "finding_type: resistance mechanism (classification)",
+            "verdict": "supported",
+            "evidence": "Conclusions: The HDAC1-STAT3 epigenetic axis regulated the immunosuppressive TIME in osimertinib-resistant NSCLC via CSN3-PD-L1-mediated T cell suppression and CCL2-dependent myeloid cell recruitment, thereby sustaining immunotherapeutic resistance."
+          },
+          {
+            "kind": "field",
+            "id": "key_finding",
+            "text": "key_finding: The HDAC1-STAT3 epigenetic axis regulated the immunosuppressive TIME in osimertinib-resistant NSCLC via CSN3-PD-L1-mediated T cell suppression and CCL2-dependent myeloid cell recruitment, thereby sustaining immunotherapeutic resistance.",
+            "verdict": "supported",
+            "evidence": "Conclusions: The HDAC1-STAT3 epigenetic axis regulated the immunosuppressive TIME in osimertinib-resistant NSCLC via CSN3-PD-L1-mediated T cell suppression and CCL2-dependent myeloid cell recruitment, thereby sustaining immunotherapeutic resistance."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 1",
+            "text": "In osimertinib-resistant NSCLC, the HDAC1-STAT3 epigenetic axis sustains immunotherapeutic resistance by regulating the immunosuppressive tumor microenvironment through CSN3-PD-L1-mediated T cell suppression and CCL2-dependent myeloid cell recruitment.",
+            "verdict": "supported",
+            "evidence": "Conclusions: The HDAC1-STAT3 epigenetic axis regulated the immunosuppressive TIME in osimertinib-resistant NSCLC via CSN3-PD-L1-mediated T cell suppression and CCL2-dependent myeloid cell recruitment, thereby sustaining immunotherapeutic resistance."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 2",
+            "text": "This mechanism was identified in xenograft models and an in vitro coculture system, where the drug FD1903 was evaluated.",
+            "verdict": "beyond",
+            "evidence": null
+          }
+        ],
+        "omitted": [],
+        "model": "groq/openai/gpt-oss-120b"
+      },
+      "check_stamp": "groq/openai/gpt-oss-120b:dc5c5257c358",
+      "route": {
+        "outcome": "review",
+        "reasons": [
+          "Summary sentence 2: the second model could not find this in the abstract."
+        ],
+        "problems": 1,
+        "notes": []
+      }
+    },
+    {
+      "paper": {
+        "pmid": "43188864",
+        "title": "EATON: A Phase I Investigator-Initiated Trial of Nazartinib (EGF816) and Trametinib in EGFR-Mutant Non-Small Cell Lung Cancer (AIO-TRK-0216).",
+        "abstract": "Purpose: EGFR tyrosine kinase inhibitors (TKIs) are standard of care for patients with EGFR-mutant non-small cell lung cancer (NSCLC). However, acquired resistance is universal, with RAS/RAF/MEK pathway activation representing a recurrent off-target mechanism. We conducted EATON, a phase I dose-escalation investigator-initiated trial evaluating nazartinib (formerly EGF816), a third-generation EGFR TKI, combined with the MEK1/2 inhibitor trametinib. Methods: EATON (NCT03516214) was a single-arm, open-label, international, multicenter phase I trial. Patients with EGFR-mutant (del19 or p.L858R) advanced NSCLC, either treatment-naïve or progressed on prior EGFR TKI, were eligible. Dose escalation followed a modified cumulative 3+3 design. The primary endpoint was the maximum tolerated dose (MTD)/recommended phase II dose (RP2D). Translational analyses included the correlation of efficacy with molecular factors. Results: Nineteen patients received treatment across three dose levels. Four dose-limiting toxicities occurred: three Grade 3 CPK elevations at dose level 1 and one Grade 3 hypertension at dose level 2. The RP2D was defined as nazartinib 100 mg QD plus trametinib 1 mg QD. Treatment-related AEs of any grade occurred in all patients, whereof 52.4% had Grade ≥3 events. ORR was 5.3% (95% CI 0.13 - 26.03) and DCR was 36.8% (95% CI 16.32 - 61.64). Of note, the single partial response occurred in a TKI-naïve patient. Median PFS was 2.0 months (95% CI 1.74-2.20). No association of biomarkers and response could be established. Conclusions: Nazartinib plus trametinib showed a challenging safety profile and insufficient antitumor activity in the unselected population, underscoring the need for biomarker-driven patient selection in future EGFR-MEK combination strategies.",
+        "sentences": [
+          "Purpose: EGFR tyrosine kinase inhibitors (TKIs) are standard of care for patients with EGFR-mutant non-small cell lung cancer (NSCLC).",
+          "However, acquired resistance is universal, with RAS/RAF/MEK pathway activation representing a recurrent off-target mechanism.",
+          "We conducted EATON, a phase I dose-escalation investigator-initiated trial evaluating nazartinib (formerly EGF816), a third-generation EGFR TKI, combined with the MEK1/2 inhibitor trametinib.",
+          "Methods: EATON (NCT03516214) was a single-arm, open-label, international, multicenter phase I trial.",
+          "Patients with EGFR-mutant (del19 or p.L858R) advanced NSCLC, either treatment-naïve or progressed on prior EGFR TKI, were eligible.",
+          "Dose escalation followed a modified cumulative 3+3 design.",
+          "The primary endpoint was the maximum tolerated dose (MTD)/recommended phase II dose (RP2D).",
+          "Translational analyses included the correlation of efficacy with molecular factors.",
+          "Results: Nineteen patients received treatment across three dose levels.",
+          "Four dose-limiting toxicities occurred: three Grade 3 CPK elevations at dose level 1 and one Grade 3 hypertension at dose level 2.",
+          "The RP2D was defined as nazartinib 100 mg QD plus trametinib 1 mg QD.",
+          "Treatment-related AEs of any grade occurred in all patients, whereof 52.4% had Grade ≥3 events.",
+          "ORR was 5.3% (95% CI 0.13 - 26.03) and DCR was 36.8% (95% CI 16.32 - 61.64).",
+          "Of note, the single partial response occurred in a TKI-naïve patient.",
+          "Median PFS was 2.0 months (95% CI 1.74-2.20).",
+          "No association of biomarkers and response could be established.",
+          "Conclusions: Nazartinib plus trametinib showed a challenging safety profile and insufficient antitumor activity in the unselected population, underscoring the need for biomarker-driven patient selection in future EGFR-MEK combination strategies."
+        ],
+        "journal": "Cancer Res Commun",
+        "year": "2026",
+        "authors": [
+          "Michels S",
+          "Frank J",
+          "Chen Z",
+          "Fassunke J",
+          "Felip E",
+          "Iranzo P",
+          "Sebastian M",
+          "Althoff F",
+          "Schuler M",
+          "Wiesweg M",
+          "Wermke M",
+          "Rosell R",
+          "Deschler-Baier B",
+          "Ruge L",
+          "Scheffler M",
+          "Fischer RN",
+          "John F",
+          "Riedel R",
+          "Weber JP",
+          "Scharpenseel H",
+          "Adams A",
+          "Heiden P",
+          "Zaburannyi N",
+          "Hillmer AM",
+          "Terjung I",
+          "Merkelbach-Bruse S",
+          "Büttner R",
+          "Nogova L",
+          "Hellmich M",
+          "Fuhr U",
+          "Wolf J"
+        ],
+        "doi": "10.1158/2767-9764.CRC-26-0663",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "abstract_sha256": "875eabec730d6131c952da5f85f277e1cb7d2d25186793712abd91d70149a84c",
+        "found_by": [
+          "second"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43188864/"
+      },
+      "screening": {
+        "decision": "exclude",
+        "reason": "Does not meet: drug.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 5,
+            "evidence": "Patients with EGFR-mutant (del19 or p.L858R) advanced NSCLC, either treatment-naïve or progressed on prior EGFR TKI, were eligible.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "no",
+            "sentence": 3,
+            "evidence": "We conducted EATON, a phase I dose-escalation investigator-initiated trial evaluating nazartinib (formerly EGF816), a third-generation EGFR TKI, combined with the MEK1/2 inhibitor trametinib.",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "unclear",
+            "sentence": null,
+            "evidence": null,
+            "grounded": false
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "We conducted EATON, a phase I dose-escalation investigator-initiated trial evaluating nazartinib (formerly EGF816), a third-generation EGFR TKI, combined with the MEK1/2 inhibitor trametinib.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "route": {
+        "outcome": "excluded",
+        "reasons": [
+          "Does not meet: drug."
+        ],
+        "problems": 0
+      }
+    },
+    {
+      "paper": {
+        "pmid": "43169315",
+        "title": "Structural and Enzyme Kinetic Basis Underpinning the Activity of 4-Anilinoquinazoline-Based Fourth-Generation EGFR Inhibitors.",
+        "abstract": "Acquired resistance to epidermal growth factor receptor (EGFR) tyrosine kinase inhibitors (TKIs) remains a major challenge in the treatment of EGFR mutant non-small cell lung cancer (NSCLC). The EGFR gatekeeper mutation T790M confers resistance to first-generation EGFR inhibitors that act through ATP competition by increasing the affinity of the kinase for ATP. Third-generation inhibitors partially overcome this limitation by forming a covalent bond with Cys797, thereby enhancing their ability to compete with ATP; however, the C797S mutation abolishes this covalent interaction and leads to renewed drug resistance. To overcome C797S-mediated resistance, a range of so-called fourth-generation inhibitors have been developed, some of which retain the classical 4-anilinoquinazoline scaffold. In this study, we compared the potencies of two such candidate compounds, BDTX-1535 and WSD0922, together with first- and second-generation inhibitors that also share the 4-anilinoquinazoline scaffold, in clinically relevant cell models harboring EGFR C797S with or without T790M mutation. By combining the experimentally determined structure of EGFR/BDTX-1535 complex, molecular docking models of WSD0922, and analysis of the effects of the C797S mutation on EGFR kinase kinetics, we sought to explore structural and enzymatic factors associated with differences in inhibitor potency. These findings provide comparative insight into the behavior of 4-anilinoquinazoline-based EGFR inhibitors and may help guide subsequent inhibitor optimization.",
+        "sentences": [
+          "Acquired resistance to epidermal growth factor receptor (EGFR) tyrosine kinase inhibitors (TKIs) remains a major challenge in the treatment of EGFR mutant non-small cell lung cancer (NSCLC).",
+          "The EGFR gatekeeper mutation T790M confers resistance to first-generation EGFR inhibitors that act through ATP competition by increasing the affinity of the kinase for ATP.",
+          "Third-generation inhibitors partially overcome this limitation by forming a covalent bond with Cys797, thereby enhancing their ability to compete with ATP; however, the C797S mutation abolishes this covalent interaction and leads to renewed drug resistance.",
+          "To overcome C797S-mediated resistance, a range of so-called fourth-generation inhibitors have been developed, some of which retain the classical 4-anilinoquinazoline scaffold.",
+          "In this study, we compared the potencies of two such candidate compounds, BDTX-1535 and WSD0922, together with first- and second-generation inhibitors that also share the 4-anilinoquinazoline scaffold, in clinically relevant cell models harboring EGFR C797S with or without T790M mutation.",
+          "By combining the experimentally determined structure of EGFR/BDTX-1535 complex, molecular docking models of WSD0922, and analysis of the effects of the C797S mutation on EGFR kinase kinetics, we sought to explore structural and enzymatic factors associated with differences in inhibitor potency.",
+          "These findings provide comparative insight into the behavior of 4-anilinoquinazoline-based EGFR inhibitors and may help guide subsequent inhibitor optimization."
+        ],
+        "journal": "ACS Omega",
+        "year": "2026",
+        "authors": [
+          "Luo X",
+          "Huang W",
+          "Hao J",
+          "Yan XE",
+          "Kong LL",
+          "Han R",
+          "Deng XM",
+          "Yun CH"
+        ],
+        "doi": "10.1021/acsomega.6c06071",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "abstract_sha256": "881b0868e53c061e1376253712d1095e4c209e4d8f162ce8b7a55c89606ece8f",
+        "found_by": [
+          "second"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43169315/"
+      },
+      "screening": {
+        "decision": "include",
+        "reason": "Included because unclear on: drug, resistance. Unclear counts as include, so nothing relevant is dropped.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 5,
+            "evidence": "In this study, we compared the potencies of two such candidate compounds, BDTX-1535 and WSD0922, together with first- and second-generation inhibitors that also share the 4-anilinoquinazoline scaffold, in clinically relevant cell models harboring EGFR C797S with or without T790M mutation.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "unclear",
+            "sentence": null,
+            "evidence": null,
+            "grounded": false
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "unclear",
+            "sentence": null,
+            "evidence": null,
+            "grounded": false
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 5,
+            "evidence": "In this study, we compared the potencies of two such candidate compounds, BDTX-1535 and WSD0922, together with first- and second-generation inhibitors that also share the 4-anilinoquinazoline scaffold, in clinically relevant cell models harboring EGFR C797S with or without T790M mutation.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "extraction": {
+        "fields": {
+          "mechanism": {
+            "value": "C797S mutation abolishes this covalent interaction and leads to renewed drug resistance",
+            "sentence": 3,
+            "quote": "the C797S mutation abolishes this covalent interaction and leads to renewed drug resistance"
+          },
+          "variant": {
+            "value": "C797S",
+            "sentence": 3,
+            "quote": "C797S mutation"
+          },
+          "context": {
+            "value": "with or without T790M mutation",
+            "sentence": 5,
+            "quote": "with or without T790M mutation"
+          },
+          "drug": {
+            "value": "BDTX-1535 and WSD0922",
+            "sentence": 5,
+            "quote": "BDTX-1535 and WSD0922"
+          },
+          "setting": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "study_type": {
+            "value": "cell-line study",
+            "sentence": 5,
+            "quote": "in clinically relevant cell models"
+          },
+          "n_patients": {
+            "value": null,
+            "sentence": null,
+            "quote": null
+          },
+          "finding_type": {
+            "value": "other",
+            "sentence": 7,
+            "quote": "These findings provide comparative insight into the behavior of 4-anilinoquinazoline-based EGFR inhibitors and may help guide subsequent inhibitor optimization."
+          },
+          "key_finding": {
+            "value": "These findings provide comparative insight into the behavior of 4-anilinoquinazoline-based EGFR inhibitors and may help guide subsequent inhibitor optimization.",
+            "sentence": 7,
+            "quote": "These findings provide comparative insight into the behavior of 4-anilinoquinazoline-based EGFR inhibitors and may help guide subsequent inhibitor optimization."
+          }
+        },
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "summary": {
+        "text": "The C797S mutation, occurring with or without T790M, abolishes the covalent interaction of 4-anilinoquinazoline-based EGFR inhibitors BDTX-1535 and WSD0922, leading to renewed drug resistance. These cell-line findings provide comparative insights into the behavior of these inhibitors to guide subsequent optimization.",
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "code_checks": {
+        "fields": {
+          "mechanism": {
+            "passed": true,
+            "problems": []
+          },
+          "variant": {
+            "passed": true,
+            "problems": []
+          },
+          "context": {
+            "passed": true,
+            "problems": []
+          },
+          "drug": {
+            "passed": true,
+            "problems": []
+          },
+          "study_type": {
+            "passed": true,
+            "problems": []
+          },
+          "finding_type": {
+            "passed": true,
+            "problems": []
+          },
+          "key_finding": {
+            "passed": true,
+            "problems": []
+          }
+        },
+        "summary": {
+          "passed": true,
+          "problems": []
+        }
+      },
+      "model_check": {
+        "claims": [
+          {
+            "kind": "field",
+            "id": "mechanism",
+            "text": "mechanism: C797S mutation abolishes this covalent interaction and leads to renewed drug resistance",
+            "verdict": "supported",
+            "evidence": "Third-generation inhibitors partially overcome this limitation by forming a covalent bond with Cys797, thereby enhancing their ability to compete with ATP; however, the C797S mutation abolishes this covalent interaction and leads to renewed drug resistance."
+          },
+          {
+            "kind": "field",
+            "id": "variant",
+            "text": "variant: C797S",
+            "verdict": "supported",
+            "evidence": "Third-generation inhibitors partially overcome this limitation by forming a covalent bond with Cys797, thereby enhancing their ability to compete with ATP; however, the C797S mutation abolishes this covalent interaction and leads to renewed drug resistance."
+          },
+          {
+            "kind": "field",
+            "id": "context",
+            "text": "context: with or without T790M mutation",
+            "verdict": "supported",
+            "evidence": "In this study, we compared the potencies of two such candidate compounds, BDTX-1535 and WSD0922, together with first- and second-generation inhibitors that also share the 4-anilinoquinazoline scaffold, in clinically relevant cell models harboring EGFR C797S with or without T790M mutation."
+          },
+          {
+            "kind": "field",
+            "id": "drug",
+            "text": "drug: BDTX-1535 and WSD0922",
+            "verdict": "supported",
+            "evidence": "In this study, we compared the potencies of two such candidate compounds, BDTX-1535 and WSD0922, together with first- and second-generation inhibitors that also share the 4-anilinoquinazoline scaffold, in clinically relevant cell models harboring EGFR C797S with or without T790M mutation."
+          },
+          {
+            "kind": "field",
+            "id": "study_type",
+            "text": "study_type: cell-line study (classification)",
+            "verdict": "supported",
+            "evidence": "In this study, we compared the potencies of two such candidate compounds, BDTX-1535 and WSD0922, together with first- and second-generation inhibitors that also share the 4-anilinoquinazoline scaffold, in clinically relevant cell models harboring EGFR C797S with or without T790M mutation."
+          },
+          {
+            "kind": "field",
+            "id": "finding_type",
+            "text": "finding_type: other (classification)",
+            "verdict": "beyond",
+            "evidence": null
+          },
+          {
+            "kind": "field",
+            "id": "key_finding",
+            "text": "key_finding: These findings provide comparative insight into the behavior of 4-anilinoquinazoline-based EGFR inhibitors and may help guide subsequent inhibitor optimization.",
+            "verdict": "supported",
+            "evidence": "These findings provide comparative insight into the behavior of 4-anilinoquinazoline-based EGFR inhibitors and may help guide subsequent inhibitor optimization."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 1",
+            "text": "The C797S mutation, occurring with or without T790M, abolishes the covalent interaction of 4-anilinoquinazoline-based EGFR inhibitors BDTX-1535 and WSD0922, leading to renewed drug resistance.",
+            "verdict": "beyond",
+            "evidence": null
+          },
+          {
+            "kind": "summary",
+            "id": "summary 2",
+            "text": "These cell-line findings provide comparative insights into the behavior of these inhibitors to guide subsequent optimization.",
+            "verdict": "beyond",
+            "evidence": null
+          }
+        ],
+        "omitted": [
+          "first- and second-generation inhibitors that also share the 4-anilinoquinazoline scaffold were compared in the study"
+        ],
+        "model": "groq/openai/gpt-oss-120b"
+      },
+      "check_stamp": "groq/openai/gpt-oss-120b:dc5c5257c358",
+      "route": {
+        "outcome": "review",
+        "reasons": [
+          "Screening could not tell from the abstract whether it meets “Drug”.",
+          "Screening could not tell from the abstract whether it meets “Resistance”.",
+          "Summary sentence 1: the second model could not find this in the abstract.",
+          "Summary sentence 2: the second model could not find this in the abstract.",
+          "The second model found 1 relevant finding the record leaves out."
+        ],
+        "problems": 3,
+        "notes": [
+          "Finding type: a judgement the second model could not confirm from the abstract."
+        ]
+      }
+    }
+  ],
+  "misses": {
+    "capture_recapture": {
+      "primary": 7,
+      "secondary": 5,
+      "both": 4,
+      "found": 8,
+      "only_secondary": [
+        "43169315"
+      ],
+      "only_primary": [
+        "43182571",
+        "43190313",
+        "43190510"
+      ],
+      "estimate": 8.6,
+      "low": 8,
+      "high": 11,
+      "missed": 1,
+      "note": "Assumes the two searches find papers independently. They are built from different terms for that reason, but some dependence remains, which makes the estimate a lower bound."
+    },
+    "audit_sample": [
+      "43184808",
+      "43186872",
+      "43188864"
+    ]
+  },
+  "audit": {
+    "started": "2026-12-17T11:43:21+00:00",
+    "finished": "2026-12-17T11:43:22+00:00",
+    "litwatch_version": "0.1.0",
+    "python": "3.12.16",
+    "writer_model": "groq/qwen/qwen3.8-27b",
+    "checker_model": "groq/openai/gpt-oss-120b",
+    "prompt_versions": {
+      "screen": "eaa3d4601ee4",
+      "extract": "06d9f4c5c64a",
+      "summary": "9aeff6edc1a3",
+      "check": "dc5c5257c358"
+    },
+    "topic_sha256": "c779c10082e50292a41ce601072b71a9ec0f96781b9f21cc1433fb3a6e5869c1"
+  }
+}

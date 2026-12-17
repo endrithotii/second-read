@@ -1,5 +1,5 @@
 {
-  "run_id": "egfr-osimertinib-resistance-2026-12-16-160055",
+  "run_id": "egfr-osimertinib-resistance-2026-12-17-114321",
   "topic": {
     "id": "egfr-osimertinib-resistance",
     "name": "EGFR-mutant lung cancer: resistance to osimertinib",
@@ -93,8 +93,8 @@
     }
   },
   "window": {
-    "start": "2026-12-10",
-    "end": "2026-12-16"
+    "start": "2026-12-11",
+    "end": "2026-12-17"
   },
   "searches": {
     "main": {
@@ -108,8 +108,7 @@
         "43182571",
         "43173436",
         "43172360",
-        "43168808",
-        "43166144"
+        "43168808"
       ]
     },
     "second": {
@@ -121,10 +120,7 @@
         "43173436",
         "43172360",
         "43169315",
-        "43168808",
-        "43166776",
-        "43166144",
-        "43163036"
+        "43168808"
       ]
     }
   },
@@ -2064,268 +2060,6 @@
     },
     {
       "paper": {
-        "pmid": "43166144",
-        "title": "Discovery and structure-activity relationship of 2,4-diaminopyrimidine derivatives possessing oxadiazoles moiety via a PLK1/EGFR dual-target strategy to overcome osimertinib acquired resistance.",
-        "abstract": "Acquired resistance to third-generation EGFR-TKIs, particularly osimertinib, poses a major clinical challenge in EGFR-mutant non-small cell lung cancer (NSCLC). Guided by molecular docking, we designed a novel series of 2,4-diaminopyrimidine derivatives via a scaffold-hopping strategy as PLK1/EGFR inhibitors. The optimized compound L12 exhibited potent and balanced inhibition against PLK1 and EGFR mutants, including the C797S triple mutant, while sparing wild-type EGFR. In an 80-kinase panel, L12 showed moderate overall kinase selectivity. At the cellular level, L12 effectively inhibited the proliferation of osimertinib-resistant H1975-OR and Ba/F3-C797S cells, showing superior potency to osimertinib, while exhibiting weaker activity against A549 cells (wild-type EGFR). It also induced pronounced G2/M arrest and apoptosis in H1975-OR cells. Molecular dynamics simulations confirmed stable binding to both ATP-binding pockets. Furthermore, a 7-day repeated-dose toxicity study in ICR mice indicated that L12 was well-tolerated without obvious histopathological abnormalities. Despite this favorable safety profile, its moderate kinase selectivity and low oral bioavailability (4.5%) underscore the need for further structural optimization. Overall, L12 represents a promising lead compound for overcoming osimertinib resistance in NSCLC.",
-        "sentences": [
-          "Acquired resistance to third-generation EGFR-TKIs, particularly osimertinib, poses a major clinical challenge in EGFR-mutant non-small cell lung cancer (NSCLC).",
-          "Guided by molecular docking, we designed a novel series of 2,4-diaminopyrimidine derivatives via a scaffold-hopping strategy as PLK1/EGFR inhibitors.",
-          "The optimized compound L12 exhibited potent and balanced inhibition against PLK1 and EGFR mutants, including the C797S triple mutant, while sparing wild-type EGFR.",
-          "In an 80-kinase panel, L12 showed moderate overall kinase selectivity.",
-          "At the cellular level, L12 effectively inhibited the proliferation of osimertinib-resistant H1975-OR and Ba/F3-C797S cells, showing superior potency to osimertinib, while exhibiting weaker activity against A549 cells (wild-type EGFR).",
-          "It also induced pronounced G2/M arrest and apoptosis in H1975-OR cells.",
-          "Molecular dynamics simulations confirmed stable binding to both ATP-binding pockets.",
-          "Furthermore, a 7-day repeated-dose toxicity study in ICR mice indicated that L12 was well-tolerated without obvious histopathological abnormalities.",
-          "Despite this favorable safety profile, its moderate kinase selectivity and low oral bioavailability (4.5%) underscore the need for further structural optimization.",
-          "Overall, L12 represents a promising lead compound for overcoming osimertinib resistance in NSCLC."
-        ],
-        "journal": "Eur J Med Chem",
-        "year": "2026",
-        "authors": [
-          "Li Z",
-          "Zhang W",
-          "Wei Y",
-          "Yue H",
-          "Gu C",
-          "Li L",
-          "Zhu M",
-          "Zheng M",
-          "Luo J",
-          "Gong P",
-          "Li D",
-          "Zhu X",
-          "Hou Y"
-        ],
-        "doi": "10.1016/j.ejmech.2026.119588",
-        "publication_types": [
-          "Journal Article"
-        ],
-        "abstract_sha256": "d86638d6c2b31744391023dfe7cd9118a3cf5ff39fa0f7471583498183f00538",
-        "found_by": [
-          "main",
-          "second"
-        ],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43166144/"
-      },
-      "screening": {
-        "decision": "include",
-        "reason": "Meets all required criteria.",
-        "criteria": [
-          {
-            "id": "population",
-            "required": true,
-            "answer": "yes",
-            "sentence": 1,
-            "evidence": "Acquired resistance to third-generation EGFR-TKIs, particularly osimertinib, poses a major clinical challenge in EGFR-mutant non-small cell lung cancer (NSCLC).",
-            "grounded": true
-          },
-          {
-            "id": "drug",
-            "required": true,
-            "answer": "yes",
-            "sentence": 1,
-            "evidence": "Acquired resistance to third-generation EGFR-TKIs, particularly osimertinib, poses a major clinical challenge in EGFR-mutant non-small cell lung cancer (NSCLC).",
-            "grounded": true
-          },
-          {
-            "id": "resistance",
-            "required": true,
-            "answer": "yes",
-            "sentence": 5,
-            "evidence": "At the cellular level, L12 effectively inhibited the proliferation of osimertinib-resistant H1975-OR and Ba/F3-C797S cells, showing superior potency to osimertinib, while exhibiting weaker activity against A549 cells (wild-type EGFR).",
-            "grounded": true
-          },
-          {
-            "id": "primary_data",
-            "required": false,
-            "answer": "yes",
-            "sentence": 3,
-            "evidence": "The optimized compound L12 exhibited potent and balanced inhibition against PLK1 and EGFR mutants, including the C797S triple mutant, while sparing wild-type EGFR.",
-            "grounded": true
-          }
-        ],
-        "model": "groq/qwen/qwen3.8-27b"
-      },
-      "extraction": {
-        "fields": {
-          "mechanism": {
-            "value": "PLK1/EGFR dual-target strategy",
-            "sentence": 0,
-            "quote": "PLK1/EGFR dual-target strategy"
-          },
-          "variant": {
-            "value": "C797S triple mutant",
-            "sentence": 3,
-            "quote": "C797S triple mutant"
-          },
-          "context": {
-            "value": "osimertinib acquired resistance",
-            "sentence": 0,
-            "quote": "osimertinib acquired resistance"
-          },
-          "drug": {
-            "value": "L12",
-            "sentence": 3,
-            "quote": "L12"
-          },
-          "setting": {
-            "value": "osimertinib acquired resistance",
-            "sentence": 0,
-            "quote": "osimertinib acquired resistance"
-          },
-          "study_type": {
-            "value": "cell-line study",
-            "sentence": 5,
-            "quote": "At the cellular level, L12 effectively inhibited the proliferation of osimertinib-resistant H1975-OR and Ba/F3-C797S cells"
-          },
-          "n_patients": {
-            "value": null,
-            "sentence": null,
-            "quote": null
-          },
-          "finding_type": {
-            "value": "other",
-            "sentence": 10,
-            "quote": "Overall, L12 represents a promising lead compound for overcoming osimertinib resistance in NSCLC."
-          },
-          "key_finding": {
-            "value": "L12 represents a promising lead compound for overcoming osimertinib resistance in NSCLC.",
-            "sentence": 10,
-            "quote": "L12 represents a promising lead compound for overcoming osimertinib resistance in NSCLC."
-          }
-        },
-        "model": "groq/qwen/qwen3.8-27b"
-      },
-      "summary": {
-        "text": "In a cell-line study addressing osimertinib acquired resistance in NSCLC, the compound L12 was evaluated using a PLK1/EGFR dual-target strategy against the C797S triple mutant. The study identified L12 as a promising lead compound for overcoming this resistance mechanism.",
-        "model": "groq/qwen/qwen3.8-27b"
-      },
-      "code_checks": {
-        "fields": {
-          "mechanism": {
-            "passed": true,
-            "problems": []
-          },
-          "variant": {
-            "passed": true,
-            "problems": []
-          },
-          "context": {
-            "passed": true,
-            "problems": []
-          },
-          "drug": {
-            "passed": true,
-            "problems": []
-          },
-          "setting": {
-            "passed": true,
-            "problems": []
-          },
-          "study_type": {
-            "passed": true,
-            "problems": []
-          },
-          "finding_type": {
-            "passed": true,
-            "problems": []
-          },
-          "key_finding": {
-            "passed": true,
-            "problems": []
-          }
-        },
-        "summary": {
-          "passed": true,
-          "problems": []
-        }
-      },
-      "model_check": {
-        "claims": [
-          {
-            "kind": "field",
-            "id": "mechanism",
-            "text": "mechanism: PLK1/EGFR dual-target strategy",
-            "verdict": "supported",
-            "evidence": "Guided by molecular docking, we designed a novel series of 2,4-diaminopyrimidine derivatives via a scaffold-hopping strategy as PLK1/EGFR inhibitors."
-          },
-          {
-            "kind": "field",
-            "id": "variant",
-            "text": "variant: C797S triple mutant",
-            "verdict": "supported",
-            "evidence": "The optimized compound L12 exhibited potent and balanced inhibition against PLK1 and EGFR mutants, including the C797S triple mutant, while sparing wild-type EGFR."
-          },
-          {
-            "kind": "field",
-            "id": "context",
-            "text": "context: osimertinib acquired resistance",
-            "verdict": "supported",
-            "evidence": "Acquired resistance to third-generation EGFR-TKIs, particularly osimertinib, poses a major clinical challenge in EGFR-mutant non-small cell lung cancer (NSCLC)."
-          },
-          {
-            "kind": "field",
-            "id": "drug",
-            "text": "drug: L12",
-            "verdict": "supported",
-            "evidence": "The optimized compound L12 exhibited potent and balanced inhibition against PLK1 and EGFR mutants, including the C797S triple mutant, while sparing wild-type EGFR."
-          },
-          {
-            "kind": "field",
-            "id": "setting",
-            "text": "setting: osimertinib acquired resistance",
-            "verdict": "supported",
-            "evidence": "Acquired resistance to third-generation EGFR-TKIs, particularly osimertinib, poses a major clinical challenge in EGFR-mutant non-small cell lung cancer (NSCLC)."
-          },
-          {
-            "kind": "field",
-            "id": "study_type",
-            "text": "study_type: cell-line study (classification)",
-            "verdict": "supported",
-            "evidence": "At the cellular level, L12 effectively inhibited the proliferation of osimertinib-resistant H1975-OR and Ba/F3-C797S cells, showing superior potency to osimertinib, while exhibiting weaker activity against A549 cells (wild-type EGFR)."
-          },
-          {
-            "kind": "field",
-            "id": "finding_type",
-            "text": "finding_type: other (classification)",
-            "verdict": "supported",
-            "evidence": "At the cellular level, L12 effectively inhibited the proliferation of osimertinib-resistant H1975-OR and Ba/F3-C797S cells, showing superior potency to osimertinib, while exhibiting weaker activity against A549 cells (wild-type EGFR)."
-          },
-          {
-            "kind": "field",
-            "id": "key_finding",
-            "text": "key_finding: L12 represents a promising lead compound for overcoming osimertinib resistance in NSCLC.",
-            "verdict": "supported",
-            "evidence": "Overall, L12 represents a promising lead compound for overcoming osimertinib resistance in NSCLC."
-          },
-          {
-            "kind": "summary",
-            "id": "summary 1",
-            "text": "In a cell-line study addressing osimertinib acquired resistance in NSCLC, the compound L12 was evaluated using a PLK1/EGFR dual-target strategy against the C797S triple mutant.",
-            "verdict": "supported",
-            "evidence": "The optimized compound L12 exhibited potent and balanced inhibition against PLK1 and EGFR mutants, including the C797S triple mutant, while sparing wild-type EGFR."
-          },
-          {
-            "kind": "summary",
-            "id": "summary 2",
-            "text": "The study identified L12 as a promising lead compound for overcoming this resistance mechanism.",
-            "verdict": "supported",
-            "evidence": "Overall, L12 represents a promising lead compound for overcoming osimertinib resistance in NSCLC."
-          }
-        ],
-        "omitted": [],
-        "model": "groq/openai/gpt-oss-120b"
-      },
-      "check_stamp": "groq/openai/gpt-oss-120b:dc5c5257c358",
-      "route": {
-        "outcome": "accepted",
-        "reasons": [],
-        "problems": 0,
-        "notes": []
-      }
-    },
-    {
-      "paper": {
         "pmid": "43188864",
         "title": "EATON: A Phase I Investigator-Initiated Trial of Nazartinib (EGF816) and Trametinib in EGFR-Mutant Non-Small Cell Lung Cancer (AIO-TRK-0216).",
         "abstract": "Purpose: EGFR tyrosine kinase inhibitors (TKIs) are standard of care for patients with EGFR-mutant non-small cell lung cancer (NSCLC). However, acquired resistance is universal, with RAS/RAF/MEK pathway activation representing a recurrent off-target mechanism. We conducted EATON, a phase I dose-escalation investigator-initiated trial evaluating nazartinib (formerly EGF816), a third-generation EGFR TKI, combined with the MEK1/2 inhibitor trametinib. Methods: EATON (NCT03516214) was a single-arm, open-label, international, multicenter phase I trial. Patients with EGFR-mutant (del19 or p.L858R) advanced NSCLC, either treatment-naïve or progressed on prior EGFR TKI, were eligible. Dose escalation followed a modified cumulative 3+3 design. The primary endpoint was the maximum tolerated dose (MTD)/recommended phase II dose (RP2D). Translational analyses included the correlation of efficacy with molecular factors. Results: Nineteen patients received treatment across three dose levels. Four dose-limiting toxicities occurred: three Grade 3 CPK elevations at dose level 1 and one Grade 3 hypertension at dose level 2. The RP2D was defined as nazartinib 100 mg QD plus trametinib 1 mg QD. Treatment-related AEs of any grade occurred in all patients, whereof 52.4% had Grade ≥3 events. ORR was 5.3% (95% CI 0.13 - 26.03) and DCR was 36.8% (95% CI 16.32 - 61.64). Of note, the single partial response occurred in a TKI-naïve patient. Median PFS was 2.0 months (95% CI 1.74-2.20). No association of biomarkers and response could be established. Conclusions: Nazartinib plus trametinib showed a challenging safety profile and insufficient antitumor activity in the unselected population, underscoring the need for biomarker-driven patient selection in future EGFR-MEK combination strategies.",
@@ -2691,185 +2425,14 @@
           "Finding type: a judgement the second model could not confirm from the abstract."
         ]
       }
-    },
-    {
-      "paper": {
-        "pmid": "43166776",
-        "title": "Metabolic reprogramming in advanced EGFR-mutant non-small cell lung cancer: Resistance mechanisms, therapeutic vulnerabilities, and translational challenges.",
-        "abstract": "Metabolic reprogramming is increasingly recognized as a determinant of response and resistance to epidermal growth factor receptor tyrosine kinase inhibitors (EGFR-TKIs) in EGFR-mutant non-small cell lung cancer (NSCLC). This structured narrative review critically examines state-dependent metabolic adaptations in untreated tumors, drug-tolerant persisters, and acquired resistance. Evidence supports functional roles for altered glucose flux, redox buffering, lipid synthesis and membrane remodeling, fatty acid oxidation, amino acid utilization, and ferroptosis defense. However, many proposed dependencies remain model-specific, and protein depletion or changes in metabolite abundance or enzyme expression alone do not establish dependence on metabolic activity. Pemetrexed-containing chemotherapy provides a clinical link to folate-dependent nucleotide synthesis. Clinical evidence for metabolic biomarkers and combination therapies remains limited, with inconsistent findings for repurposed agents such as metformin and statins. Translation will require resistance-state stratification, pharmacodynamic confirmation of target engagement, and demonstration of therapeutic selectivity. Metabolic co-targeting should therefore be regarded as an investigational strategy rather than an established component of EGFR-directed therapy.",
-        "sentences": [
-          "Metabolic reprogramming is increasingly recognized as a determinant of response and resistance to epidermal growth factor receptor tyrosine kinase inhibitors (EGFR-TKIs) in EGFR-mutant non-small cell lung cancer (NSCLC).",
-          "This structured narrative review critically examines state-dependent metabolic adaptations in untreated tumors, drug-tolerant persisters, and acquired resistance.",
-          "Evidence supports functional roles for altered glucose flux, redox buffering, lipid synthesis and membrane remodeling, fatty acid oxidation, amino acid utilization, and ferroptosis defense.",
-          "However, many proposed dependencies remain model-specific, and protein depletion or changes in metabolite abundance or enzyme expression alone do not establish dependence on metabolic activity.",
-          "Pemetrexed-containing chemotherapy provides a clinical link to folate-dependent nucleotide synthesis.",
-          "Clinical evidence for metabolic biomarkers and combination therapies remains limited, with inconsistent findings for repurposed agents such as metformin and statins.",
-          "Translation will require resistance-state stratification, pharmacodynamic confirmation of target engagement, and demonstration of therapeutic selectivity.",
-          "Metabolic co-targeting should therefore be regarded as an investigational strategy rather than an established component of EGFR-directed therapy."
-        ],
-        "journal": "Crit Rev Oncol Hematol",
-        "year": "2026",
-        "authors": [
-          "Tao M",
-          "Wang G",
-          "Liang W",
-          "Bian T",
-          "Qin C",
-          "Yu H"
-        ],
-        "doi": "10.1016/j.critrevonc.2026.105755",
-        "publication_types": [
-          "Journal Article",
-          "Review"
-        ],
-        "abstract_sha256": "a0e82f11aa2519fed227840dbba8bef82c85148ab744a3345b13c9607a871656",
-        "found_by": [
-          "second"
-        ],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43166776/"
-      },
-      "screening": {
-        "decision": "exclude",
-        "reason": "Does not meet: drug.",
-        "criteria": [
-          {
-            "id": "population",
-            "required": true,
-            "answer": "yes",
-            "sentence": 1,
-            "evidence": "Metabolic reprogramming is increasingly recognized as a determinant of response and resistance to epidermal growth factor receptor tyrosine kinase inhibitors (EGFR-TKIs) in EGFR-mutant non-small cell lung cancer (NSCLC).",
-            "grounded": true
-          },
-          {
-            "id": "drug",
-            "required": true,
-            "answer": "no",
-            "sentence": 1,
-            "evidence": "Metabolic reprogramming is increasingly recognized as a determinant of response and resistance to epidermal growth factor receptor tyrosine kinase inhibitors (EGFR-TKIs) in EGFR-mutant non-small cell lung cancer (NSCLC).",
-            "grounded": true
-          },
-          {
-            "id": "resistance",
-            "required": true,
-            "answer": "yes",
-            "sentence": 1,
-            "evidence": "Metabolic reprogramming is increasingly recognized as a determinant of response and resistance to epidermal growth factor receptor tyrosine kinase inhibitors (EGFR-TKIs) in EGFR-mutant non-small cell lung cancer (NSCLC).",
-            "grounded": true
-          },
-          {
-            "id": "primary_data",
-            "required": false,
-            "answer": "no",
-            "sentence": 2,
-            "evidence": "This structured narrative review critically examines state-dependent metabolic adaptations in untreated tumors, drug-tolerant persisters, and acquired resistance.",
-            "grounded": true
-          }
-        ],
-        "model": "groq/qwen/qwen3.8-27b"
-      },
-      "route": {
-        "outcome": "excluded",
-        "reasons": [
-          "Does not meet: drug."
-        ],
-        "problems": 0
-      }
-    },
-    {
-      "paper": {
-        "pmid": "43163036",
-        "title": "Competing risk analysis of intracranial progression in EGFR-mutant NSCLC with baseline brain metastases treated with first-line EGFR-TKI monotherapy: A real-world study.",
-        "abstract": "Background: Third-generation epidermal growth factor receptor (EGFR)-tyrosine kinase inhibitors (TKIs) are the standard first-line therapy for EGFR-mutated non-small cell lung cancer (NSCLC) patients with brain metastases. However, real-world evidence in heterogeneous populations remains limited, and the assessment of intracranial efficacy is complicated by the competing risk of death. Objectives: To evaluate the systemic and intracranial efficacy of first-line EGFR-TKI monotherapy using a competing risk framework. Design: A single-center, retrospective cohort study. Methods: We enrolled 126 EGFR-mutant NSCLC patients with baseline brain metastases receiving first-line EGFR-TKI monotherapy (third-generation, n = 76; non-third-generation, n = 50). Progression-free survival (PFS) and overall survival (OS) were analyzed using Cox regression and inverse probability of treatment weighting (IPTW). Intracranial progression was assessed using the Fine-Gray model with death as a competing event. Results: Third-generation EGFR-TKIs independently improved PFS (HR = 0.60, P = 0.031) and OS (HR = 0.42, P = 0.005), confirmed by IPTW. The 36-month cumulative incidence of intracranial progression was higher with third-generation TKIs (53.4% vs. 29.1%, P = 0.026), attributable to reduced competing mortality (P < 0.001) rather than inferior intracranial control. Multivariable Fine-Gray analysis confirmed that treatment generation was not independently associated with intracranial progression, however cerebellar/brainstem/deep nuclei involvement was an independent risk factor (sHR = 1.88, P = 0.035). Elevated baseline lactate dehydrogenase (LDH) predicted intracranial involvement at first progression (OR = 3.04, P = 0.045), and greater intracranial tumor burden was associated with in-situ failure. Conclusion: In a real-world population, third-generation EGFR-TKI monotherapy significantly improved PFS and OS. The higher cumulative incidence of intracranial progression observed with third-generation agents reflects prolonged survival enabling more intracranial events to emerge, rather than inferior intracranial disease control. Long-term intracranial surveillance remains essential for patients achieving durable systemic disease control.",
-        "sentences": [
-          "Background: Third-generation epidermal growth factor receptor (EGFR)-tyrosine kinase inhibitors (TKIs) are the standard first-line therapy for EGFR-mutated non-small cell lung cancer (NSCLC) patients with brain metastases.",
-          "However, real-world evidence in heterogeneous populations remains limited, and the assessment of intracranial efficacy is complicated by the competing risk of death.",
-          "Objectives: To evaluate the systemic and intracranial efficacy of first-line EGFR-TKI monotherapy using a competing risk framework.",
-          "Design: A single-center, retrospective cohort study.",
-          "Methods: We enrolled 126 EGFR-mutant NSCLC patients with baseline brain metastases receiving first-line EGFR-TKI monotherapy (third-generation, n = 76; non-third-generation, n = 50).",
-          "Progression-free survival (PFS) and overall survival (OS) were analyzed using Cox regression and inverse probability of treatment weighting (IPTW).",
-          "Intracranial progression was assessed using the Fine-Gray model with death as a competing event.",
-          "Results: Third-generation EGFR-TKIs independently improved PFS (HR = 0.60, P = 0.031) and OS (HR = 0.42, P = 0.005), confirmed by IPTW.",
-          "The 36-month cumulative incidence of intracranial progression was higher with third-generation TKIs (53.4% vs. 29.1%, P = 0.026), attributable to reduced competing mortality (P < 0.001) rather than inferior intracranial control.",
-          "Multivariable Fine-Gray analysis confirmed that treatment generation was not independently associated with intracranial progression, however cerebellar/brainstem/deep nuclei involvement was an independent risk factor (sHR = 1.88, P = 0.035).",
-          "Elevated baseline lactate dehydrogenase (LDH) predicted intracranial involvement at first progression (OR = 3.04, P = 0.045), and greater intracranial tumor burden was associated with in-situ failure.",
-          "Conclusion: In a real-world population, third-generation EGFR-TKI monotherapy significantly improved PFS and OS.",
-          "The higher cumulative incidence of intracranial progression observed with third-generation agents reflects prolonged survival enabling more intracranial events to emerge, rather than inferior intracranial disease control.",
-          "Long-term intracranial surveillance remains essential for patients achieving durable systemic disease control."
-        ],
-        "journal": "Ther Adv Med Oncol",
-        "year": "2026",
-        "authors": [
-          "Wang H",
-          "Bai L",
-          "Wang J",
-          "Qiu Y",
-          "Huang D",
-          "Tang KJ"
-        ],
-        "doi": "10.1177/17588359261511579",
-        "publication_types": [
-          "Journal Article"
-        ],
-        "abstract_sha256": "d47d71c6c960c920ea0c38b7c3f1d7e51378b9416d44c3f607bf571f28064ef6",
-        "found_by": [
-          "second"
-        ],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43163036/"
-      },
-      "screening": {
-        "decision": "exclude",
-        "reason": "Does not meet: drug, resistance.",
-        "criteria": [
-          {
-            "id": "population",
-            "required": true,
-            "answer": "yes",
-            "sentence": 5,
-            "evidence": "Methods: We enrolled 126 EGFR-mutant NSCLC patients with baseline brain metastases receiving first-line EGFR-TKI monotherapy (third-generation, n = 76; non-third-generation, n = 50).",
-            "grounded": true
-          },
-          {
-            "id": "drug",
-            "required": true,
-            "answer": "no",
-            "sentence": 5,
-            "evidence": "Methods: We enrolled 126 EGFR-mutant NSCLC patients with baseline brain metastases receiving first-line EGFR-TKI monotherapy (third-generation, n = 76; non-third-generation, n = 50).",
-            "grounded": true
-          },
-          {
-            "id": "resistance",
-            "required": true,
-            "answer": "no",
-            "sentence": 9,
-            "evidence": "The 36-month cumulative incidence of intracranial progression was higher with third-generation TKIs (53.4% vs. 29.1%, P = 0.026), attributable to reduced competing mortality (P < 0.001) rather than inferior intracranial control.",
-            "grounded": true
-          },
-          {
-            "id": "primary_data",
-            "required": false,
-            "answer": "yes",
-            "sentence": 4,
-            "evidence": "Design: A single-center, retrospective cohort study.",
-            "grounded": true
-          }
-        ],
-        "model": "groq/qwen/qwen3.8-27b"
-      },
-      "route": {
-        "outcome": "excluded",
-        "reasons": [
-          "Does not meet: drug, resistance."
-        ],
-        "problems": 0
-      }
     }
   ],
   "misses": {
     "capture_recapture": {
-      "primary": 8,
-      "secondary": 6,
-      "both": 5,
-      "found": 9,
+      "primary": 7,
+      "secondary": 5,
+      "both": 4,
+      "found": 8,
       "only_secondary": [
         "43169315"
       ],
@@ -2878,23 +2441,21 @@
         "43190313",
         "43190510"
       ],
-      "estimate": 9.5,
-      "low": 9,
+      "estimate": 8.6,
+      "low": 8,
       "high": 11,
-      "missed": 0,
+      "missed": 1,
       "note": "Assumes the two searches find papers independently. They are built from different terms for that reason, but some dependence remains, which makes the estimate a lower bound."
     },
     "audit_sample": [
-      "43163036",
-      "43166776",
       "43184808",
       "43186872",
       "43188864"
     ]
   },
   "audit": {
-    "started": "2026-12-16T16:00:55+00:00",
-    "finished": "2026-12-16T16:00:57+00:00",
+    "started": "2026-12-17T11:43:21+00:00",
+    "finished": "2026-12-17T11:43:22+00:00",
     "litwatch_version": "0.1.0",
     "python": "3.12.16",
     "writer_model": "groq/qwen/qwen3.8-27b",
