@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Second Read: EGFR-mutant lung cancer: resistance to osimertinib</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Spectral:ital,wght@0,400;1,400&display=swap">
+<style>
+:root {
+  --paper: #EEF2F0;
+  --sheet: #F8FAF9;
+  --ink: #1B262B;
+  --muted: #55646A;
+  --rule: #C9D3D0;
+  --petrol: #24657A;
+  --ochre: #8A5F00;
+  --ochre-bar: #C9922B;
+  --carmine: #A3263F;
+  --excluded: #B4C0BD;
+  --text: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+  --source: "Spectral", Georgia, "Times New Roman", serif;
+}
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); }
+body { margin: 0; font: 17px/1.55 var(--text); font-variant-numeric: tabular-nums; }
+a { color: var(--petrol); text-underline-offset: 0.15em; }
+a:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--petrol); outline-offset: 2px; }
+.wrap { max-width: 72rem; margin: 0 auto; padding: 0 1.5rem; }
+
+.banner { margin: 0; padding: 0.7rem 1.5rem; background: var(--ochre); color: #FFF8EC; font-weight: 700; text-align: center; }
+
+.top { border-bottom: 1px solid var(--rule); padding: 3rem 0 2rem; }
+.product { margin: 0 0 0.75rem; color: var(--muted); }
+h1 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.1; letter-spacing: -0.01em; margin: 0; max-width: 22ch; }
+.question { max-width: 62ch; margin: 1rem 0 0; color: var(--muted); }
+.status { margin: 1.75rem 0 0; font-size: 1.3rem; font-weight: 700; max-width: 50ch; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1rem 2rem; margin: 2rem 0 0; }
+.facts dt { color: var(--muted); font-size: 0.85rem; }
+.facts dd { margin: 0.1rem 0 0; overflow-wrap: anywhere; }
+
+section { padding: 2.75rem 0; border-bottom: 1px solid var(--rule); }
+section:last-of-type { border-bottom: 0; }
+h2 { font-size: 1.6rem; line-height: 1.2; margin: 0 0 0.5rem; }
+h3 { font-size: 1.15rem; line-height: 1.3; margin: 0; }
+h3 a { color: var(--ink); text-decoration-color: var(--rule); }
+h3 a:hover { text-decoration-color: var(--ink); }
+h4 { font-size: 1rem; margin: 0 0 0.4rem; }
+.section-note, .note { color: var(--muted); max-width: 64ch; margin: 0 0 1.5rem; }
+.lede { font-size: 1.15rem; max-width: 64ch; }
+.none { color: var(--muted); font-style: italic; }
+
+/* pileup: the one memorable thing */
+.pileup { margin: 0; }
+.stage-heads { display: grid; grid-template-columns: repeat(6, 1fr); margin-right: 19rem; color: var(--muted); font-size: 0.85rem; }
+.stage-heads span { padding: 0 0 0.5rem 0.35rem; border-left: 1px solid var(--rule); }
+.pileup-body { position: relative; display: grid; grid-template-columns: 1fr 18rem; gap: 1rem; }
+.pileup-svg { width: 100%; height: var(--height); display: block; }
+.tick { stroke: var(--rule); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.bar { transition: opacity 0.15s; }
+.bar.accepted { fill: var(--petrol); }
+.bar.review { fill: var(--ochre-bar); }
+.bar.problem { fill: var(--carmine); }
+.bar.excluded { fill: var(--excluded); }
+.pileup a:hover .bar, .pileup a:focus .bar { opacity: 0.6; }
+.pileup-legend { list-style: none; margin: 0; padding: 0; position: relative; height: var(--height); }
+.pileup-legend li { position: absolute; top: var(--top); min-height: var(--h); padding-left: 0.9rem; border-left: 3px solid; font-size: 0.95rem; line-height: 1.3; display: flex; align-items: center; }
+.pileup-legend li.accepted { border-color: var(--petrol); }
+.pileup-legend li.review { border-color: var(--ochre-bar); }
+.pileup-legend li.problem { border-color: var(--carmine); }
+.pileup-legend li.excluded { border-color: var(--excluded); }
+.pileup-legend .count { font-weight: 700; font-size: 1.4rem; margin-right: 0.5rem; }
+figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 1rem; max-width: 64ch; }
+@media (prefers-reduced-motion: no-preference) {
+  .bar { transform-box: fill-box; transform-origin: left; animation: grow 0.9s cubic-bezier(.2,.7,.2,1) both; }
+  @keyframes grow { from { transform: scaleX(0.02); } to { transform: scaleX(1); } }
+}
+
+/* papers */
+.paper { background: var(--sheet); border: 1px solid var(--rule); border-left: 4px solid var(--rule); padding: 1.5rem 1.75rem; margin: 0 0 1.25rem; }
+.paper.problem { border-left-color: var(--carmine); }
+.paper.review { border-left-color: var(--ochre-bar); }
+.paper.accepted { border-left-color: var(--petrol); }
+.cite { color: var(--muted); margin: 0.3rem 0 0; font-size: 0.92rem; }
+.reasons { margin: 1rem 0 0; padding-left: 1.2rem; }
+.paper.problem .reasons li::marker { color: var(--carmine); }
+.reasons li { margin: 0.2rem 0; }
+.notes { margin: 0.5rem 0 0; padding-left: 1.2rem; color: var(--muted); font-size: 0.92rem; }
+.summary { margin: 1.25rem 0 0; }
+.summary-text { margin: 0; font-size: 1.05rem; max-width: 68ch; }
+.s-contradicted { background: linear-gradient(transparent 62%, #F2C9D1 62%); }
+.s-beyond { background: linear-gradient(transparent 62%, #F1DDB0 62%); }
+.by { color: var(--muted); font-size: 0.88rem; margin: 0.35rem 0 0; }
+.summary-checks { list-style: none; padding: 0; margin: 0.5rem 0 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; font-size: 0.9rem; }
+
+q, .src q { font-family: var(--source); font-size: 1.04em; quotes: "\201C" "\201D"; }
+.table-wrap { overflow-x: auto; margin: 1.25rem 0 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.93rem; }
+th, td { text-align: left; vertical-align: top; padding: 0.55rem 0.75rem 0.55rem 0; border-bottom: 1px solid var(--rule); }
+thead th { color: var(--muted); font-weight: 400; font-size: 0.85rem; border-bottom-color: var(--ink); }
+tbody th { font-weight: 700; white-space: nowrap; }
+.fields td.src { min-width: 16rem; }
+.why { display: block; color: var(--carmine); font-size: 0.85rem; margin-top: 0.15rem; }
+.audit .why { color: var(--muted); }
+
+.v { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; white-space: nowrap; }
+.v::before { content: ""; width: 0.55rem; height: 0.55rem; background: currentColor; }
+.v-supported, .v-pass { color: var(--petrol); }
+.v-contradicted, .v-fail { color: var(--carmine); }
+.v-beyond { color: var(--ochre); }
+.v-beyond::before { background: none; border: 2px solid currentColor; width: 0.55rem; height: 0.55rem; }
+
+.omitted { margin: 1.25rem 0 0; padding: 0.9rem 1.1rem; border: 1px dashed var(--ochre); }
+.omitted ul { margin: 0; padding-left: 1.2rem; }
+
+details { margin: 1rem 0 0; }
+summary { cursor: pointer; color: var(--petrol); }
+.screening ul { list-style: none; padding: 0; margin: 0.6rem 0 0; }
+.screening li { margin: 0.35rem 0; }
+.crit-id { display: inline-block; min-width: 8rem; font-weight: 700; }
+.ans { font-weight: 700; }
+.ans-yes { color: var(--petrol); } .ans-no { color: var(--carmine); } .ans-unclear { color: var(--ochre); }
+
+.paper-fold { background: var(--sheet); border: 1px solid var(--rule); border-left: 4px solid var(--petrol); margin: 0 0 0.6rem; padding: 0.8rem 1.1rem; }
+.paper-fold > summary { color: var(--ink); font-weight: 700; }
+.paper-fold > summary .cite { font-weight: 400; }
+.paper-fold .paper { border: 0; padding: 0.5rem 0 0; margin: 0; }
+
+ul.plain { padding-left: 1.2rem; }
+.audit { list-style: none; padding: 0; }
+.audit li { padding: 0.6rem 0; border-bottom: 1px solid var(--rule); }
+.audit input { accent-color: var(--petrol); width: 1.05rem; height: 1.05rem; margin-right: 0.5rem; vertical-align: -0.15rem; }
+
+.audit-list { display: grid; grid-template-columns: 12rem 1fr; gap: 0.5rem 1.5rem; margin: 0; }
+.audit-list dt { color: var(--muted); }
+.audit-list dd { margin: 0; overflow-wrap: anywhere; }
+.hash { font-variant-numeric: tabular-nums; letter-spacing: 0.02em; }
+code { font-size: 0.85rem; overflow-wrap: anywhere; }
+
+.foot { border-top: 1px solid var(--rule); padding: 1.5rem 0 3rem; color: var(--muted); font-size: 0.9rem; }
+.foot p { max-width: 64ch; margin: 0; }
+
+@media (max-width: 760px) {
+  body { font-size: 16px; }
+  .pileup-body { grid-template-columns: 1fr; }
+  .stage-heads { margin-right: 0; font-size: 0.7rem; }
+  .pileup-legend { height: auto; }
+  .pileup-legend li { position: static; min-height: 0; margin: 0.3rem 0; }
+  .paper { padding: 1.1rem; }
+  .audit-list { grid-template-columns: 1fr; }
+  .audit-list dd { margin-bottom: 0.6rem; }
+}
+@media print {
+  html { background: #fff; }
+  .paper, .paper-fold { break-inside: avoid; background: #fff; }
+  details { display: block; }
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <p class="product"><b>Second Read</b>, daily literature surveillance with an independent check</p>
+    <h1>EGFR-mutant lung cancer: resistance to osimertinib</h1>
+    <p class="question">New evidence on how EGFR-mutant non-small cell lung cancer becomes resistant to osimertinib, how often each mechanism occurs, and what works after resistance.</p>
+    <p class="status">4 papers need a reviewer. 0 accepted with every check passed. 5 excluded at screening.</p>
+    <p class="status"><a href="kb/" style="color:inherit">Evidence entries measured against CIViC's expert curators</a></p>
+    <dl class="facts">
+      <div><dt>Papers added to PubMed</dt><dd>2026-12-13 to 2026-12-19</dd></div>
+      <div><dt>Writer model</dt><dd>groq/qwen/qwen3.8-27b</dd></div>
+      <div><dt>Checker model</dt><dd>groq/openai/gpt-oss-120b</dd></div>
+      <div><dt>Run</dt><dd>egfr-osimertinib-resistance-2026-12-19-104912</dd></div>
+    </dl>
+  </div>
+</header>
+
+<main class="wrap">
+<section>
+  <figure class="pileup"><div class="stage-heads" aria-hidden="true"><span>Found</span><span>Screened</span><span>Extracted</span><span>Summarised</span><span>Verified</span><span>Routed</span></div><div class="pileup-body" style="--height:106px"><svg class="pileup-svg" viewBox="0 0 1000 106" preserveAspectRatio="none" role="img" aria-label="Each paper as one bar through the stages it reached"><line class="tick" x1="166.7" x2="166.7" y1="0" y2="106"/><line class="tick" x1="333.3" x2="333.3" y1="0" y2="106"/><line class="tick" x1="500.0" x2="500.0" y1="0" y2="106"/><line class="tick" x1="666.7" x2="666.7" y1="0" y2="106"/><line class="tick" x1="833.3" x2="833.3" y1="0" y2="106"/><a href="#p43190510"><rect class="bar problem" x="3" y="0" width="994.0" height="7" rx="1.5"><title>PMID 43190510: TP53 hotspot mutations R248Q and R273H promote EGFR-TKI resistance in LUAD through the HIF-1α/GLUT1 axis.</title></rect></a><a href="#p43190313"><rect class="bar problem" x="3" y="10" width="994.0" height="7" rx="1.5"><title>PMID 43190313: Cuproptosis enhances the POLQ/BRCA1-mediated synthetic lethality to overcome acquired resistance to osimertinib in lung cancer.</title></rect></a><a href="#p43186908"><rect class="bar problem" x="3" y="20" width="994.0" height="7" rx="1.5"><title>PMID 43186908: Promotion of EMT and reprogramming glycolysis by GJB3 in osimertinib-resistant lung adenocarcinoma through EGFR canonical and noncanonical signaling pathways.</title></rect></a><a href="#p43182571"><rect class="bar problem" x="3" y="30" width="994.0" height="7" rx="1.5"><title>PMID 43182571: CAF-mediated compartmentalized dual POSTN-ITGB8 axis drives osimertinib resistance in lung adenocarcinoma.</title></rect></a><a href="#p43208420"><rect class="bar excluded" x="3" y="56" width="327.3" height="7" rx="1.5"><title>PMID 43208420: In Silico Evaluation of Xanthone Derivatives from an In-House Library against Wild-Type and Mutant EGFR-TKs.</title></rect></a><a href="#p43186872"><rect class="bar excluded" x="3" y="66" width="327.3" height="7" rx="1.5"><title>PMID 43186872: Molecular-level characterization of Thr790→Ile (T790I) as a rare EGFR gatekeeper mutation and rational repurposing of noncovalent kinase inhibitors to specifically target the mutation.</title></rect></a><a href="#p43184808"><rect class="bar excluded" x="3" y="76" width="327.3" height="7" rx="1.5"><title>PMID 43184808: The potential of natural products for overcoming EGFR-TKI resistance in EGFR-mutant NSCLC: a pharmacological and in silico-based drug discovery.</title></rect></a><a href="#p43211985"><rect class="bar excluded" x="3" y="86" width="327.3" height="7" rx="1.5"><title>PMID 43211985: Patritumab deruxtecan (HER3-DXd) versus platinum-based chemotherapy in EGFR-mutated non-small cell lung cancer previously treated with EGFR tyrosine kinase inhibitor therapy: a randomized phase 3 trial (HERTHENA-Lung02).</title></rect></a><a href="#p43188864"><rect class="bar excluded" x="3" y="96" width="327.3" height="7" rx="1.5"><title>PMID 43188864: EATON: A Phase I Investigator-Initiated Trial of Nazartinib (EGF816) and Trametinib in EGFR-Mutant Non-Small Cell Lung Cancer (AIO-TRK-0216).</title></rect></a></svg><ul class="pileup-legend"><li class="problem" style="--top:0px;--h:37px"><span class="count">4</span> Needs a reviewer: a check failed</li><li class="excluded" style="--top:56px;--h:47px"><span class="count">5</span> Excluded at screening</li></ul></div><figcaption>Every paper from both searches is one bar, stacked like reads at a locus. A bar runs as far as the paper got. Select a bar to jump to that paper.</figcaption></figure>
+</section>
+
+<section id="review">
+  <h2>Needs a reviewer</h2>
+  <p class="section-note">Papers where a check failed come first. Each flag names the field and what went wrong, so the reviewer goes straight to it.</p>
+  <article class="paper problem" id="p43190510"><h3><a href="https://pubmed.ncbi.nlm.nih.gov/43190510/">TP53 hotspot mutations R248Q and R273H promote EGFR-TKI resistance in LUAD through the HIF-1α/GLUT1 axis.</a></h3><p class="cite">Clin Transl Med, 2026. PMID 43190510. Found by the main and second search.</p><ul class="reasons"><li>Summary sentence 1: the second model could not find this in the abstract.</li></ul><div class="summary"><p class="summary-text"><span class="s s-beyond">In a retrospective cohort of 459 patients with first-line EGFR-mutant lung adenocarcinoma, TP53R248Q and TP53R273H variants were identified as drivers of EGFR-TKI resistance via the p53-HIF-1α-GLUT1 axis.</span> <span class="s s-supported">Functional studies further support GLUT1 as a therapeutically actionable metabolic dependency, with BAY-876 plus osimertinib evaluated in this context.</span> </p><p class="by">Written by groq/qwen/qwen3.8-27b from the extracted fields only. It never saw the abstract.</p><ul class="summary-checks"><li>Summary 1: <span class="v v-beyond">Not in the abstract</span></li><li>Summary 2: <span class="v v-supported">Supported</span></li></ul></div><div class="table-wrap"><table class="fields"><thead><tr><th scope="col">Field</th><th scope="col">Extracted value</th><th scope="col">Quote from the paper</th><th scope="col">Code check</th><th scope="col">Second model</th></tr></thead><tbody><tr><th scope="row">mechanism</th><td>p53-HIF-1α-GLUT1 axis</td><td class="src"><q>TP53R248Q and TP53R273H promote EGFR-TKI resistance through a p53-HIF-1α-GLUT1 axis</q></td><td><span class="v v-pass">Passed</span></td><td><span class="v v-supported">Supported</span></td></tr><tr><th scope="row">variant</th><td>TP53R248Q and TP53R273H</td><td class="src"><q>TP53R248Q and TP53R273H</q></td><td><span class="v v-pass">Passed</span></td><td><span class="v v-supported">Supported</span></td></tr><tr><th scope="row">context</th><td>concurrent with EGFR-mutant (EGFRmut) LUAD</td><td class="src"><q>459 patients with EGFR-mutant (EGFRmut) LUAD</q></td><td><span class="v v-pass">Passed</span></td><td><span class="v v-supported">Supported</span></td></tr><tr><th scope="row">drug</th><td>BAY-876 plus osimertinib</td><td class="src"><q>BAY-876 plus osimertinib</q></td><td><span class="v v-pass">Passed</span></td><td><span class="v v-supported">Supported</span></td></tr><tr><th scope="row">setting</th><td>first-line</td><td class="src"><q>stage IV first-line subgroup</q></td><td><span class="v v-pass">Passed</span></td><td><span class="v v-supported">Supported</span></td></tr><tr><th scope="row">study type</th><td>retrospective cohort and functional studies</td><td class="src"><q>We analyzed associations of TP53 mutations with progression-free survival (PFS) and overall survival (OS) in 459 patients with EGFR-mutant (EGFRmut) LUAD</q></td><td><span class="v v-pass">Passed</span></td><td><span class="v v-supported">Supported</span></td></tr><tr><th scope="row">n patients</th><td>459</td><td class="src"><q>459 patients</q></td><td><span class="v v-pass">Passed</span></td><td><span class="v v-supported">Supported</span></td></tr><tr><th scope="row">finding type</th><td>resistance mechanism</td><td class="src"><q>TP53R248Q and TP53R273H promote EGFR-TKI resistance through a p53-HIF-1α-GLUT1 axis</q></td><td><span class="v v-pass">Passed</span></td><td><span class="v v-supported">Supported</span></td></tr><tr><th scope="row">key finding</th><td>TP53R248Q and TP53R273H promote EGFR-TKI resistance through a p53-HIF-1α-GLUT1 axis, supporting GLUT1 as a therapeutically actionable metabolic dependency.</td><td class="src"><q>TP53R248Q and TP53R273H promote EGFR-TKI resistance through a p53-HIF-1α-GLUT1 axis, supporting GLUT1 as a therapeutically actionable metabolic dependency.</q></td><td><span class="v v-pass">Passed</span></td><td><span class="v v-supported">Supported</span></td></tr></tbody></table></div><details class="screening"><summary>How it was screened</summary><ul><li><span class="crit-id">population</span> <span class="ans ans-yes">yes</span> <q>Methods: We analyzed associations of TP53 mutations with progression-free survival (PFS) and overall survival (OS) in 459 patients with EGFR-mutant (EGFRmut) LUAD, using Kaplan-Meier and Cox models from the initiation of the first EGFR-TKI.</q></li><li><span class="crit-id">drug</span> <span class="ans ans-yes">yes</span> <q>In vivo, BAY-876 plus osimertinib was tested in TP53R248Q xenografts.</q></li><li><span class="crit-id">resistance</span> <span class="ans ans-yes">yes</span> <q>Mechanistically, p53R248Q and p53R273H stabilized hypoxia-inducible factor-1 alpha (HIF-1α), upregulated SLC2A1/GLUT1, and increased energy metabolism, reducing sensitivity to osimertinib and gefitinib.</q></li><li><span class="crit-id">primary data</span> <span class="ans ans-yes">yes</span> <q>Methods: We analyzed associations of TP53 mutations with progression-free survival (PFS) and overall survival (OS) in 459 patients with EGFR-mutant (EGFRmut) LUAD, using Kaplan-Meier and Cox models from the initiation of the first EGFR-TKI.</q></li></ul></details></article><article class="paper problem" id="p43190313"><h3><a href="https://pubmed.ncbi.nlm.nih.gov/43190313/">Cuproptosis enhances the POLQ/BRCA1-mediated synthetic lethality to overcome acquired resistance to osimertinib in lung cancer.</a></h3><p class="cite">Nanoscale, 2026. PMID 43190313. Found by the main search.</p><ul class="reasons"><li>Finding type: the second model says the abstract states something different.</li><li>Summary sentence 1: the second model says the abstract states something different.</li></ul><div class="summary"><p class="summary-text"><span class="s s-contradicted">In the context of acquired osimertinib resistance in EGFR-mutant NSCLC, a study using cell lines and xenografts identified a resistance mechanism involving cuproptosis-enhanced POLQ/BRCA1 synthetic lethality.</span> <span class="s s-supported">The HA@Cu@ART@siRNA nanoparticle was shown to overcome this resistance by leveraging this specific synthetic lethal interaction.</span> </p><p class="by">Written by groq/qwen/qwen3.8-27b from the extracted fields only. It never saw the abstract.</p><ul class="summary-checks"><li>Summary 1: <span class="v v-contradicted">Contradicted</span></li><li>Summary 2: <span class="v v-supported">Supported</span></li></ul></div><div class="table-wrap"><table class="fields"><thead><tr><th scope="col">Field</th><th scope="col">Extracted value</th><th scope="col">Quote from the paper</th><th scope="col">Code check</th><th scope="col">Second model</th></tr></thead><tbody><tr><th scope="row">mechanism</th><td>cuproptosis-enhanced POLQ/BRCA1 synthetic lethality</td><td class="src"><q>cuproptosis-enhanced POLQ/BRCA1 synthetic lethality</q></td><td><span class="v v-pass">Passed</span></td><td><span class="v v-supported">Supported</span></td></tr><tr><th scope="row">context</th><td>acquired resistance to osimertinib in EGFR-mutant NSCLC</td><td class="src"><q>Acquired resistance to osimertinib remains a major obstacle in EGFR-mutant NSCLC</q></td><td><span class="v v-pass">Passed</span></td><td><span class="v v-supported">Supported</span></td></tr><tr><th scope="row">drug</th><td>HA@Cu@ART@siRNA nanoparticle</td><td class="src"><q>hyaluronic acid-functionalized nanoparticle (HA@Cu@ART@siRNA)</q></td><td><span class="v v-pass">Passed</span></td><td><span class="v v-supported">Supported</span></td></tr><tr><th scope="row">setting</th><td>osimertinib-resistant</td><td class="src"><q>osimertinib-resistant H1975 cells (ODR) and xenograft models</q></td><td><span class="v v-pass">Passed</span></td><td><span class="v v-supported">Supported</span></td></tr><tr><th scope="row">study type</th><td>cell-line and xenograft study</td><td class="src"><q>evaluating its anti-resistance efficacy in osimertinib-resistant H1975 cells (ODR) and xenograft models</q></td><td><span class="v v-pass">Passed</span></td><td><span class="v v-supported">Supported</span></td></tr><tr><th scope="row">finding type</th><td>resistance mechanism</td><td class="src"><q>the HA@Cu@ART@siRNA nanoparticle overcomes osimertinib resistance by leveraging cuproptosis-enhanced POLQ/BRCA1 synthetic lethality</q></td><td><span class="v v-pass">Passed</span></td><td><span class="v v-contradicted">Contradicted</span></td></tr><tr><th scope="row">key finding</th><td>The HA@Cu@ART@siRNA nanoparticle overcomes osimertinib resistance by leveraging cuproptosis-enhanced POLQ/BRCA1 synthetic lethality.</td><td class="src"><q>the HA@Cu@ART@siRNA nanoparticle overcomes osimertinib resistance by leveraging cuproptosis-enhanced POLQ/BRCA1 synthetic lethality</q></td><td><span class="v v-pass">Passed</span></td><td><span class="v v-supported">Supported</span></td></tr></tbody></table></div><details class="screening"><summary>How it was screened</summary><ul><li><span class="crit-id">population</span> <span class="ans ans-yes">yes</span> <q>Acquired resistance to osimertinib remains a major obstacle in EGFR-mutant NSCLC.</q></li><li><span class="crit-id">drug</span> <span class="ans ans-yes">yes</span> <q>Acquired resistance to osimertinib remains a major obstacle in EGFR-mutant NSCLC.</q></li><li><span class="crit-id">resistance</span> <span class="ans ans-yes">yes</span> <q>Herein, we engineered a hyaluronic acid-functionalized nanoparticle (HA@Cu@ART@siRNA) co-delivering the POLQ inhibitor ART558 and BRCA1-targeting siRNA, evaluating its anti-resistance efficacy in osimertinib-resistant H1975 cells (ODR) and xenograft models.</q></li><li><span class="crit-id">primary data</span> <span class="ans ans-yes">yes</span> <q>Herein, we engineered a hyaluronic acid-functionalized nanoparticle (HA@Cu@ART@siRNA) co-delivering the POLQ inhibitor ART558 and BRCA1-targeting siRNA, evaluating its anti-resistance efficacy in osimertinib-resistant H1975 cells (ODR) and xenograft models.</q></li></ul></details></article><article class="paper problem" id="p43186908"><h3><a href="https://pubmed.ncbi.nlm.nih.gov/43186908/">Promotion of EMT and reprogramming glycolysis by GJB3 in osimertinib-resistant lung adenocarcinoma through EGFR canonical and noncanonical signaling pathways.</a></h3><p class="cite">Eur J Pharmacol, 2026. PMID 43186908. Found by the main and second search.</p><ul class="reasons"><li>Context: the second model says the abstract states something different.</li><li>Summary sentence 1: the second model says the abstract states something different.</li></ul><div class="summary"><p class="summary-text"><span class="s s-contradicted">In EGFR-TKI-resistant Pc-9/OR cells, GJB3 promotes osimertinib resistance in lung adenocarcinoma by driving EMT and reprogramming glycolysis through EGFR canonical and noncanonical signaling pathways.</span> <span class="s s-supported">Knockdown of GJB3 significantly impairs cell proliferation, migration, and glycolytic activity while restoring cellular sensitivity to osimertinib.</span> </p><p class="by">Written by groq/qwen/qwen3.8-27b from the extracted fields only. It never saw the abstract.</p><ul class="summary-checks"><li>Summary 1: <span class="v v-contradicted">Contradicted</span></li><li>Summary 2: <span class="v v-supported">Supported</span></li></ul></div><div class="table-wrap"><table class="fields"><thead><tr><th scope="col">Field</th><th scope="col">Extracted value</th><th scope="col">Quote from the paper</th><th scope="col">Code check</th><th scope="col">Second model</th></tr></thead><tbody><tr><th scope="row">mechanism</th><td>Promotion of EMT and Reprogramming Glycolysis by GJB3 in Osimertinib-Resistant Lung Adenocarcinoma through EGFR Canonical and Noncanonical Signaling Pathways</td><td class="src"><q>Promotion of EMT and Reprogramming Glycolysis by GJB3 in Osimertinib-Resistant Lung Adenocarcinoma through EGFR Canonical and Noncanonical Signaling Pathways</q></td><td><span class="v v-pass">Passed</span></td><td><span class="v v-supported">Supported</span></td></tr><tr><th scope="row">context</th><td>EGFR-TKI-resistant Pc-9/OR cells</td><td class="src"><q>EGFR-TKI-resistant Pc-9/OR cells</q></td><td><span class="v v-pass">Passed</span></td><td><span class="v v-contradicted">Contradicted</span></td></tr><tr><th scope="row">drug</th><td>osimertinib</td><td class="src"><q>osimertinib</q></td><td><span class="v v-pass">Passed</span></td><td><span class="v v-supported">Supported</span></td></tr><tr><th scope="row">setting</th><td>Osimertinib-Resistant Lung Adenocarcinoma</td><td class="src"><q>Osimertinib-Resistant Lung Adenocarcinoma</q></td><td><span class="v v-pass">Passed</span></td><td><span class="v v-supported">Supported</span></td></tr><tr><th scope="row">study type</th><td>cell-line study</td><td class="src"><q>cellular and molecular assays to evaluate GJB3 expression and function in LUAD cells</q></td><td><span class="v v-pass">Passed</span></td><td><span class="v v-supported">Supported</span></td></tr><tr><th scope="row">finding type</th><td>resistance mechanism</td><td class="src"><q>our results implicate GJB3 as a pivotal contributor to LUAD progression and resistance to EGFR-TKIs</q></td><td><span class="v v-pass">Passed</span></td><td><span class="v v-supported">Supported</span></td></tr><tr><th scope="row">key finding</th><td>GJB3 knockdown significantly impeded cell proliferation, migration, and EMT, and glycolytic activity, while concurrently enhancing cellular sensitivity to osimertinib.</td><td class="src"><q>GJB3 knockdown significantly impeded cell proliferation, migration, and EMT, and glycolytic activity, while concurrently enhancing cellular sensitivity to osimertinib.</q></td><td><span class="v v-pass">Passed</span></td><td><span class="v v-supported">Supported</span></td></tr></tbody></table></div><details class="screening"><summary>How it was screened</summary><ul><li><span class="crit-id">population</span> <span class="ans ans-yes">yes</span> <q>Patients diagnosed with LUAD harbouring EGFR mutations often face challenges in the efficacy of targeted therapies such as osimertinib, primarily due to emergence of acquired resistance.</q></li><li><span class="crit-id">drug</span> <span class="ans ans-yes">yes</span> <q>Patients diagnosed with LUAD harbouring EGFR mutations often face challenges in the efficacy of targeted therapies such as osimertinib, primarily due to emergence of acquired resistance.</q></li><li><span class="crit-id">resistance</span> <span class="ans ans-yes">yes</span> <q>Functional experiments indicated that GJB3 knockdown significantly impeded cell proliferation, migration, and EMT, and glycolytic activity, while concurrently enhancing cellular sensitivity to osimertinib.</q></li><li><span class="crit-id">primary data</span> <span class="ans ans-yes">yes</span> <q>We employed a comprehensive array of transcriptomic and bioinformatics analyses, along with cellular and molecular assays to evaluate GJB3 expression and function in LUAD cells.</q></li></ul></details></article><article class="paper problem" id="p43182571"><h3><a href="https://pubmed.ncbi.nlm.nih.gov/43182571/">CAF-mediated compartmentalized dual POSTN-ITGB8 axis drives osimertinib resistance in lung adenocarcinoma.</a></h3><p class="cite">J Pharm Anal, 2026. PMID 43182571. Found by the main search.</p><ul class="reasons"><li>Key finding: Not in the quote: ITGB8, FAK, AKT.</li></ul><div class="summary"><p class="summary-text"><span class="s s-supported">Integrating clinical data, organoid models, and single-cell RNA sequencing reveals that cancer-associated fibroblast-derived POSTN drives lung adenocarcinoma malignancy and osimertinib acquired resistance through a novel compartmentalized dual mechanism.</span> <span class="s s-supported">This process involves exosomal POSTN binding to mTOR and secreted POSTN engaging ITGB8 to initiate FAK/Src/AKT signaling.</span> </p><p class="by">Written by groq/qwen/qwen3.8-27b from the extracted fields only. It never saw the abstract.</p><ul class="summary-checks"><li>Summary 1: <span class="v v-supported">Supported</span></li><li>Summary 2: <span class="v v-supported">Supported</span></li></ul></div><div class="table-wrap"><table class="fields"><thead><tr><th scope="col">Field</th><th scope="col">Extracted value</th><th scope="col">Quote from the paper</th><th scope="col">Code check</th><th scope="col">Second model</th></tr></thead><tbody><tr><th scope="row">mechanism</th><td>CAF-mediated compartmentalized dual POSTN-ITGB8 axis</td><td class="src"><q>CAF-mediated compartmentalized dual POSTN-ITGB8 axis drives osimertinib resistance</q></td><td><span class="v v-pass">Passed</span></td><td><span class="v v-supported">Supported</span></td></tr><tr><th scope="row">drug</th><td>osimertinib</td><td class="src"><q>osimertinib therapy</q></td><td><span class="v v-pass">Passed</span></td><td><span class="v v-supported">Supported</span></td></tr><tr><th scope="row">setting</th><td>acquired resistance</td><td class="src"><q>development of acquired resistance</q></td><td><span class="v v-pass">Passed</span></td><td><span class="v v-supported">Supported</span></td></tr><tr><th scope="row">study type</th><td>integrating clinical data, organoid models, and single-cell RNA sequencing (scRNA-seq)</td><td class="src"><q>integrating clinical data, organoid models, and single-cell RNA sequencing (scRNA-seq)</q></td><td><span class="v v-pass">Passed</span></td><td><span class="v v-supported">Supported</span></td></tr><tr><th scope="row">finding type</th><td>resistance mechanism</td><td class="src"><q>we established that CAF-derived POSTN drives LUAD malignancy and acquires resistance via a novel compartmentalized dual mechanism</q></td><td><span class="v v-pass">Passed</span></td><td><span class="v v-supported">Supported</span></td></tr><tr><th scope="row">key finding</th><td>CAF-derived POSTN drives LUAD malignancy and acquires resistance via a novel compartmentalized dual mechanism involving exosomal POSTN binding to mTOR and secreted POSTN engaging ITGB8 to initiate FAK/Src/AKT signaling.</td><td class="src"><q>we established that CAF-derived POSTN drives LUAD malignancy and acquires resistance via a novel compartmentalized dual mechanism</q></td><td><span class="v v-fail">Failed</span><span class="why">Not in the quote: ITGB8, FAK, AKT.</span></td><td><span class="v v-supported">Supported</span></td></tr></tbody></table></div><details class="screening"><summary>How it was screened</summary><ul><li><span class="crit-id">population</span> <span class="ans ans-yes">yes</span> <q>For EGFR-mutant LUAD, osimertinib therapy faces the nearly inevitable development of acquired resistance, and its underlying mechanisms remain incompletely understood.</q></li><li><span class="crit-id">drug</span> <span class="ans ans-yes">yes</span> <q>For EGFR-mutant LUAD, osimertinib therapy faces the nearly inevitable development of acquired resistance, and its underlying mechanisms remain incompletely understood.</q></li><li><span class="crit-id">resistance</span> <span class="ans ans-yes">yes</span> <q>Employing extensive in vitro and in vivo approaches, we established that CAF-derived POSTN drives LUAD malignancy and acquires resistance via a novel compartmentalized dual mechanism.</q></li><li><span class="crit-id">primary data</span> <span class="ans ans-yes">yes</span> <q>By integrating clinical data, organoid models, and single-cell RNA sequencing (scRNA-seq), we confirmed that integrin subunit beta 8 (ITGB8) was highly expressed in LUAD and strongly correlates with poor prognosis and reduced response to osimertinib.</q></li></ul></details></article>
+</section>
+
+<section id="accepted">
+  <h2>Accepted</h2>
+  <p class="section-note">Every quote was found in the abstract, every number matched, and the second model supported every claim.</p>
+  <p class="none">No paper passed every check in this run.</p>
+</section>
+
+<section id="missed">
+  <h2>What we may have missed</h2>
+  <p class="lede">The main search found <b>4</b> relevant papers and the second, independently built search found <b>2</b>. <b>2</b> were found by both. That overlap puts the total number of relevant papers at about <b>4</b> (range 4 to 4). Together the searches found 4, so about <b>0</b> relevant papers were likely missed by both.</p><p class="note">Assumes the two searches find papers independently. They are built from different terms for that reason, but some dependence remains, which makes the estimate a lower bound.</p><h3>Check these excluded papers by hand</h3><p>A random sample of what screening threw out. Every wrong exclusion found here is a measured miss, and becomes a test case.</p><ul class="audit"><li><label><input type="checkbox"> <a href="https://pubmed.ncbi.nlm.nih.gov/43184808/">The potential of natural products for overcoming EGFR-TKI resistance in EGFR-mutant NSCLC: a pharmacological and in silico-based drug discovery.</a></label><span class="why">Excluded because: Does not meet: drug.</span></li><li><label><input type="checkbox"> <a href="https://pubmed.ncbi.nlm.nih.gov/43186872/">Molecular-level characterization of Thr790→Ile (T790I) as a rare EGFR gatekeeper mutation and rational repurposing of noncovalent kinase inhibitors to specifically target the mutation.</a></label><span class="why">Excluded because: Does not meet: resistance.</span></li><li><label><input type="checkbox"> <a href="https://pubmed.ncbi.nlm.nih.gov/43188864/">EATON: A Phase I Investigator-Initiated Trial of Nazartinib (EGF816) and Trametinib in EGFR-Mutant Non-Small Cell Lung Cancer (AIO-TRK-0216).</a></label><span class="why">Excluded because: Does not meet: drug.</span></li><li><label><input type="checkbox"> <a href="https://pubmed.ncbi.nlm.nih.gov/43208420/">In Silico Evaluation of Xanthone Derivatives from an In-House Library against Wild-Type and Mutant EGFR-TKs.</a></label><span class="why">Excluded because: Does not meet: population, drug, resistance.</span></li><li><label><input type="checkbox"> <a href="https://pubmed.ncbi.nlm.nih.gov/43211985/">Patritumab deruxtecan (HER3-DXd) versus platinum-based chemotherapy in EGFR-mutated non-small cell lung cancer previously treated with EGFR tyrosine kinase inhibitor therapy: a randomized phase 3 trial (HERTHENA-Lung02).</a></label><span class="why">Excluded because: Does not meet: drug.</span></li></ul>
+</section>
+
+<section id="excluded">
+  <h2>Excluded at screening</h2>
+  <details><summary>Show all 5 with the reason</summary>
+  <div class="table-wrap"><table class="excluded"><thead><tr><th scope="col">Paper</th><th scope="col">Reason</th></tr></thead>
+  <tbody><tr><td><a href="https://pubmed.ncbi.nlm.nih.gov/43208420/">In Silico Evaluation of Xanthone Derivatives from an In-House Library against Wild-Type and Mutant EGFR-TKs.</a></td><td>Does not meet: population, drug, resistance.</td></tr><tr><td><a href="https://pubmed.ncbi.nlm.nih.gov/43186872/">Molecular-level characterization of Thr790→Ile (T790I) as a rare EGFR gatekeeper mutation and rational repurposing of noncovalent kinase inhibitors to specifically target the mutation.</a></td><td>Does not meet: resistance.</td></tr><tr><td><a href="https://pubmed.ncbi.nlm.nih.gov/43184808/">The potential of natural products for overcoming EGFR-TKI resistance in EGFR-mutant NSCLC: a pharmacological and in silico-based drug discovery.</a></td><td>Does not meet: drug.</td></tr><tr><td><a href="https://pubmed.ncbi.nlm.nih.gov/43211985/">Patritumab deruxtecan (HER3-DXd) versus platinum-based chemotherapy in EGFR-mutated non-small cell lung cancer previously treated with EGFR tyrosine kinase inhibitor therapy: a randomized phase 3 trial (HERTHENA-Lung02).</a></td><td>Does not meet: drug.</td></tr><tr><td><a href="https://pubmed.ncbi.nlm.nih.gov/43188864/">EATON: A Phase I Investigator-Initiated Trial of Nazartinib (EGF816) and Trametinib in EGFR-Mutant Non-Small Cell Lung Cancer (AIO-TRK-0216).</a></td><td>Does not meet: drug.</td></tr></tbody></table></div></details>
+</section>
+
+<section id="audit">
+  <h2>Audit trail</h2>
+  <dl class="audit-list">
+    <dt>Started</dt><dd>2026-12-19T10:49:12+00:00</dd>
+    <dt>Finished</dt><dd>2026-12-19T10:49:14+00:00</dd>
+    <dt>Software</dt><dd>litwatch 0.1.0, Python 3.12.16</dd>
+    <dt>Topic definition</dt><dd class="hash">c779c10082e50292</dd>
+    <dt>screen prompt</dt><dd class='hash'>eaa3d4601ee4</dd><dt>extract prompt</dt><dd class='hash'>06d9f4c5c64a</dd><dt>summary prompt</dt><dd class='hash'>9aeff6edc1a3</dd><dt>check prompt</dt><dd class='hash'>dc5c5257c358</dd>
+    <dt>Main search</dt><dd><code>(EGFR[tiab] OR &quot;ErbB Receptors&quot;[mh]) AND (osimertinib[tiab] OR AZD9291[tiab] OR Tagrisso[tiab]) AND resistan*[tiab]</code></dd>
+    <dt>Second search</dt><dd><code>(&quot;Drug Resistance, Neoplasm&quot;[mh] OR &quot;acquired resistance&quot;[tiab] OR &quot;disease progression&quot;[tiab] OR progressed[tiab]) AND (&quot;third-generation&quot;[tiab] OR &quot;third generation&quot;[tiab] OR T790M[tiab] OR C797S[tiab] OR &quot;EGFR-TKI&quot;[tiab] OR &quot;EGFR TKI&quot;[tiab]) AND (NSCLC[tiab] OR &quot;lung cancer&quot;[tiab] OR &quot;lung adenocarcinoma&quot;[tiab])</code></dd>
+  </dl>
+  <details><summary>Fingerprint of every abstract this run read</summary>
+  <div class="table-wrap"><table class="hashes"><thead><tr><th scope="col">PMID</th><th scope="col">SHA-256 of the abstract</th></tr></thead>
+  <tbody><tr><td>43208420</td><td class="hash">c637578a74ec404f</td></tr><tr><td>43190510</td><td class="hash">f5c6b13da0b29b8e</td></tr><tr><td>43190313</td><td class="hash">b2c16dfa2c8c65c1</td></tr><tr><td>43186908</td><td class="hash">207eb32316601613</td></tr><tr><td>43186872</td><td class="hash">461a3ad258cfaef0</td></tr><tr><td>43184808</td><td class="hash">52c6eb585ed88f1f</td></tr><tr><td>43182571</td><td class="hash">9879e8002ab17694</td></tr><tr><td>43211985</td><td class="hash">c71f6e0e77c7619e</td></tr><tr><td>43188864</td><td class="hash">875eabec730d6131</td></tr></tbody></table></div></details>
+  <p class="section-note">The full record, including every model answer, is in run.json next to this page.</p>
+</section>
+</main>
+<footer class="foot"><div class="wrap">
+  <p>A research demonstration by Endrit Hoti. It reads public PubMed titles and abstracts automatically.
+  It is not medical advice, and every result is meant for review by a qualified expert.</p>
+</div></footer>
+<script>
+document.querySelectorAll('.pileup a').forEach(function (a) {
+  a.addEventListener('click', function () {
+    var t = document.querySelector(a.getAttribute('href'));
+    if (t && t.tagName === 'DETAILS') t.open = true;
+  });
+});
+</script>
+</body>
+</html>
