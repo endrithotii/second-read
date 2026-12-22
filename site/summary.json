@@ -1,16 +1,16 @@
 {
   "topic": "EGFR-mutant lung cancer: resistance to osimertinib",
   "window": {
-    "start": "2026-12-15",
-    "end": "2026-12-21"
+    "start": "2026-12-16",
+    "end": "2026-12-22"
   },
-  "papers": 5,
+  "papers": 4,
   "accepted": 0,
-  "review": 2,
-  "check_failed": 2,
-  "excluded": 3,
-  "likely_missed": 0,
+  "review": 0,
+  "check_failed": 0,
+  "excluded": 4,
+  "likely_missed": null,
   "writer_model": "groq/qwen/qwen3.8-27b",
   "checker_model": "groq/openai/gpt-oss-120b",
-  "finished": "2026-12-21T13:03:37+00:00"
+  "finished": "2026-12-22T12:45:04+00:00"
 }
