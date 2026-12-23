@@ -1,5 +1,5 @@
 {
-  "run_id": "egfr-osimertinib-resistance-2026-12-22-124459",
+  "run_id": "egfr-osimertinib-resistance-2026-12-23-122245",
   "topic": {
     "id": "egfr-osimertinib-resistance",
     "name": "EGFR-mutant lung cancer: resistance to osimertinib",
@@ -93,19 +93,21 @@
     }
   },
   "window": {
-    "start": "2026-12-16",
-    "end": "2026-12-22"
+    "start": "2026-12-17",
+    "end": "2026-12-23"
   },
   "searches": {
     "main": {
       "query": "(EGFR[tiab] OR \"ErbB Receptors\"[mh]) AND (osimertinib[tiab] OR AZD9291[tiab] OR Tagrisso[tiab]) AND resistan*[tiab]",
       "pmids": [
+        "43226846",
         "43208420"
       ]
     },
     "second": {
       "query": "(\"Drug Resistance, Neoplasm\"[mh] OR \"acquired resistance\"[tiab] OR \"disease progression\"[tiab] OR progressed[tiab]) AND (\"third-generation\"[tiab] OR \"third generation\"[tiab] OR T790M[tiab] OR C797S[tiab] OR \"EGFR-TKI\"[tiab] OR \"EGFR TKI\"[tiab]) AND (NSCLC[tiab] OR \"lung cancer\"[tiab] OR \"lung adenocarcinoma\"[tiab])",
       "pmids": [
+        "43226846",
         "43224295",
         "43222865",
         "43211985"
@@ -113,6 +115,95 @@
     }
   },
   "entries": [
+    {
+      "paper": {
+        "pmid": "43226846",
+        "title": "Detection of an EGFR L858R mutation following prolonged sequential ALK-TKI therapy in ALK-rearranged NSCLC: a case report.",
+        "abstract": "Anaplastic lymphoma kinase (ALK)-rearranged non-small cell lung cancer (NSCLC) typically exhibits profound sensitivity to ALK tyrosine kinase inhibitors (TKIs). While sequential therapy with next-generation inhibitors has significantly improved long-term outcomes, acquired resistance remains an eventual challenge. Whereas secondary ALK mutations or bypass signaling represent more common resistance mechanisms, the identification of a clinically actionable epidermal growth factor receptor (EGFR) alteration following prolonged ALK-TKI therapy remains rare. Here, we report a 60-year-old female with stage IV ALK-positive adenocarcinoma who has achieved exceptionally durable disease control for nearly nine years following sequential therapy with crizotinib, alectinib, lorlatinib, and brigatinib. Upon progression on multiple ALK-TKIs, next-generation sequencing (NGS) performed on pericardial effusion cell sediment identified a clinically actionable EGFR L858R mutation (VAF 12.05%). Retrospective NGS of the archival baseline lymph node specimen using the same DNA-based targeted sequencing panel did not identify EGFR L858R or an ALK fusion. Following detection of EGFR L858R mutation, treatment was switched to the third-generation EGFR-TKI osimertinib, resulting in a RECIST 1.1-defined partial response (PR), accompanied by a marked decline in serum carcinoembryonic antigen (CEA) levels. The patient has maintained ongoing disease control through Month 107. This case highlights the importance of repeat molecular profiling at clinically meaningful disease progression and supports the use of pericardial effusion-based molecular profiling when conventional tissue biopsy is difficult or infeasible.",
+        "sentences": [
+          "Anaplastic lymphoma kinase (ALK)-rearranged non-small cell lung cancer (NSCLC) typically exhibits profound sensitivity to ALK tyrosine kinase inhibitors (TKIs).",
+          "While sequential therapy with next-generation inhibitors has significantly improved long-term outcomes, acquired resistance remains an eventual challenge.",
+          "Whereas secondary ALK mutations or bypass signaling represent more common resistance mechanisms, the identification of a clinically actionable epidermal growth factor receptor (EGFR) alteration following prolonged ALK-TKI therapy remains rare.",
+          "Here, we report a 60-year-old female with stage IV ALK-positive adenocarcinoma who has achieved exceptionally durable disease control for nearly nine years following sequential therapy with crizotinib, alectinib, lorlatinib, and brigatinib.",
+          "Upon progression on multiple ALK-TKIs, next-generation sequencing (NGS) performed on pericardial effusion cell sediment identified a clinically actionable EGFR L858R mutation (VAF 12.05%).",
+          "Retrospective NGS of the archival baseline lymph node specimen using the same DNA-based targeted sequencing panel did not identify EGFR L858R or an ALK fusion.",
+          "Following detection of EGFR L858R mutation, treatment was switched to the third-generation EGFR-TKI osimertinib, resulting in a RECIST 1.1-defined partial response (PR), accompanied by a marked decline in serum carcinoembryonic antigen (CEA) levels.",
+          "The patient has maintained ongoing disease control through Month 107.",
+          "This case highlights the importance of repeat molecular profiling at clinically meaningful disease progression and supports the use of pericardial effusion-based molecular profiling when conventional tissue biopsy is difficult or infeasible."
+        ],
+        "journal": "J Cancer Res Clin Oncol",
+        "year": "2026",
+        "authors": [
+          "Deng J",
+          "Li J",
+          "Chen Y",
+          "Li Q",
+          "Zhang S",
+          "Guo J",
+          "Wu C",
+          "He C",
+          "Yin JC",
+          "Shan J"
+        ],
+        "doi": "10.1007/s00432-026-06604-8",
+        "publication_types": [
+          "Case Reports",
+          "Journal Article"
+        ],
+        "abstract_sha256": "3a85186811eadd92e88994af52a3cd78d7606a988c1e244564d535e2175cc4df",
+        "found_by": [
+          "main",
+          "second"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43226846/"
+      },
+      "screening": {
+        "decision": "exclude",
+        "reason": "Does not meet: population, resistance.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "no",
+            "sentence": 4,
+            "evidence": "Here, we report a 60-year-old female with stage IV ALK-positive adenocarcinoma who has achieved exceptionally durable disease control for nearly nine years following sequential therapy with crizotinib, alectinib, lorlatinib, and brigatinib.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "yes",
+            "sentence": 7,
+            "evidence": "Following detection of EGFR L858R mutation, treatment was switched to the third-generation EGFR-TKI osimertinib, resulting in a RECIST 1.1-defined partial response (PR), accompanied by a marked decline in serum carcinoembryonic antigen (CEA) levels.",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "no",
+            "sentence": 5,
+            "evidence": "Upon progression on multiple ALK-TKIs, next-generation sequencing (NGS) performed on pericardial effusion cell sediment identified a clinically actionable EGFR L858R mutation (VAF 12.05%).",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 4,
+            "evidence": "Here, we report a 60-year-old female with stage IV ALK-positive adenocarcinoma who has achieved exceptionally durable disease control for nearly nine years following sequential therapy with crizotinib, alectinib, lorlatinib, and brigatinib.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "route": {
+        "outcome": "excluded",
+        "reasons": [
+          "Does not meet: population, resistance."
+        ],
+        "problems": 0
+      }
+    },
     {
       "paper": {
         "pmid": "43208420",
@@ -502,12 +593,13 @@
       "43208420",
       "43211985",
       "43222865",
-      "43224295"
+      "43224295",
+      "43226846"
     ]
   },
   "audit": {
-    "started": "2026-12-22T12:44:59+00:00",
-    "finished": "2026-12-22T12:45:04+00:00",
+    "started": "2026-12-23T12:22:45+00:00",
+    "finished": "2026-12-23T12:22:54+00:00",
     "litwatch_version": "0.1.0",
     "python": "3.12.16",
     "writer_model": "groq/qwen/qwen3.8-27b",
