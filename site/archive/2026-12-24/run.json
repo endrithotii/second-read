@@ -1,0 +1,615 @@
+{
+  "run_id": "egfr-osimertinib-resistance-2026-12-24-123141",
+  "topic": {
+    "id": "egfr-osimertinib-resistance",
+    "name": "EGFR-mutant lung cancer: resistance to osimertinib",
+    "question": "New evidence on how EGFR-mutant non-small cell lung cancer becomes resistant to osimertinib, how often each mechanism occurs, and what works after resistance.",
+    "primary_query": "(EGFR[tiab] OR \"ErbB Receptors\"[mh]) AND (osimertinib[tiab] OR AZD9291[tiab] OR Tagrisso[tiab]) AND resistan*[tiab]",
+    "secondary_query": "(\"Drug Resistance, Neoplasm\"[mh] OR \"acquired resistance\"[tiab] OR \"disease progression\"[tiab] OR progressed[tiab]) AND (\"third-generation\"[tiab] OR \"third generation\"[tiab] OR T790M[tiab] OR C797S[tiab] OR \"EGFR-TKI\"[tiab] OR \"EGFR TKI\"[tiab]) AND (NSCLC[tiab] OR \"lung cancer\"[tiab] OR \"lung adenocarcinoma\"[tiab])",
+    "criteria": [
+      {
+        "id": "population",
+        "required": true,
+        "text": "Concerns EGFR-mutant non-small cell lung cancer: patients, tumour samples, cell lines or animal models."
+      },
+      {
+        "id": "drug",
+        "required": true,
+        "text": "Involves osimertinib (also called AZD9291 or Tagrisso), alone or in combination."
+      },
+      {
+        "id": "resistance",
+        "required": true,
+        "text": "Reports on resistance to osimertinib: a mechanism, how often a mechanism occurs, or treatment after resistance."
+      },
+      {
+        "id": "primary_data",
+        "required": false,
+        "text": "Reports original data (trial, cohort, case report, laboratory study) rather than being only a review, editorial or guideline."
+      }
+    ],
+    "fields": [
+      {
+        "id": "mechanism",
+        "text": "The resistance mechanism the paper describes, genetic or not, in the paper's words, e.g. MET amplification, ERK/GATAD2A/SAA1 axis, histological transformation."
+      },
+      {
+        "id": "variant",
+        "text": "Specific genetic alteration(s) reported, as written in the paper, e.g. EGFR C797S, MET amplification. Null if the mechanism is not a genetic alteration."
+      },
+      {
+        "id": "context",
+        "text": "Context of the alteration, e.g. in cis or in trans with T790M, co-occurring alterations."
+      },
+      {
+        "id": "drug",
+        "text": "Drug or combination studied."
+      },
+      {
+        "id": "setting",
+        "text": "Treatment line or setting, e.g. first-line osimertinib, after progression."
+      },
+      {
+        "id": "study_type",
+        "kind": "judgement",
+        "text": "Study design, e.g. retrospective cohort, phase 2 trial, case report, cell-line study."
+      },
+      {
+        "id": "n_patients",
+        "text": "Number of patients, if stated. Digits only."
+      },
+      {
+        "id": "finding_type",
+        "kind": "category",
+        "values": [
+          "resistance mechanism",
+          "mechanism frequency",
+          "treatment after resistance",
+          "other"
+        ],
+        "text": "What kind of finding the paper reports. Exactly one of the allowed values."
+      },
+      {
+        "id": "key_finding",
+        "text": "The main result in one sentence, staying as close to the paper's wording as possible."
+      }
+    ],
+    "high_impact": {
+      "field": "finding_type",
+      "values": [
+        "treatment after resistance"
+      ],
+      "why": "A result on what to give after resistance can change treatment, so a person always reads it. Mechanism papers are checked like any other and reach a person when a check fails."
+    },
+    "synonyms": {
+      "osimertinib": [
+        "AZD9291",
+        "Tagrisso"
+      ],
+      "non-small cell lung cancer": [
+        "NSCLC",
+        "lung adenocarcinoma"
+      ]
+    }
+  },
+  "window": {
+    "start": "2026-12-18",
+    "end": "2026-12-24"
+  },
+  "searches": {
+    "main": {
+      "query": "(EGFR[tiab] OR \"ErbB Receptors\"[mh]) AND (osimertinib[tiab] OR AZD9291[tiab] OR Tagrisso[tiab]) AND resistan*[tiab]",
+      "pmids": [
+        "43226846",
+        "43208420"
+      ]
+    },
+    "second": {
+      "query": "(\"Drug Resistance, Neoplasm\"[mh] OR \"acquired resistance\"[tiab] OR \"disease progression\"[tiab] OR progressed[tiab]) AND (\"third-generation\"[tiab] OR \"third generation\"[tiab] OR T790M[tiab] OR C797S[tiab] OR \"EGFR-TKI\"[tiab] OR \"EGFR TKI\"[tiab]) AND (NSCLC[tiab] OR \"lung cancer\"[tiab] OR \"lung adenocarcinoma\"[tiab])",
+      "pmids": [
+        "43226846",
+        "43224295",
+        "43222865",
+        "43211985"
+      ]
+    }
+  },
+  "entries": [
+    {
+      "paper": {
+        "pmid": "43226846",
+        "title": "Detection of an EGFR L858R mutation following prolonged sequential ALK-TKI therapy in ALK-rearranged NSCLC: a case report.",
+        "abstract": "Anaplastic lymphoma kinase (ALK)-rearranged non-small cell lung cancer (NSCLC) typically exhibits profound sensitivity to ALK tyrosine kinase inhibitors (TKIs). While sequential therapy with next-generation inhibitors has significantly improved long-term outcomes, acquired resistance remains an eventual challenge. Whereas secondary ALK mutations or bypass signaling represent more common resistance mechanisms, the identification of a clinically actionable epidermal growth factor receptor (EGFR) alteration following prolonged ALK-TKI therapy remains rare. Here, we report a 60-year-old female with stage IV ALK-positive adenocarcinoma who has achieved exceptionally durable disease control for nearly nine years following sequential therapy with crizotinib, alectinib, lorlatinib, and brigatinib. Upon progression on multiple ALK-TKIs, next-generation sequencing (NGS) performed on pericardial effusion cell sediment identified a clinically actionable EGFR L858R mutation (VAF 12.05%). Retrospective NGS of the archival baseline lymph node specimen using the same DNA-based targeted sequencing panel did not identify EGFR L858R or an ALK fusion. Following detection of EGFR L858R mutation, treatment was switched to the third-generation EGFR-TKI osimertinib, resulting in a RECIST 1.1-defined partial response (PR), accompanied by a marked decline in serum carcinoembryonic antigen (CEA) levels. The patient has maintained ongoing disease control through Month 107. This case highlights the importance of repeat molecular profiling at clinically meaningful disease progression and supports the use of pericardial effusion-based molecular profiling when conventional tissue biopsy is difficult or infeasible.",
+        "sentences": [
+          "Anaplastic lymphoma kinase (ALK)-rearranged non-small cell lung cancer (NSCLC) typically exhibits profound sensitivity to ALK tyrosine kinase inhibitors (TKIs).",
+          "While sequential therapy with next-generation inhibitors has significantly improved long-term outcomes, acquired resistance remains an eventual challenge.",
+          "Whereas secondary ALK mutations or bypass signaling represent more common resistance mechanisms, the identification of a clinically actionable epidermal growth factor receptor (EGFR) alteration following prolonged ALK-TKI therapy remains rare.",
+          "Here, we report a 60-year-old female with stage IV ALK-positive adenocarcinoma who has achieved exceptionally durable disease control for nearly nine years following sequential therapy with crizotinib, alectinib, lorlatinib, and brigatinib.",
+          "Upon progression on multiple ALK-TKIs, next-generation sequencing (NGS) performed on pericardial effusion cell sediment identified a clinically actionable EGFR L858R mutation (VAF 12.05%).",
+          "Retrospective NGS of the archival baseline lymph node specimen using the same DNA-based targeted sequencing panel did not identify EGFR L858R or an ALK fusion.",
+          "Following detection of EGFR L858R mutation, treatment was switched to the third-generation EGFR-TKI osimertinib, resulting in a RECIST 1.1-defined partial response (PR), accompanied by a marked decline in serum carcinoembryonic antigen (CEA) levels.",
+          "The patient has maintained ongoing disease control through Month 107.",
+          "This case highlights the importance of repeat molecular profiling at clinically meaningful disease progression and supports the use of pericardial effusion-based molecular profiling when conventional tissue biopsy is difficult or infeasible."
+        ],
+        "journal": "J Cancer Res Clin Oncol",
+        "year": "2026",
+        "authors": [
+          "Deng J",
+          "Li J",
+          "Chen Y",
+          "Li Q",
+          "Zhang S",
+          "Guo J",
+          "Wu C",
+          "He C",
+          "Yin JC",
+          "Shan J"
+        ],
+        "doi": "10.1007/s00432-026-06604-8",
+        "publication_types": [
+          "Case Reports",
+          "Journal Article"
+        ],
+        "abstract_sha256": "3a85186811eadd92e88994af52a3cd78d7606a988c1e244564d535e2175cc4df",
+        "found_by": [
+          "main",
+          "second"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43226846/"
+      },
+      "screening": {
+        "decision": "exclude",
+        "reason": "Does not meet: population, resistance.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "no",
+            "sentence": 4,
+            "evidence": "Here, we report a 60-year-old female with stage IV ALK-positive adenocarcinoma who has achieved exceptionally durable disease control for nearly nine years following sequential therapy with crizotinib, alectinib, lorlatinib, and brigatinib.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "yes",
+            "sentence": 7,
+            "evidence": "Following detection of EGFR L858R mutation, treatment was switched to the third-generation EGFR-TKI osimertinib, resulting in a RECIST 1.1-defined partial response (PR), accompanied by a marked decline in serum carcinoembryonic antigen (CEA) levels.",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "no",
+            "sentence": 5,
+            "evidence": "Upon progression on multiple ALK-TKIs, next-generation sequencing (NGS) performed on pericardial effusion cell sediment identified a clinically actionable EGFR L858R mutation (VAF 12.05%).",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 4,
+            "evidence": "Here, we report a 60-year-old female with stage IV ALK-positive adenocarcinoma who has achieved exceptionally durable disease control for nearly nine years following sequential therapy with crizotinib, alectinib, lorlatinib, and brigatinib.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "route": {
+        "outcome": "excluded",
+        "reasons": [
+          "Does not meet: population, resistance."
+        ],
+        "problems": 0
+      }
+    },
+    {
+      "paper": {
+        "pmid": "43208420",
+        "title": "In Silico Evaluation of Xanthone Derivatives from an In-House Library against Wild-Type and Mutant EGFR-TKs.",
+        "abstract": "The emergence of resistance-conferring mutations in epidermal growth factor receptor tyrosine kinase (EGFR-TK), particularly the L858R/T790M (DM) and L858R/T790M/C797S (TM) variants, continues to compromise the clinical efficacy of current EGFR-targeted therapies, underscoring the need for novel inhibitors capable of overcoming mutation-driven resistance. Here, a structure-based virtual screening of 1,830 in-house compounds was performed against multiple conformational states of wild-type (WT) and mutant forms of EGFR-TK. Several candidates exhibited favorable docking performance relative to erlotinib and osimertinib, with 13 compounds satisfying extended Rule of Five and favorable pharmacokinetics criteria. Notably, xanthone derivatives emerged as a privileged scaffold, with NST078 demonstrating consistent and potent binding across all EGFR variants. Molecular dynamics simulations confirmed stable binding throughout 300 ns. MM/GB-(PB)-SA analysis revealed progressively stronger binding from WT to TM, driven mainly by van der Waals and electrostatic interactions. Per-residue energy decomposition highlighted L718, V726, Q791, L792, M793, and L844 as key contributors to ligand stabilization. Overall, NST078 exhibits a robust and adaptive binding mode, highlighting the xanthone scaffold as a promising framework for next-generation EGFR-TK inhibitors effective against drug-resistant mutants.",
+        "sentences": [
+          "The emergence of resistance-conferring mutations in epidermal growth factor receptor tyrosine kinase (EGFR-TK), particularly the L858R/T790M (DM) and L858R/T790M/C797S (TM) variants, continues to compromise the clinical efficacy of current EGFR-targeted therapies, underscoring the need for novel inhibitors capable of overcoming mutation-driven resistance.",
+          "Here, a structure-based virtual screening of 1,830 in-house compounds was performed against multiple conformational states of wild-type (WT) and mutant forms of EGFR-TK.",
+          "Several candidates exhibited favorable docking performance relative to erlotinib and osimertinib, with 13 compounds satisfying extended Rule of Five and favorable pharmacokinetics criteria.",
+          "Notably, xanthone derivatives emerged as a privileged scaffold, with NST078 demonstrating consistent and potent binding across all EGFR variants.",
+          "Molecular dynamics simulations confirmed stable binding throughout 300 ns.",
+          "MM/GB-(PB)-SA analysis revealed progressively stronger binding from WT to TM, driven mainly by van der Waals and electrostatic interactions.",
+          "Per-residue energy decomposition highlighted L718, V726, Q791, L792, M793, and L844 as key contributors to ligand stabilization.",
+          "Overall, NST078 exhibits a robust and adaptive binding mode, highlighting the xanthone scaffold as a promising framework for next-generation EGFR-TK inhibitors effective against drug-resistant mutants."
+        ],
+        "journal": "ACS Omega",
+        "year": "2026",
+        "authors": [
+          "Halimi YF",
+          "Todsaporn D",
+          "Aonbangkhen C",
+          "Sukandar ER",
+          "Chavasiri W",
+          "Rungrotmongkol T"
+        ],
+        "doi": "10.1021/acsomega.6c00553",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "abstract_sha256": "c637578a74ec404fff6fa4bc3f7b040914dceffe6953bf9381568dc861bbe124",
+        "found_by": [
+          "main"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43208420/"
+      },
+      "screening": {
+        "decision": "exclude",
+        "reason": "Does not meet: population, drug, resistance.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "no",
+            "sentence": 2,
+            "evidence": "Here, a structure-based virtual screening of 1,830 in-house compounds was performed against multiple conformational states of wild-type (WT) and mutant forms of EGFR-TK.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "no",
+            "sentence": 3,
+            "evidence": "Several candidates exhibited favorable docking performance relative to erlotinib and osimertinib, with 13 compounds satisfying extended Rule of Five and favorable pharmacokinetics criteria.",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "no",
+            "sentence": 1,
+            "evidence": "The emergence of resistance-conferring mutations in epidermal growth factor receptor tyrosine kinase (EGFR-TK), particularly the L858R/T790M (DM) and L858R/T790M/C797S (TM) variants, continues to compromise the clinical efficacy of current EGFR-targeted therapies, underscoring the need for novel inhibitors capable of overcoming mutation-driven resistance.",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 2,
+            "evidence": "Here, a structure-based virtual screening of 1,830 in-house compounds was performed against multiple conformational states of wild-type (WT) and mutant forms of EGFR-TK.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "route": {
+        "outcome": "excluded",
+        "reasons": [
+          "Does not meet: population, drug, resistance."
+        ],
+        "problems": 0
+      }
+    },
+    {
+      "paper": {
+        "pmid": "43224295",
+        "title": "Prognostic value of baseline serum lactate dehydrogenase in EGFR-mutant lung adenocarcinoma treated with first-line EGFR-TKI monotherapy.",
+        "abstract": "Background: Epidermal growth factor receptor (EGFR)-tyrosine kinase inhibitors (TKIs) are standard first-line treatment for patients with sensitizing EGFR-mutant lung adenocarcinoma; however, treatment outcomes remain heterogeneous and acquired resistance eventually develops in most patients. Therefore, easily available biomarkers are needed to improve risk stratification in patients treated with EGFR-TKIs. This study evaluated the prognostic value of baseline serum lactate dehydrogenase (LDH) and on-treatment LDH changes in patients receiving first-line EGFR-TKI monotherapy. Methods: This retrospective cohort study included 223 patients with EGFR-mutant lung adenocarcinoma treated at Shandong Provincial Hospital between January 2019 and December 2023. Baseline LDH was classified as elevated (> 245 U/L) or normal (≤ 245 U/L), and dynamic LDH changes were evaluated in patients with paired baseline and on-treatment measurements. Progression-free survival (PFS) was assessed using Kaplan-Meier and Cox regression analyses. Exploratory pan-lysine lactylation (pan-Kla) immunohistochemistry was performed in available archival paired tumor and adjacent non-tumor tissues from 18 patients with elevated baseline LDH. Results: Patients with elevated baseline LDH had shorter PFS and a lower disease control rate than those with normal baseline LDH. In multivariate Cox regression analysis, elevated baseline LDH remained independently associated with shorter PFS after adjustment for clinically relevant covariates (HR = 1.75, 95% CI: 1.17-2.60, P = 0.006). In contrast, on-treatment LDH change was not significantly associated with PFS in the overall cohort. Exploratory analyses suggested possible heterogeneity according to EGFR mutation subtype, but the L858R-specific signal was not robust to an alternative definition of LDH change. Exploratory pan-Kla analysis showed a higher pan-Kla-positive area in tumor tissues than in paired adjacent non-tumor tissues (P = 0.005). Conclusions: Elevated baseline serum LDH was independently associated with shorter PFS in patients with EGFR-mutant lung adenocarcinoma receiving first-line EGFR-TKI monotherapy. On-treatment LDH changes were not significantly associated with PFS in the overall cohort.",
+        "sentences": [
+          "Background: Epidermal growth factor receptor (EGFR)-tyrosine kinase inhibitors (TKIs) are standard first-line treatment for patients with sensitizing EGFR-mutant lung adenocarcinoma; however, treatment outcomes remain heterogeneous and acquired resistance eventually develops in most patients.",
+          "Therefore, easily available biomarkers are needed to improve risk stratification in patients treated with EGFR-TKIs.",
+          "This study evaluated the prognostic value of baseline serum lactate dehydrogenase (LDH) and on-treatment LDH changes in patients receiving first-line EGFR-TKI monotherapy.",
+          "Methods: This retrospective cohort study included 223 patients with EGFR-mutant lung adenocarcinoma treated at Shandong Provincial Hospital between January 2019 and December 2023.",
+          "Baseline LDH was classified as elevated (> 245 U/L) or normal (≤ 245 U/L), and dynamic LDH changes were evaluated in patients with paired baseline and on-treatment measurements.",
+          "Progression-free survival (PFS) was assessed using Kaplan-Meier and Cox regression analyses.",
+          "Exploratory pan-lysine lactylation (pan-Kla) immunohistochemistry was performed in available archival paired tumor and adjacent non-tumor tissues from 18 patients with elevated baseline LDH.",
+          "Results: Patients with elevated baseline LDH had shorter PFS and a lower disease control rate than those with normal baseline LDH.",
+          "In multivariate Cox regression analysis, elevated baseline LDH remained independently associated with shorter PFS after adjustment for clinically relevant covariates (HR = 1.75, 95% CI: 1.17-2.60, P = 0.006).",
+          "In contrast, on-treatment LDH change was not significantly associated with PFS in the overall cohort.",
+          "Exploratory analyses suggested possible heterogeneity according to EGFR mutation subtype, but the L858R-specific signal was not robust to an alternative definition of LDH change.",
+          "Exploratory pan-Kla analysis showed a higher pan-Kla-positive area in tumor tissues than in paired adjacent non-tumor tissues (P = 0.005).",
+          "Conclusions: Elevated baseline serum LDH was independently associated with shorter PFS in patients with EGFR-mutant lung adenocarcinoma receiving first-line EGFR-TKI monotherapy.",
+          "On-treatment LDH changes were not significantly associated with PFS in the overall cohort."
+        ],
+        "journal": "BMC Pulm Med",
+        "year": "2026",
+        "authors": [
+          "Liao J",
+          "Li M",
+          "Zhang P",
+          "Zhang Y",
+          "Mao R",
+          "Yang Z"
+        ],
+        "doi": "10.1186/s12890-026-04687-0",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "abstract_sha256": "da48d18d3dc64173228a5f9622d0d6e436e41060c52976cbe25e7c4cdb060909",
+        "found_by": [
+          "second"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43224295/"
+      },
+      "screening": {
+        "decision": "exclude",
+        "reason": "Does not meet: drug, resistance.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 4,
+            "evidence": "Methods: This retrospective cohort study included 223 patients with EGFR-mutant lung adenocarcinoma treated at Shandong Provincial Hospital between January 2019 and December 2023.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "no",
+            "sentence": 3,
+            "evidence": "This study evaluated the prognostic value of baseline serum lactate dehydrogenase (LDH) and on-treatment LDH changes in patients receiving first-line EGFR-TKI monotherapy.",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "no",
+            "sentence": 1,
+            "evidence": "Background: Epidermal growth factor receptor (EGFR)-tyrosine kinase inhibitors (TKIs) are standard first-line treatment for patients with sensitizing EGFR-mutant lung adenocarcinoma; however, treatment outcomes remain heterogeneous and acquired resistance eventually develops in most patients.",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 4,
+            "evidence": "Methods: This retrospective cohort study included 223 patients with EGFR-mutant lung adenocarcinoma treated at Shandong Provincial Hospital between January 2019 and December 2023.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "route": {
+        "outcome": "excluded",
+        "reasons": [
+          "Does not meet: drug, resistance."
+        ],
+        "problems": 0
+      }
+    },
+    {
+      "paper": {
+        "pmid": "43222865",
+        "title": "Firmonertinib plus icotinib for first-line treatment of patients with EGFR-mutated locally advanced or metastatic non-small-cell lung cancer: results from a phase II study (FOCUS-I).",
+        "abstract": "Background: Combining first- and third-generation epidermal growth factor receptor (EGFR)-tyrosine kinase inhibitors (TKIs) may delay resistance to first-line therapy in treatment-naïve EGFR-mutated advanced non-small cell lung cancer (NSCLC). We conducted this phase II study to assess the efficacy of firmonertinib plus icotinib as first-line therapy in patients with locally advanced or metastatic EGFR-mutated NSCLC. Patients and methods: Patients received firmonertinib 80 mg once daily and icotinib 125 mg three times daily until disease progression or unacceptable toxicities. Primary endpoint was progression-free survival (PFS). Secondary endpoints included objective response rate (ORR), disease control rate (DCR), duration of response (DoR), overall survival (OS), and safety. Central nervous system (CNS) efficacy was evaluated post-hoc. Results: From May 2022 to October 2023, 42 patients were enrolled. With a median follow-up of 24.3 months, median PFS was 21.9 months. OS data remained immature with no deaths reported. Confirmed ORR and DCR were 95.2% and 100%, respectively. Median DoR was 20.2 months. In CNS full analysis set (n = 28), median CNS PFS was 24.2 months. Among 16 patients evaluable for CNS response, confirmed CNS ORR and DCR were 93.8% and 100%, respectively, while these post-hoc findings should be considered exploratory. Grade ≥ 3 treatment-emergent adverse events occurred in 11.9% of patients, with no treatment-related deaths, discontinuations, or dose reductions. Conclusions: Firmonertinib plus icotinib preliminarily showed encouraging efficacy with a manageable safety profile as first-line therapy for locally advanced or metastatic EGFR-mutated NSCLC. Longer-term follow-up is required for OS assessment.",
+        "sentences": [
+          "Background: Combining first- and third-generation epidermal growth factor receptor (EGFR)-tyrosine kinase inhibitors (TKIs) may delay resistance to first-line therapy in treatment-naïve EGFR-mutated advanced non-small cell lung cancer (NSCLC).",
+          "We conducted this phase II study to assess the efficacy of firmonertinib plus icotinib as first-line therapy in patients with locally advanced or metastatic EGFR-mutated NSCLC.",
+          "Patients and methods: Patients received firmonertinib 80 mg once daily and icotinib 125 mg three times daily until disease progression or unacceptable toxicities.",
+          "Primary endpoint was progression-free survival (PFS).",
+          "Secondary endpoints included objective response rate (ORR), disease control rate (DCR), duration of response (DoR), overall survival (OS), and safety.",
+          "Central nervous system (CNS) efficacy was evaluated post-hoc.",
+          "Results: From May 2022 to October 2023, 42 patients were enrolled.",
+          "With a median follow-up of 24.3 months, median PFS was 21.9 months.",
+          "OS data remained immature with no deaths reported.",
+          "Confirmed ORR and DCR were 95.2% and 100%, respectively.",
+          "Median DoR was 20.2 months.",
+          "In CNS full analysis set (n = 28), median CNS PFS was 24.2 months.",
+          "Among 16 patients evaluable for CNS response, confirmed CNS ORR and DCR were 93.8% and 100%, respectively, while these post-hoc findings should be considered exploratory.",
+          "Grade ≥ 3 treatment-emergent adverse events occurred in 11.9% of patients, with no treatment-related deaths, discontinuations, or dose reductions.",
+          "Conclusions: Firmonertinib plus icotinib preliminarily showed encouraging efficacy with a manageable safety profile as first-line therapy for locally advanced or metastatic EGFR-mutated NSCLC.",
+          "Longer-term follow-up is required for OS assessment."
+        ],
+        "journal": "Lung Cancer",
+        "year": "2026",
+        "authors": [
+          "Luo Y",
+          "Zhang G",
+          "Chen A",
+          "Chen R",
+          "Huang G",
+          "Jiang J",
+          "Xia T",
+          "Li J",
+          "Yang D",
+          "Lin M",
+          "Chen Y",
+          "Yang D",
+          "Yang Z",
+          "Chen H"
+        ],
+        "doi": "10.1016/j.lungcan.2026.109742",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "abstract_sha256": "6d786f4a76c9046788e2c790f41af24e363a726983f159435774eb11746b0729",
+        "found_by": [
+          "second"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43222865/"
+      },
+      "screening": {
+        "decision": "exclude",
+        "reason": "Does not meet: drug, resistance.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 2,
+            "evidence": "We conducted this phase II study to assess the efficacy of firmonertinib plus icotinib as first-line therapy in patients with locally advanced or metastatic EGFR-mutated NSCLC.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "no",
+            "sentence": 3,
+            "evidence": "Patients and methods: Patients received firmonertinib 80 mg once daily and icotinib 125 mg three times daily until disease progression or unacceptable toxicities.",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "no",
+            "sentence": 2,
+            "evidence": "We conducted this phase II study to assess the efficacy of firmonertinib plus icotinib as first-line therapy in patients with locally advanced or metastatic EGFR-mutated NSCLC.",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 2,
+            "evidence": "We conducted this phase II study to assess the efficacy of firmonertinib plus icotinib as first-line therapy in patients with locally advanced or metastatic EGFR-mutated NSCLC.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "route": {
+        "outcome": "excluded",
+        "reasons": [
+          "Does not meet: drug, resistance."
+        ],
+        "problems": 0
+      }
+    },
+    {
+      "paper": {
+        "pmid": "43211985",
+        "title": "Patritumab deruxtecan (HER3-DXd) versus platinum-based chemotherapy in EGFR-mutated non-small cell lung cancer previously treated with EGFR tyrosine kinase inhibitor therapy: a randomized phase 3 trial (HERTHENA-Lung02).",
+        "abstract": "Background: HER3-DXd is an antibody-drug conjugate consisting of a fully human monoclonal antibody to human epidermal growth factor receptor 3 (HER3) attached to a topoisomerase I inhibitor payload via a stable tetrapeptide-based cleavable linker. The global phase 3 HERTHENA-Lung02 trial evaluated HER3-DXd therapy in patients with epidermal growth factor receptor (EGFR)-mutated non-small cell lung cancer (NSCLC) who had received 1 or 2 prior lines of EGFR tyrosine kinase inhibitor. Patients and methods: A total of 586 patients with advanced nonsquamous NSCLC with EGFR Ex19del or EGFR L858R that had progressed on or after an approved third-generation EGFR tyrosine kinase inhibitor (1 preceding first-/second-generation inhibitor allowed) were randomized to receive HER3-DXd 5.6 mg/kg intravenously or platinum-based chemotherapy (PBC) once every 3 weeks. The primary endpoint was progression-free survival (PFS; by blinded independent central review); overall survival (OS) was the key secondary endpoint. Results: A total of 570 patients were treated. HER3-DXd significantly improved PFS (HR 0.77 [95% CI 0.63-0.94], P = 0.011). Interim analysis of OS showed a median OS of 16.0 (95% CI 13.7-18.7) months with HER3-DXd vs 15.9 (95% CI 14.6-17.9) months with PBC (HR 0.98 [95% CI 0.79-1.22]). The safety profile of HER3-DXd was generally manageable and tolerable, consistent with that of previous reports. The incidence of adjudicated drug-related interstitial lung disease (ILD) in the HER3-DXd arm was 5.5%, with most events being grade 1 or 2. Conclusions: HER3-DXd showed a statistically significant improvement in PFS compared to that with PBC. However, a statistically significant difference in OS was not observed.",
+        "sentences": [
+          "Background: HER3-DXd is an antibody-drug conjugate consisting of a fully human monoclonal antibody to human epidermal growth factor receptor 3 (HER3) attached to a topoisomerase I inhibitor payload via a stable tetrapeptide-based cleavable linker.",
+          "The global phase 3 HERTHENA-Lung02 trial evaluated HER3-DXd therapy in patients with epidermal growth factor receptor (EGFR)-mutated non-small cell lung cancer (NSCLC) who had received 1 or 2 prior lines of EGFR tyrosine kinase inhibitor.",
+          "Patients and methods: A total of 586 patients with advanced nonsquamous NSCLC with EGFR Ex19del or EGFR L858R that had progressed on or after an approved third-generation EGFR tyrosine kinase inhibitor (1 preceding first-/second-generation inhibitor allowed) were randomized to receive HER3-DXd 5.6 mg/kg intravenously or platinum-based chemotherapy (PBC) once every 3 weeks.",
+          "The primary endpoint was progression-free survival (PFS; by blinded independent central review); overall survival (OS) was the key secondary endpoint.",
+          "Results: A total of 570 patients were treated.",
+          "HER3-DXd significantly improved PFS (HR 0.77 [95% CI 0.63-0.94], P = 0.011).",
+          "Interim analysis of OS showed a median OS of 16.0 (95% CI 13.7-18.7) months with HER3-DXd vs 15.9 (95% CI 14.6-17.9) months with PBC (HR 0.98 [95% CI 0.79-1.22]).",
+          "The safety profile of HER3-DXd was generally manageable and tolerable, consistent with that of previous reports.",
+          "The incidence of adjudicated drug-related interstitial lung disease (ILD) in the HER3-DXd arm was 5.5%, with most events being grade 1 or 2.",
+          "Conclusions: HER3-DXd showed a statistically significant improvement in PFS compared to that with PBC.",
+          "However, a statistically significant difference in OS was not observed."
+        ],
+        "journal": "Ann Oncol",
+        "year": "2026",
+        "authors": [
+          "Passaro A",
+          "Yu HA",
+          "Lim SM",
+          "Tanaka K",
+          "Pérol M",
+          "Novello S",
+          "Dooms C",
+          "Sun JM",
+          "Kao S",
+          "Jänne PA",
+          "Reck M",
+          "Steuer C",
+          "Nishio M",
+          "Wu YL",
+          "Fan Y",
+          "Huang Y",
+          "Lin CC",
+          "Wiesweg M",
+          "Hochmair M",
+          "Fougeray R",
+          "Kudchadkar R",
+          "Kostiuk L",
+          "Truchon K",
+          "Wu JY",
+          "Mok TSK"
+        ],
+        "doi": "10.1016/j.annonc.2026.12.005",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "abstract_sha256": "c71f6e0e77c7619e3276ea864a216a40127c73fb321f213f44eacb611d14c3f5",
+        "found_by": [
+          "second"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43211985/"
+      },
+      "screening": {
+        "decision": "exclude",
+        "reason": "Does not meet: drug.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "Patients and methods: A total of 586 patients with advanced nonsquamous NSCLC with EGFR Ex19del or EGFR L858R that had progressed on or after an approved third-generation EGFR tyrosine kinase inhibitor (1 preceding first-/second-generation inhibitor allowed) were randomized to receive HER3-DXd 5.6 mg/kg intravenously or platinum-based chemotherapy (PBC) once every 3 weeks.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "no",
+            "sentence": 3,
+            "evidence": "Patients and methods: A total of 586 patients with advanced nonsquamous NSCLC with EGFR Ex19del or EGFR L858R that had progressed on or after an approved third-generation EGFR tyrosine kinase inhibitor (1 preceding first-/second-generation inhibitor allowed) were randomized to receive HER3-DXd 5.6 mg/kg intravenously or platinum-based chemotherapy (PBC) once every 3 weeks.",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "unclear",
+            "sentence": null,
+            "evidence": null,
+            "grounded": false
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 2,
+            "evidence": "The global phase 3 HERTHENA-Lung02 trial evaluated HER3-DXd therapy in patients with epidermal growth factor receptor (EGFR)-mutated non-small cell lung cancer (NSCLC) who had received 1 or 2 prior lines of EGFR tyrosine kinase inhibitor.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "route": {
+        "outcome": "excluded",
+        "reasons": [
+          "Does not meet: drug."
+        ],
+        "problems": 0
+      }
+    }
+  ],
+  "misses": {
+    "capture_recapture": {
+      "primary": 0,
+      "secondary": 0,
+      "both": 0,
+      "found": 0,
+      "only_secondary": [],
+      "only_primary": [],
+      "estimate": null,
+      "missed": null,
+      "note": "One search found no relevant papers, so no estimate is possible."
+    },
+    "audit_sample": [
+      "43208420",
+      "43211985",
+      "43222865",
+      "43224295",
+      "43226846"
+    ]
+  },
+  "audit": {
+    "started": "2026-12-24T12:31:41+00:00",
+    "finished": "2026-12-24T12:31:42+00:00",
+    "litwatch_version": "0.1.0",
+    "python": "3.12.16",
+    "writer_model": "groq/qwen/qwen3.8-27b",
+    "checker_model": "groq/openai/gpt-oss-120b",
+    "prompt_versions": {
+      "screen": "eaa3d4601ee4",
+      "extract": "06d9f4c5c64a",
+      "summary": "9aeff6edc1a3",
+      "check": "dc5c5257c358"
+    },
+    "topic_sha256": "c779c10082e50292a41ce601072b71a9ec0f96781b9f21cc1433fb3a6e5869c1"
+  }
+}
