@@ -1,5 +1,5 @@
 {
-  "run_id": "egfr-osimertinib-resistance-2026-12-26-114335",
+  "run_id": "egfr-osimertinib-resistance-2026-12-27-115050",
   "topic": {
     "id": "egfr-osimertinib-resistance",
     "name": "EGFR-mutant lung cancer: resistance to osimertinib",
@@ -93,8 +93,8 @@
     }
   },
   "window": {
-    "start": "2026-12-20",
-    "end": "2026-12-26"
+    "start": "2026-12-21",
+    "end": "2026-12-27"
   },
   "searches": {
     "main": {
@@ -638,8 +638,8 @@
     ]
   },
   "audit": {
-    "started": "2026-12-26T11:43:35+00:00",
-    "finished": "2026-12-26T11:43:36+00:00",
+    "started": "2026-12-27T11:50:50+00:00",
+    "finished": "2026-12-27T11:50:51+00:00",
     "litwatch_version": "0.1.0",
     "python": "3.12.16",
     "writer_model": "groq/qwen/qwen3.8-27b",
