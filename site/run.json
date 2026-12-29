@@ -1,5 +1,5 @@
 {
-  "run_id": "egfr-osimertinib-resistance-2026-12-28-142427",
+  "run_id": "egfr-osimertinib-resistance-2026-12-29-133554",
   "topic": {
     "id": "egfr-osimertinib-resistance",
     "name": "EGFR-mutant lung cancer: resistance to osimertinib",
@@ -93,102 +93,94 @@
     }
   },
   "window": {
-    "start": "2026-12-22",
-    "end": "2026-12-28"
+    "start": "2026-12-23",
+    "end": "2026-12-29"
   },
   "searches": {
     "main": {
       "query": "(EGFR[tiab] OR \"ErbB Receptors\"[mh]) AND (osimertinib[tiab] OR AZD9291[tiab] OR Tagrisso[tiab]) AND resistan*[tiab]",
       "pmids": [
-        "43226846"
+        "43247975"
       ]
     },
     "second": {
       "query": "(\"Drug Resistance, Neoplasm\"[mh] OR \"acquired resistance\"[tiab] OR \"disease progression\"[tiab] OR progressed[tiab]) AND (\"third-generation\"[tiab] OR \"third generation\"[tiab] OR T790M[tiab] OR C797S[tiab] OR \"EGFR-TKI\"[tiab] OR \"EGFR TKI\"[tiab]) AND (NSCLC[tiab] OR \"lung cancer\"[tiab] OR \"lung adenocarcinoma\"[tiab])",
       "pmids": [
-        "43240918",
-        "43226846",
-        "43224295"
+        "43240918"
       ]
     }
   },
   "entries": [
     {
       "paper": {
-        "pmid": "43226846",
-        "title": "Detection of an EGFR L858R mutation following prolonged sequential ALK-TKI therapy in ALK-rearranged NSCLC: a case report.",
-        "abstract": "Anaplastic lymphoma kinase (ALK)-rearranged non-small cell lung cancer (NSCLC) typically exhibits profound sensitivity to ALK tyrosine kinase inhibitors (TKIs). While sequential therapy with next-generation inhibitors has significantly improved long-term outcomes, acquired resistance remains an eventual challenge. Whereas secondary ALK mutations or bypass signaling represent more common resistance mechanisms, the identification of a clinically actionable epidermal growth factor receptor (EGFR) alteration following prolonged ALK-TKI therapy remains rare. Here, we report a 60-year-old female with stage IV ALK-positive adenocarcinoma who has achieved exceptionally durable disease control for nearly nine years following sequential therapy with crizotinib, alectinib, lorlatinib, and brigatinib. Upon progression on multiple ALK-TKIs, next-generation sequencing (NGS) performed on pericardial effusion cell sediment identified a clinically actionable EGFR L858R mutation (VAF 12.05%). Retrospective NGS of the archival baseline lymph node specimen using the same DNA-based targeted sequencing panel did not identify EGFR L858R or an ALK fusion. Following detection of EGFR L858R mutation, treatment was switched to the third-generation EGFR-TKI osimertinib, resulting in a RECIST 1.1-defined partial response (PR), accompanied by a marked decline in serum carcinoembryonic antigen (CEA) levels. The patient has maintained ongoing disease control through Month 107. This case highlights the importance of repeat molecular profiling at clinically meaningful disease progression and supports the use of pericardial effusion-based molecular profiling when conventional tissue biopsy is difficult or infeasible.",
+        "pmid": "43247975",
+        "title": "Acute hepatic and renal dysfunction in a patient with EGFR-mutated lung adenocarcinoma and MRSA empyema: a case report.",
+        "abstract": "Empyema represents a life-threatening complication in patients with advanced non-small cell lung cancer and malignant pleural disease, where antibiotic selection requires careful consideration of cumulative hepatotoxic risks. We report a 71-year-old male with EGFR exon 21 L858R-mutant lung adenocarcinoma who developed severe acute hepatocellular injury and acute kidney injury while receiving linezolid for culture-proven methicillin-resistant Staphylococcus aureus (MRSA) empyema. Following readmission for anorexia and palpitations, workup revealed severe anemia, marked leukocytosis, elevated INR, normal lactate, profound transaminitis (AST >7,000 U/L), hyperbilirubinemia and acute kidney injury. Linezolid and osimertinib were promptly withheld, and supportive care, red blood cell transfusion and thoracic drainage were administered. Omadacycline was chosen for this MRSA infection in the setting of combined hepatic and renal dysfunction. The patient achieved microbiologic clearance and gradual recovery of organ function, and osimertinib was safely restarted with stable tumor lesions on follow-up imaging. Differential diagnoses included sepsis-associated liver dysfunction, hypoxic hepatitis, viral hepatitis and hepatic metastases. RUCAM assessment rated linezolid as the probable culprit agent, osimertinib as a possible contributing factor, and prior pemetrexed exposure as unlikely. This case illustrates the diagnostic difficulty in separating drug-related liver injury from hypoxic hepatitis in patients with malignancy, sepsis and severe anemia. Omadacycline is one potential anti-staphylococcal therapeutic choice for MRSA empyema in patients with concurrent liver and kidney dysfunction, and rigorous laboratory monitoring is advised. Clinicians should comprehensively review anticancer treatment history and monitor liver function closely when choosing anti-staphylococcal antibiotics for this vulnerable population.",
         "sentences": [
-          "Anaplastic lymphoma kinase (ALK)-rearranged non-small cell lung cancer (NSCLC) typically exhibits profound sensitivity to ALK tyrosine kinase inhibitors (TKIs).",
-          "While sequential therapy with next-generation inhibitors has significantly improved long-term outcomes, acquired resistance remains an eventual challenge.",
-          "Whereas secondary ALK mutations or bypass signaling represent more common resistance mechanisms, the identification of a clinically actionable epidermal growth factor receptor (EGFR) alteration following prolonged ALK-TKI therapy remains rare.",
-          "Here, we report a 60-year-old female with stage IV ALK-positive adenocarcinoma who has achieved exceptionally durable disease control for nearly nine years following sequential therapy with crizotinib, alectinib, lorlatinib, and brigatinib.",
-          "Upon progression on multiple ALK-TKIs, next-generation sequencing (NGS) performed on pericardial effusion cell sediment identified a clinically actionable EGFR L858R mutation (VAF 12.05%).",
-          "Retrospective NGS of the archival baseline lymph node specimen using the same DNA-based targeted sequencing panel did not identify EGFR L858R or an ALK fusion.",
-          "Following detection of EGFR L858R mutation, treatment was switched to the third-generation EGFR-TKI osimertinib, resulting in a RECIST 1.1-defined partial response (PR), accompanied by a marked decline in serum carcinoembryonic antigen (CEA) levels.",
-          "The patient has maintained ongoing disease control through Month 107.",
-          "This case highlights the importance of repeat molecular profiling at clinically meaningful disease progression and supports the use of pericardial effusion-based molecular profiling when conventional tissue biopsy is difficult or infeasible."
+          "Empyema represents a life-threatening complication in patients with advanced non-small cell lung cancer and malignant pleural disease, where antibiotic selection requires careful consideration of cumulative hepatotoxic risks.",
+          "We report a 71-year-old male with EGFR exon 21 L858R-mutant lung adenocarcinoma who developed severe acute hepatocellular injury and acute kidney injury while receiving linezolid for culture-proven methicillin-resistant Staphylococcus aureus (MRSA) empyema.",
+          "Following readmission for anorexia and palpitations, workup revealed severe anemia, marked leukocytosis, elevated INR, normal lactate, profound transaminitis (AST >7,000 U/L), hyperbilirubinemia and acute kidney injury.",
+          "Linezolid and osimertinib were promptly withheld, and supportive care, red blood cell transfusion and thoracic drainage were administered.",
+          "Omadacycline was chosen for this MRSA infection in the setting of combined hepatic and renal dysfunction.",
+          "The patient achieved microbiologic clearance and gradual recovery of organ function, and osimertinib was safely restarted with stable tumor lesions on follow-up imaging.",
+          "Differential diagnoses included sepsis-associated liver dysfunction, hypoxic hepatitis, viral hepatitis and hepatic metastases.",
+          "RUCAM assessment rated linezolid as the probable culprit agent, osimertinib as a possible contributing factor, and prior pemetrexed exposure as unlikely.",
+          "This case illustrates the diagnostic difficulty in separating drug-related liver injury from hypoxic hepatitis in patients with malignancy, sepsis and severe anemia.",
+          "Omadacycline is one potential anti-staphylococcal therapeutic choice for MRSA empyema in patients with concurrent liver and kidney dysfunction, and rigorous laboratory monitoring is advised.",
+          "Clinicians should comprehensively review anticancer treatment history and monitor liver function closely when choosing anti-staphylococcal antibiotics for this vulnerable population."
         ],
-        "journal": "J Cancer Res Clin Oncol",
+        "journal": "Front Med (Lausanne)",
         "year": "2026",
         "authors": [
-          "Deng J",
-          "Li J",
-          "Chen Y",
-          "Li Q",
-          "Zhang S",
-          "Guo J",
-          "Wu C",
-          "He C",
-          "Yin JC",
-          "Shan J"
+          "Su Y",
+          "Yin Y",
+          "Qin J"
         ],
-        "doi": "10.1007/s00432-026-06604-8",
+        "doi": "10.3389/fmed.2026.2028909",
         "publication_types": [
           "Case Reports",
           "Journal Article"
         ],
-        "abstract_sha256": "3a85186811eadd92e88994af52a3cd78d7606a988c1e244564d535e2175cc4df",
+        "abstract_sha256": "3494b586aa6931931cfe92c15529a6a14a76b1716b4bae65012944ec1e180708",
         "found_by": [
-          "main",
-          "second"
+          "main"
         ],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43226846/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43247975/"
       },
       "screening": {
         "decision": "exclude",
-        "reason": "Does not meet: population, resistance.",
+        "reason": "Does not meet: resistance.",
         "criteria": [
           {
             "id": "population",
             "required": true,
-            "answer": "no",
-            "sentence": 4,
-            "evidence": "Here, we report a 60-year-old female with stage IV ALK-positive adenocarcinoma who has achieved exceptionally durable disease control for nearly nine years following sequential therapy with crizotinib, alectinib, lorlatinib, and brigatinib.",
+            "answer": "yes",
+            "sentence": 2,
+            "evidence": "We report a 71-year-old male with EGFR exon 21 L858R-mutant lung adenocarcinoma who developed severe acute hepatocellular injury and acute kidney injury while receiving linezolid for culture-proven methicillin-resistant Staphylococcus aureus (MRSA) empyema.",
             "grounded": true
           },
           {
             "id": "drug",
             "required": true,
             "answer": "yes",
-            "sentence": 7,
-            "evidence": "Following detection of EGFR L858R mutation, treatment was switched to the third-generation EGFR-TKI osimertinib, resulting in a RECIST 1.1-defined partial response (PR), accompanied by a marked decline in serum carcinoembryonic antigen (CEA) levels.",
+            "sentence": 4,
+            "evidence": "Linezolid and osimertinib were promptly withheld, and supportive care, red blood cell transfusion and thoracic drainage were administered.",
             "grounded": true
           },
           {
             "id": "resistance",
             "required": true,
             "answer": "no",
-            "sentence": 5,
-            "evidence": "Upon progression on multiple ALK-TKIs, next-generation sequencing (NGS) performed on pericardial effusion cell sediment identified a clinically actionable EGFR L858R mutation (VAF 12.05%).",
+            "sentence": 6,
+            "evidence": "The patient achieved microbiologic clearance and gradual recovery of organ function, and osimertinib was safely restarted with stable tumor lesions on follow-up imaging.",
             "grounded": true
           },
           {
             "id": "primary_data",
             "required": false,
             "answer": "yes",
-            "sentence": 4,
-            "evidence": "Here, we report a 60-year-old female with stage IV ALK-positive adenocarcinoma who has achieved exceptionally durable disease control for nearly nine years following sequential therapy with crizotinib, alectinib, lorlatinib, and brigatinib.",
+            "sentence": 2,
+            "evidence": "We report a 71-year-old male with EGFR exon 21 L858R-mutant lung adenocarcinoma who developed severe acute hepatocellular injury and acute kidney injury while receiving linezolid for culture-proven methicillin-resistant Staphylococcus aureus (MRSA) empyema.",
             "grounded": true
           }
         ],
@@ -197,7 +189,7 @@
       "route": {
         "outcome": "excluded",
         "reasons": [
-          "Does not meet: population, resistance."
+          "Does not meet: resistance."
         ],
         "problems": 0
       }
@@ -428,94 +420,6 @@
         "problems": 0,
         "notes": []
       }
-    },
-    {
-      "paper": {
-        "pmid": "43224295",
-        "title": "Prognostic value of baseline serum lactate dehydrogenase in EGFR-mutant lung adenocarcinoma treated with first-line EGFR-TKI monotherapy.",
-        "abstract": "Background: Epidermal growth factor receptor (EGFR)-tyrosine kinase inhibitors (TKIs) are standard first-line treatment for patients with sensitizing EGFR-mutant lung adenocarcinoma; however, treatment outcomes remain heterogeneous and acquired resistance eventually develops in most patients. Therefore, easily available biomarkers are needed to improve risk stratification in patients treated with EGFR-TKIs. This study evaluated the prognostic value of baseline serum lactate dehydrogenase (LDH) and on-treatment LDH changes in patients receiving first-line EGFR-TKI monotherapy. Methods: This retrospective cohort study included 223 patients with EGFR-mutant lung adenocarcinoma treated at Shandong Provincial Hospital between January 2019 and December 2023. Baseline LDH was classified as elevated (> 245 U/L) or normal (≤ 245 U/L), and dynamic LDH changes were evaluated in patients with paired baseline and on-treatment measurements. Progression-free survival (PFS) was assessed using Kaplan-Meier and Cox regression analyses. Exploratory pan-lysine lactylation (pan-Kla) immunohistochemistry was performed in available archival paired tumor and adjacent non-tumor tissues from 18 patients with elevated baseline LDH. Results: Patients with elevated baseline LDH had shorter PFS and a lower disease control rate than those with normal baseline LDH. In multivariate Cox regression analysis, elevated baseline LDH remained independently associated with shorter PFS after adjustment for clinically relevant covariates (HR = 1.75, 95% CI: 1.17-2.60, P = 0.006). In contrast, on-treatment LDH change was not significantly associated with PFS in the overall cohort. Exploratory analyses suggested possible heterogeneity according to EGFR mutation subtype, but the L858R-specific signal was not robust to an alternative definition of LDH change. Exploratory pan-Kla analysis showed a higher pan-Kla-positive area in tumor tissues than in paired adjacent non-tumor tissues (P = 0.005). Conclusions: Elevated baseline serum LDH was independently associated with shorter PFS in patients with EGFR-mutant lung adenocarcinoma receiving first-line EGFR-TKI monotherapy. On-treatment LDH changes were not significantly associated with PFS in the overall cohort.",
-        "sentences": [
-          "Background: Epidermal growth factor receptor (EGFR)-tyrosine kinase inhibitors (TKIs) are standard first-line treatment for patients with sensitizing EGFR-mutant lung adenocarcinoma; however, treatment outcomes remain heterogeneous and acquired resistance eventually develops in most patients.",
-          "Therefore, easily available biomarkers are needed to improve risk stratification in patients treated with EGFR-TKIs.",
-          "This study evaluated the prognostic value of baseline serum lactate dehydrogenase (LDH) and on-treatment LDH changes in patients receiving first-line EGFR-TKI monotherapy.",
-          "Methods: This retrospective cohort study included 223 patients with EGFR-mutant lung adenocarcinoma treated at Shandong Provincial Hospital between January 2019 and December 2023.",
-          "Baseline LDH was classified as elevated (> 245 U/L) or normal (≤ 245 U/L), and dynamic LDH changes were evaluated in patients with paired baseline and on-treatment measurements.",
-          "Progression-free survival (PFS) was assessed using Kaplan-Meier and Cox regression analyses.",
-          "Exploratory pan-lysine lactylation (pan-Kla) immunohistochemistry was performed in available archival paired tumor and adjacent non-tumor tissues from 18 patients with elevated baseline LDH.",
-          "Results: Patients with elevated baseline LDH had shorter PFS and a lower disease control rate than those with normal baseline LDH.",
-          "In multivariate Cox regression analysis, elevated baseline LDH remained independently associated with shorter PFS after adjustment for clinically relevant covariates (HR = 1.75, 95% CI: 1.17-2.60, P = 0.006).",
-          "In contrast, on-treatment LDH change was not significantly associated with PFS in the overall cohort.",
-          "Exploratory analyses suggested possible heterogeneity according to EGFR mutation subtype, but the L858R-specific signal was not robust to an alternative definition of LDH change.",
-          "Exploratory pan-Kla analysis showed a higher pan-Kla-positive area in tumor tissues than in paired adjacent non-tumor tissues (P = 0.005).",
-          "Conclusions: Elevated baseline serum LDH was independently associated with shorter PFS in patients with EGFR-mutant lung adenocarcinoma receiving first-line EGFR-TKI monotherapy.",
-          "On-treatment LDH changes were not significantly associated with PFS in the overall cohort."
-        ],
-        "journal": "BMC Pulm Med",
-        "year": "2026",
-        "authors": [
-          "Liao J",
-          "Li M",
-          "Zhang P",
-          "Zhang Y",
-          "Mao R",
-          "Yang Z"
-        ],
-        "doi": "10.1186/s12890-026-04687-0",
-        "publication_types": [
-          "Journal Article"
-        ],
-        "abstract_sha256": "da48d18d3dc64173228a5f9622d0d6e436e41060c52976cbe25e7c4cdb060909",
-        "found_by": [
-          "second"
-        ],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43224295/"
-      },
-      "screening": {
-        "decision": "exclude",
-        "reason": "Does not meet: drug, resistance.",
-        "criteria": [
-          {
-            "id": "population",
-            "required": true,
-            "answer": "yes",
-            "sentence": 4,
-            "evidence": "Methods: This retrospective cohort study included 223 patients with EGFR-mutant lung adenocarcinoma treated at Shandong Provincial Hospital between January 2019 and December 2023.",
-            "grounded": true
-          },
-          {
-            "id": "drug",
-            "required": true,
-            "answer": "no",
-            "sentence": 3,
-            "evidence": "This study evaluated the prognostic value of baseline serum lactate dehydrogenase (LDH) and on-treatment LDH changes in patients receiving first-line EGFR-TKI monotherapy.",
-            "grounded": true
-          },
-          {
-            "id": "resistance",
-            "required": true,
-            "answer": "no",
-            "sentence": 1,
-            "evidence": "Background: Epidermal growth factor receptor (EGFR)-tyrosine kinase inhibitors (TKIs) are standard first-line treatment for patients with sensitizing EGFR-mutant lung adenocarcinoma; however, treatment outcomes remain heterogeneous and acquired resistance eventually develops in most patients.",
-            "grounded": true
-          },
-          {
-            "id": "primary_data",
-            "required": false,
-            "answer": "yes",
-            "sentence": 4,
-            "evidence": "Methods: This retrospective cohort study included 223 patients with EGFR-mutant lung adenocarcinoma treated at Shandong Provincial Hospital between January 2019 and December 2023.",
-            "grounded": true
-          }
-        ],
-        "model": "groq/qwen/qwen3.8-27b"
-      },
-      "route": {
-        "outcome": "excluded",
-        "reasons": [
-          "Does not meet: drug, resistance."
-        ],
-        "problems": 0
-      }
     }
   ],
   "misses": {
@@ -533,13 +437,12 @@
       "note": "One search found no relevant papers, so no estimate is possible."
     },
     "audit_sample": [
-      "43224295",
-      "43226846"
+      "43247975"
     ]
   },
   "audit": {
-    "started": "2026-12-28T14:24:27+00:00",
-    "finished": "2026-12-28T14:24:28+00:00",
+    "started": "2026-12-29T13:35:54+00:00",
+    "finished": "2026-12-29T13:35:55+00:00",
     "litwatch_version": "0.1.0",
     "python": "3.12.16",
     "writer_model": "groq/qwen/qwen3.8-27b",
