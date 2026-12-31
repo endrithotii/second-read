@@ -1,0 +1,502 @@
+{
+  "run_id": "egfr-osimertinib-resistance-2026-12-31-131116",
+  "topic": {
+    "id": "egfr-osimertinib-resistance",
+    "name": "EGFR-mutant lung cancer: resistance to osimertinib",
+    "question": "New evidence on how EGFR-mutant non-small cell lung cancer becomes resistant to osimertinib, how often each mechanism occurs, and what works after resistance.",
+    "primary_query": "(EGFR[tiab] OR \"ErbB Receptors\"[mh]) AND (osimertinib[tiab] OR AZD9291[tiab] OR Tagrisso[tiab]) AND resistan*[tiab]",
+    "secondary_query": "(\"Drug Resistance, Neoplasm\"[mh] OR \"acquired resistance\"[tiab] OR \"disease progression\"[tiab] OR progressed[tiab]) AND (\"third-generation\"[tiab] OR \"third generation\"[tiab] OR T790M[tiab] OR C797S[tiab] OR \"EGFR-TKI\"[tiab] OR \"EGFR TKI\"[tiab]) AND (NSCLC[tiab] OR \"lung cancer\"[tiab] OR \"lung adenocarcinoma\"[tiab])",
+    "criteria": [
+      {
+        "id": "population",
+        "required": true,
+        "text": "Concerns EGFR-mutant non-small cell lung cancer: patients, tumour samples, cell lines or animal models."
+      },
+      {
+        "id": "drug",
+        "required": true,
+        "text": "Involves osimertinib (also called AZD9291 or Tagrisso), alone or in combination."
+      },
+      {
+        "id": "resistance",
+        "required": true,
+        "text": "Reports on resistance to osimertinib: a mechanism, how often a mechanism occurs, or treatment after resistance."
+      },
+      {
+        "id": "primary_data",
+        "required": false,
+        "text": "Reports original data (trial, cohort, case report, laboratory study) rather than being only a review, editorial or guideline."
+      }
+    ],
+    "fields": [
+      {
+        "id": "mechanism",
+        "text": "The resistance mechanism the paper describes, genetic or not, in the paper's words, e.g. MET amplification, ERK/GATAD2A/SAA1 axis, histological transformation."
+      },
+      {
+        "id": "variant",
+        "text": "Specific genetic alteration(s) reported, as written in the paper, e.g. EGFR C797S, MET amplification. Null if the mechanism is not a genetic alteration."
+      },
+      {
+        "id": "context",
+        "text": "Context of the alteration, e.g. in cis or in trans with T790M, co-occurring alterations."
+      },
+      {
+        "id": "drug",
+        "text": "Drug or combination studied."
+      },
+      {
+        "id": "setting",
+        "text": "Treatment line or setting, e.g. first-line osimertinib, after progression."
+      },
+      {
+        "id": "study_type",
+        "kind": "judgement",
+        "text": "Study design, e.g. retrospective cohort, phase 2 trial, case report, cell-line study."
+      },
+      {
+        "id": "n_patients",
+        "text": "Number of patients, if stated. Digits only."
+      },
+      {
+        "id": "finding_type",
+        "kind": "category",
+        "values": [
+          "resistance mechanism",
+          "mechanism frequency",
+          "treatment after resistance",
+          "other"
+        ],
+        "text": "What kind of finding the paper reports. Exactly one of the allowed values."
+      },
+      {
+        "id": "key_finding",
+        "text": "The main result in one sentence, staying as close to the paper's wording as possible."
+      }
+    ],
+    "high_impact": {
+      "field": "finding_type",
+      "values": [
+        "treatment after resistance"
+      ],
+      "why": "A result on what to give after resistance can change treatment, so a person always reads it. Mechanism papers are checked like any other and reach a person when a check fails."
+    },
+    "synonyms": {
+      "osimertinib": [
+        "AZD9291",
+        "Tagrisso"
+      ],
+      "non-small cell lung cancer": [
+        "NSCLC",
+        "lung adenocarcinoma"
+      ]
+    }
+  },
+  "window": {
+    "start": "2026-12-25",
+    "end": "2026-12-31"
+  },
+  "searches": {
+    "main": {
+      "query": "(EGFR[tiab] OR \"ErbB Receptors\"[mh]) AND (osimertinib[tiab] OR AZD9291[tiab] OR Tagrisso[tiab]) AND resistan*[tiab]",
+      "pmids": [
+        "43253701",
+        "43247975"
+      ]
+    },
+    "second": {
+      "query": "(\"Drug Resistance, Neoplasm\"[mh] OR \"acquired resistance\"[tiab] OR \"disease progression\"[tiab] OR progressed[tiab]) AND (\"third-generation\"[tiab] OR \"third generation\"[tiab] OR T790M[tiab] OR C797S[tiab] OR \"EGFR-TKI\"[tiab] OR \"EGFR TKI\"[tiab]) AND (NSCLC[tiab] OR \"lung cancer\"[tiab] OR \"lung adenocarcinoma\"[tiab])",
+      "pmids": []
+    }
+  },
+  "entries": [
+    {
+      "paper": {
+        "pmid": "43253701",
+        "title": "Therapeutic Yield of Comprehensive Genomic Profiling After Osimertinib Discontinuation in EGFR-Mutated Non-Small Cell Lung Cancer.",
+        "abstract": "Background: Comprehensive genomic profiling (CGP) after osimertinib may identify potentially targetable resistance-associated alterations in patients with epidermal growth factor receptor (EGFR)-mutated non-small cell lung cancer (NSCLC). However, their translation into genotype-matched treatment in routine clinical practice remains unclear. Patients and methods: We retrospectively analyzed patients with EGFR-mutated NSCLC in Japan's nationwide Center for Cancer Genomics and Advanced Therapeutics database who underwent CGP after osimertinib discontinuation. Potentially targetable non-EGFR alterations were prespecified. We assessed their detection, expert-panel (EP) recommendations, treatment implementation, and genotype matching. Factors associated with detection were evaluated using multivariable logistic regression. Results: Among 477 patients, potentially targetable non-EGFR alterations were identified in 73 (15.3%). An EP therapeutic option was presented for 56 (76.7%), and an EP-presented therapy was administered in 21 (28.8%). Genotype-matched non-EGFR therapy was administered in 15 patients (20.5% of those with a potentially targetable alteration; 3.1% overall). Genotype-matched therapy was administered to 5 of 7 patients (71.4%) with BRAF V600 alterations and 5 of 6 (83.3%) with RET rearrangements, but only 1 of 37 (2.7%) with MET amplification and 1 of 18 (5.6%) with ERBB2 amplification. Tissue-based CGP was associated with a higher likelihood of detecting potentially targetable non-EGFR alterations than liquid-based CGP (adjusted odds ratio 4.07 [95% confidence interval, 2.32-7.14]; P < .001). Conclusion: CGP after osimertinib discontinuation identified potentially targetable non-EGFR alterations in a subset of patients, but only a small proportion received genotype-matched therapy. The therapeutic yield may depend not only on target detection but also on translation into genotype-matched treatment in routine clinical practice.",
+        "sentences": [
+          "Background: Comprehensive genomic profiling (CGP) after osimertinib may identify potentially targetable resistance-associated alterations in patients with epidermal growth factor receptor (EGFR)-mutated non-small cell lung cancer (NSCLC).",
+          "However, their translation into genotype-matched treatment in routine clinical practice remains unclear.",
+          "Patients and methods: We retrospectively analyzed patients with EGFR-mutated NSCLC in Japan's nationwide Center for Cancer Genomics and Advanced Therapeutics database who underwent CGP after osimertinib discontinuation.",
+          "Potentially targetable non-EGFR alterations were prespecified.",
+          "We assessed their detection, expert-panel (EP) recommendations, treatment implementation, and genotype matching.",
+          "Factors associated with detection were evaluated using multivariable logistic regression.",
+          "Results: Among 477 patients, potentially targetable non-EGFR alterations were identified in 73 (15.3%).",
+          "An EP therapeutic option was presented for 56 (76.7%), and an EP-presented therapy was administered in 21 (28.8%).",
+          "Genotype-matched non-EGFR therapy was administered in 15 patients (20.5% of those with a potentially targetable alteration; 3.1% overall).",
+          "Genotype-matched therapy was administered to 5 of 7 patients (71.4%) with BRAF V600 alterations and 5 of 6 (83.3%) with RET rearrangements, but only 1 of 37 (2.7%) with MET amplification and 1 of 18 (5.6%) with ERBB2 amplification.",
+          "Tissue-based CGP was associated with a higher likelihood of detecting potentially targetable non-EGFR alterations than liquid-based CGP (adjusted odds ratio 4.07 [95% confidence interval, 2.32-7.14]; P < .001).",
+          "Conclusion: CGP after osimertinib discontinuation identified potentially targetable non-EGFR alterations in a subset of patients, but only a small proportion received genotype-matched therapy.",
+          "The therapeutic yield may depend not only on target detection but also on translation into genotype-matched treatment in routine clinical practice."
+        ],
+        "journal": "Clin Lung Cancer",
+        "year": "2026",
+        "authors": [
+          "Ando T",
+          "Fujii K",
+          "Ikushima H",
+          "Watanabe K",
+          "Oda K",
+          "Kage H"
+        ],
+        "doi": "10.1016/j.cllc.2026.12.003",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "abstract_sha256": "2a99d56071a2bec91a97af1ab0385796db1a7967002e3fa8fad2e9aefe50f84e",
+        "found_by": [
+          "main"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43253701/"
+      },
+      "screening": {
+        "decision": "include",
+        "reason": "Meets all required criteria.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "Patients and methods: We retrospectively analyzed patients with EGFR-mutated NSCLC in Japan's nationwide Center for Cancer Genomics and Advanced Therapeutics database who underwent CGP after osimertinib discontinuation.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "Patients and methods: We retrospectively analyzed patients with EGFR-mutated NSCLC in Japan's nationwide Center for Cancer Genomics and Advanced Therapeutics database who underwent CGP after osimertinib discontinuation.",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "yes",
+            "sentence": 1,
+            "evidence": "Background: Comprehensive genomic profiling (CGP) after osimertinib may identify potentially targetable resistance-associated alterations in patients with epidermal growth factor receptor (EGFR)-mutated non-small cell lung cancer (NSCLC).",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 3,
+            "evidence": "Patients and methods: We retrospectively analyzed patients with EGFR-mutated NSCLC in Japan's nationwide Center for Cancer Genomics and Advanced Therapeutics database who underwent CGP after osimertinib discontinuation.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "extraction": {
+        "fields": {
+          "mechanism": {
+            "value": "potentially targetable non-EGFR alterations",
+            "sentence": 7,
+            "quote": "potentially targetable non-EGFR alterations"
+          },
+          "variant": {
+            "value": "BRAF V600 alterations, RET rearrangements, MET amplification, ERBB2 amplification",
+            "sentence": 10,
+            "quote": "BRAF V600 alterations and 5 of 6 (83.3%) with RET rearrangements, but only 1 of 37 (2.7%) with MET amplification and 1 of 18 (5.6%) with ERBB2 amplification"
+          },
+          "context": {
+            "value": "after osimertinib discontinuation",
+            "sentence": 3,
+            "quote": "after osimertinib discontinuation"
+          },
+          "drug": {
+            "value": "osimertinib",
+            "sentence": 3,
+            "quote": "osimertinib"
+          },
+          "setting": {
+            "value": "after osimertinib discontinuation",
+            "sentence": 3,
+            "quote": "after osimertinib discontinuation"
+          },
+          "study_type": {
+            "value": "retrospective analysis",
+            "sentence": 3,
+            "quote": "retrospectively analyzed"
+          },
+          "n_patients": {
+            "value": "477",
+            "sentence": 7,
+            "quote": "477"
+          },
+          "finding_type": {
+            "value": "mechanism frequency",
+            "sentence": 7,
+            "quote": "potentially targetable non-EGFR alterations were identified in 73 (15.3%)"
+          },
+          "key_finding": {
+            "value": "CGP after osimertinib discontinuation identified potentially targetable non-EGFR alterations in a subset of patients, but only a small proportion received genotype-matched therapy.",
+            "sentence": 12,
+            "quote": "CGP after osimertinib discontinuation identified potentially targetable non-EGFR alterations in a subset of patients, but only a small proportion received genotype-matched therapy."
+          }
+        },
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "summary": {
+        "text": "A retrospective analysis of 477 patients identified potentially targetable non-EGFR alterations, including BRAF V600 alterations, RET rearrangements, MET amplification, and ERBB2 amplification, following osimertinib discontinuation. Despite these findings, only a small proportion of patients received genotype-matched therapy.",
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "code_checks": {
+        "fields": {
+          "mechanism": {
+            "passed": true,
+            "problems": []
+          },
+          "variant": {
+            "passed": true,
+            "problems": []
+          },
+          "context": {
+            "passed": true,
+            "problems": []
+          },
+          "drug": {
+            "passed": true,
+            "problems": []
+          },
+          "setting": {
+            "passed": true,
+            "problems": []
+          },
+          "study_type": {
+            "passed": true,
+            "problems": []
+          },
+          "n_patients": {
+            "passed": true,
+            "problems": []
+          },
+          "finding_type": {
+            "passed": true,
+            "problems": []
+          },
+          "key_finding": {
+            "passed": true,
+            "problems": []
+          }
+        },
+        "summary": {
+          "passed": true,
+          "problems": []
+        }
+      },
+      "model_check": {
+        "claims": [
+          {
+            "kind": "field",
+            "id": "mechanism",
+            "text": "mechanism: potentially targetable non-EGFR alterations",
+            "verdict": "supported",
+            "evidence": "Results: Among 477 patients, potentially targetable non-EGFR alterations were identified in 73 (15.3%)."
+          },
+          {
+            "kind": "field",
+            "id": "variant",
+            "text": "variant: BRAF V600 alterations, RET rearrangements, MET amplification, ERBB2 amplification",
+            "verdict": "supported",
+            "evidence": "Genotype-matched therapy was administered to 5 of 7 patients (71.4%) with BRAF V600 alterations and 5 of 6 (83.3%) with RET rearrangements, but only 1 of 37 (2.7%) with MET amplification and 1 of 18 (5.6%) with ERBB2 amplification."
+          },
+          {
+            "kind": "field",
+            "id": "context",
+            "text": "context: after osimertinib discontinuation",
+            "verdict": "supported",
+            "evidence": "Patients and methods: We retrospectively analyzed patients with EGFR-mutated NSCLC in Japan's nationwide Center for Cancer Genomics and Advanced Therapeutics database who underwent CGP after osimertinib discontinuation."
+          },
+          {
+            "kind": "field",
+            "id": "drug",
+            "text": "drug: osimertinib",
+            "verdict": "supported",
+            "evidence": "Background: Comprehensive genomic profiling (CGP) after osimertinib may identify potentially targetable resistance-associated alterations in patients with epidermal growth factor receptor (EGFR)-mutated non-small cell lung cancer (NSCLC)."
+          },
+          {
+            "kind": "field",
+            "id": "setting",
+            "text": "setting: after osimertinib discontinuation",
+            "verdict": "supported",
+            "evidence": "Patients and methods: We retrospectively analyzed patients with EGFR-mutated NSCLC in Japan's nationwide Center for Cancer Genomics and Advanced Therapeutics database who underwent CGP after osimertinib discontinuation."
+          },
+          {
+            "kind": "field",
+            "id": "study_type",
+            "text": "study_type: retrospective analysis (classification)",
+            "verdict": "supported",
+            "evidence": "Patients and methods: We retrospectively analyzed patients with EGFR-mutated NSCLC in Japan's nationwide Center for Cancer Genomics and Advanced Therapeutics database who underwent CGP after osimertinib discontinuation."
+          },
+          {
+            "kind": "field",
+            "id": "n_patients",
+            "text": "n_patients: 477",
+            "verdict": "supported",
+            "evidence": "Results: Among 477 patients, potentially targetable non-EGFR alterations were identified in 73 (15.3%)."
+          },
+          {
+            "kind": "field",
+            "id": "finding_type",
+            "text": "finding_type: mechanism frequency (classification)",
+            "verdict": "supported",
+            "evidence": "Results: Among 477 patients, potentially targetable non-EGFR alterations were identified in 73 (15.3%)."
+          },
+          {
+            "kind": "field",
+            "id": "key_finding",
+            "text": "key_finding: CGP after osimertinib discontinuation identified potentially targetable non-EGFR alterations in a subset of patients, but only a small proportion received genotype-matched therapy.",
+            "verdict": "supported",
+            "evidence": "Conclusion: CGP after osimertinib discontinuation identified potentially targetable non-EGFR alterations in a subset of patients, but only a small proportion received genotype-matched therapy."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 1",
+            "text": "A retrospective analysis of 477 patients identified potentially targetable non-EGFR alterations, including BRAF V600 alterations, RET rearrangements, MET amplification, and ERBB2 amplification, following osimertinib discontinuation.",
+            "verdict": "supported",
+            "evidence": "Results: Among 477 patients, potentially targetable non-EGFR alterations were identified in 73 (15.3%)."
+          },
+          {
+            "kind": "summary",
+            "id": "summary 2",
+            "text": "Despite these findings, only a small proportion of patients received genotype-matched therapy.",
+            "verdict": "supported",
+            "evidence": "Conclusion: CGP after osimertinib discontinuation identified potentially targetable non-EGFR alterations in a subset of patients, but only a small proportion received genotype-matched therapy."
+          }
+        ],
+        "omitted": [
+          "tissue-based CGP was associated with a higher likelihood of detecting potentially targetable non-EGFR alterations than liquid-based CGP (adjusted odds ratio 4.07, 95% CI 2.32-7.14; P<.001)"
+        ],
+        "model": "groq/openai/gpt-oss-120b"
+      },
+      "check_stamp": "groq/openai/gpt-oss-120b:dc5c5257c358",
+      "route": {
+        "outcome": "review",
+        "reasons": [
+          "The second model found 1 relevant finding the record leaves out."
+        ],
+        "problems": 1,
+        "notes": []
+      }
+    },
+    {
+      "paper": {
+        "pmid": "43247975",
+        "title": "Acute hepatic and renal dysfunction in a patient with EGFR-mutated lung adenocarcinoma and MRSA empyema: a case report.",
+        "abstract": "Empyema represents a life-threatening complication in patients with advanced non-small cell lung cancer and malignant pleural disease, where antibiotic selection requires careful consideration of cumulative hepatotoxic risks. We report a 71-year-old male with EGFR exon 21 L858R-mutant lung adenocarcinoma who developed severe acute hepatocellular injury and acute kidney injury while receiving linezolid for culture-proven methicillin-resistant Staphylococcus aureus (MRSA) empyema. Following readmission for anorexia and palpitations, workup revealed severe anemia, marked leukocytosis, elevated INR, normal lactate, profound transaminitis (AST >7,000 U/L), hyperbilirubinemia and acute kidney injury. Linezolid and osimertinib were promptly withheld, and supportive care, red blood cell transfusion and thoracic drainage were administered. Omadacycline was chosen for this MRSA infection in the setting of combined hepatic and renal dysfunction. The patient achieved microbiologic clearance and gradual recovery of organ function, and osimertinib was safely restarted with stable tumor lesions on follow-up imaging. Differential diagnoses included sepsis-associated liver dysfunction, hypoxic hepatitis, viral hepatitis and hepatic metastases. RUCAM assessment rated linezolid as the probable culprit agent, osimertinib as a possible contributing factor, and prior pemetrexed exposure as unlikely. This case illustrates the diagnostic difficulty in separating drug-related liver injury from hypoxic hepatitis in patients with malignancy, sepsis and severe anemia. Omadacycline is one potential anti-staphylococcal therapeutic choice for MRSA empyema in patients with concurrent liver and kidney dysfunction, and rigorous laboratory monitoring is advised. Clinicians should comprehensively review anticancer treatment history and monitor liver function closely when choosing anti-staphylococcal antibiotics for this vulnerable population.",
+        "sentences": [
+          "Empyema represents a life-threatening complication in patients with advanced non-small cell lung cancer and malignant pleural disease, where antibiotic selection requires careful consideration of cumulative hepatotoxic risks.",
+          "We report a 71-year-old male with EGFR exon 21 L858R-mutant lung adenocarcinoma who developed severe acute hepatocellular injury and acute kidney injury while receiving linezolid for culture-proven methicillin-resistant Staphylococcus aureus (MRSA) empyema.",
+          "Following readmission for anorexia and palpitations, workup revealed severe anemia, marked leukocytosis, elevated INR, normal lactate, profound transaminitis (AST >7,000 U/L), hyperbilirubinemia and acute kidney injury.",
+          "Linezolid and osimertinib were promptly withheld, and supportive care, red blood cell transfusion and thoracic drainage were administered.",
+          "Omadacycline was chosen for this MRSA infection in the setting of combined hepatic and renal dysfunction.",
+          "The patient achieved microbiologic clearance and gradual recovery of organ function, and osimertinib was safely restarted with stable tumor lesions on follow-up imaging.",
+          "Differential diagnoses included sepsis-associated liver dysfunction, hypoxic hepatitis, viral hepatitis and hepatic metastases.",
+          "RUCAM assessment rated linezolid as the probable culprit agent, osimertinib as a possible contributing factor, and prior pemetrexed exposure as unlikely.",
+          "This case illustrates the diagnostic difficulty in separating drug-related liver injury from hypoxic hepatitis in patients with malignancy, sepsis and severe anemia.",
+          "Omadacycline is one potential anti-staphylococcal therapeutic choice for MRSA empyema in patients with concurrent liver and kidney dysfunction, and rigorous laboratory monitoring is advised.",
+          "Clinicians should comprehensively review anticancer treatment history and monitor liver function closely when choosing anti-staphylococcal antibiotics for this vulnerable population."
+        ],
+        "journal": "Front Med (Lausanne)",
+        "year": "2026",
+        "authors": [
+          "Su Y",
+          "Yin Y",
+          "Qin J"
+        ],
+        "doi": "10.3389/fmed.2026.2028909",
+        "publication_types": [
+          "Case Reports",
+          "Journal Article"
+        ],
+        "abstract_sha256": "3494b586aa6931931cfe92c15529a6a14a76b1716b4bae65012944ec1e180708",
+        "found_by": [
+          "main"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43247975/"
+      },
+      "screening": {
+        "decision": "exclude",
+        "reason": "Does not meet: resistance.",
+        "criteria": [
+          {
+            "id": "population",
+            "required": true,
+            "answer": "yes",
+            "sentence": 2,
+            "evidence": "We report a 71-year-old male with EGFR exon 21 L858R-mutant lung adenocarcinoma who developed severe acute hepatocellular injury and acute kidney injury while receiving linezolid for culture-proven methicillin-resistant Staphylococcus aureus (MRSA) empyema.",
+            "grounded": true
+          },
+          {
+            "id": "drug",
+            "required": true,
+            "answer": "yes",
+            "sentence": 4,
+            "evidence": "Linezolid and osimertinib were promptly withheld, and supportive care, red blood cell transfusion and thoracic drainage were administered.",
+            "grounded": true
+          },
+          {
+            "id": "resistance",
+            "required": true,
+            "answer": "no",
+            "sentence": 6,
+            "evidence": "The patient achieved microbiologic clearance and gradual recovery of organ function, and osimertinib was safely restarted with stable tumor lesions on follow-up imaging.",
+            "grounded": true
+          },
+          {
+            "id": "primary_data",
+            "required": false,
+            "answer": "yes",
+            "sentence": 2,
+            "evidence": "We report a 71-year-old male with EGFR exon 21 L858R-mutant lung adenocarcinoma who developed severe acute hepatocellular injury and acute kidney injury while receiving linezolid for culture-proven methicillin-resistant Staphylococcus aureus (MRSA) empyema.",
+            "grounded": true
+          }
+        ],
+        "model": "groq/qwen/qwen3.8-27b"
+      },
+      "route": {
+        "outcome": "excluded",
+        "reasons": [
+          "Does not meet: resistance."
+        ],
+        "problems": 0
+      }
+    }
+  ],
+  "misses": {
+    "capture_recapture": {
+      "primary": 1,
+      "secondary": 0,
+      "both": 0,
+      "found": 1,
+      "only_secondary": [],
+      "only_primary": [
+        "43253701"
+      ],
+      "estimate": null,
+      "missed": null,
+      "note": "One search found no relevant papers, so no estimate is possible."
+    },
+    "audit_sample": [
+      "43247975"
+    ]
+  },
+  "audit": {
+    "started": "2026-12-31T13:11:16+00:00",
+    "finished": "2026-12-31T13:11:17+00:00",
+    "litwatch_version": "0.1.0",
+    "python": "3.12.16",
+    "writer_model": "groq/qwen/qwen3.8-27b",
+    "checker_model": "groq/openai/gpt-oss-120b",
+    "prompt_versions": {
+      "screen": "eaa3d4601ee4",
+      "extract": "06d9f4c5c64a",
+      "summary": "9aeff6edc1a3",
+      "check": "dc5c5257c358"
+    },
+    "topic_sha256": "c779c10082e50292a41ce601072b71a9ec0f96781b9f21cc1433fb3a6e5869c1"
+  }
+}
